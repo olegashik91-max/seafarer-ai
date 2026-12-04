@@ -7,7 +7,7 @@
     "binding": "AI"
   },
   "vars": {
-    "AI_ENABLED": "false"
+    "AI_ENABLED": "true"
   },
   "observability": {
     "enabled": false
@@ -29,5 +29,6 @@
         "period": 60
       }
     }
-  ]
+  ],
+  "preview_urls": false
 }
