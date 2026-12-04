@@ -1,0 +1,15 @@
+import assert from 'node:assert/strict';
+import worker from './worker.mjs';
+const origin='https://olegashik91-max.github.io';
+let calls=0;
+const env={AI_ENABLED:'true',PER_CLIENT:{limit:async()=>({success:true})},PER_LOCATION:{limit:async()=>({success:true})},AI:{run:async(model,input)=>{calls++;assert.equal(input.messages.length,2);return {response:'Тестовый ответ'}}}};
+const req=(body,opts={})=>new Request('https://test.example/chat',{method:'POST',headers:{Origin:origin,'Content-Type':'application/json'},body:JSON.stringify(body),...opts});
+const valid={question:'What is a gangway?',language:'en'};
+assert.equal((await worker.fetch(req(valid,{headers:{Origin:'https://evil.example','Content-Type':'application/json'}}),env)).status,403);
+assert.equal((await worker.fetch(req(valid),{...env,AI_ENABLED:'false'})).status,503);
+assert.equal((await worker.fetch(req({...valid,document:'secret'}),env)).status,400);
+assert.equal((await worker.fetch(req({...valid,question:'x'.repeat(1001)}),env)).status,400);
+assert.equal((await worker.fetch(req(valid),{...env,PER_CLIENT:{limit:async()=>({success:false})}})).status,429);
+assert.equal(calls,0);
+const response=await worker.fetch(req(valid),env);assert.equal(response.status,200);assert.equal(response.headers.get('Cache-Control'),'no-store');assert.equal((await response.json()).answer,'Тестовый ответ');assert.equal(calls,1);
+console.log('Worker mocked tests passed');
