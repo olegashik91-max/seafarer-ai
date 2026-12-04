@@ -4,6 +4,8 @@ import json
 import re
 import sys
 import urllib.request
+import xml.etree.ElementTree as ET
+from email.utils import parsedate_to_datetime
 from urllib.parse import urlparse
 from pathlib import Path
 
@@ -60,30 +62,73 @@ def normalize(data, checked):
         out.append({"title":title,"source":url,"provider":"Maritime Union","published":published,"role":classify(title, ROLE),"fleet":classify(title,FLEET)})
     out.sort(key=lambda j:j["published"], reverse=True)
     return out[:300]
+def normalize_rss(raw, checked):
+    if re.search(br"<!DOCTYPE|<!ENTITY",raw,re.I):
+        raise ValueError("Unexpected XML declaration")
+    root=ET.fromstring(raw)
+    if root.tag != "rss" or root.find("channel") is None:
+        raise ValueError("Invalid RSS")
+    out,seen=[],set()
+    for item in root.findall("./channel/item"):
+        url=(item.findtext("link") or "").strip()
+        title=" ".join((item.findtext("title") or "").split())[:250]
+        u=urlparse(url)
+        if u.scheme not in {"http","https"} or u.hostname not in {"jobatsea.online","www.jobatsea.online"} or not u.path.strip("/") or url in seen or not title:
+            continue
+        try:
+            published=parsedate_to_datetime(item.findtext("pubDate") or "").date().isoformat()
+        except (ValueError,TypeError,OverflowError):
+            continue
+        age=(dt.date.fromisoformat(checked)-dt.date.fromisoformat(published)).days
+        if not 0<=age<=30:
+            continue
+        seen.add(url)
+        out.append({"title":title,"source":url,"provider":"JobAtSea","published":published,"role":classify(title,ROLE),"fleet":classify(title,FLEET)})
+    return sorted(out,key=lambda j:j["published"],reverse=True)[:300]
+def fetch(url,accept):
+    request=urllib.request.Request(url,headers={"User-Agent":"SeafarerAI/0.4 (daily public job feeds)","Accept":accept})
+    with urllib.request.urlopen(request,timeout=45) as response:
+        raw=response.read(10_000_001)
+    if len(raw)>10_000_000:
+        raise ValueError("Feed too large")
+    return raw
 def self_test():
     data={"items":[{"title":"Able Seaman on Bulk Carrier","url":"https://maritime-union.com/job/test","date_published":"2026-12-04T00:00:00Z"},{"title":"Duplicate","url":"https://maritime-union.com/job/test"},{"title":"Invalid","url":"https://evil.example/job"},{"title":"Old","url":"https://maritime-union.com/job/old","date_published":"2026-10-01"}]}
     j=normalize(data,"2026-12-04")
     assert len(j)==1 and j[0]["role"]=="ab" and j[0]["fleet"]=="merchant"
     assert "start" not in j[0]
     assert normalize({"items":[]},"2026-12-04")==[]
+    rss=b'<rss version="2.0"><channel><item><title>Master on Tug</title><link>https://jobatsea.online/jobs/test</link><pubDate>Fri, 04 Dec 2026 08:00:00 GMT</pubDate></item><item><title>Old</title><link>https://jobatsea.online/jobs/old</link><pubDate>Thu, 01 Oct 2026 08:00:00 GMT</pubDate></item></channel></rss>'
+    j=normalize_rss(rss,"2026-12-04")
+    assert len(j)==1 and j[0]["role"]=="master" and j[0]["fleet"]=="tug"
     print("Fixture tests passed")
 def main():
     self_test()
     if "--test" in sys.argv:
         return
-    request=urllib.request.Request(URL,headers={"User-Agent":"SeafarerAI/0.3 (daily public job feed)","Accept":"application/feed+json, application/json"})
-    with urllib.request.urlopen(request,timeout=45) as response:
-        raw=response.read(30_000_001)
-    if len(raw)>30_000_000:
-        raise ValueError("Feed too large")
     checked=dt.datetime.now(dt.timezone.utc).date().isoformat()
-    data=json.loads(raw)
-    jobs=normalize(data,checked)
+    jobs=[]
+    status={}
+    for provider, loader in [
+        ("Maritime Union",lambda:normalize(json.loads(fetch(URL,"application/feed+json, application/json")),checked)),
+        ("JobAtSea",lambda:normalize_rss(fetch("https://jobatsea.online/rss/all/","application/rss+xml, application/xml, text/xml"),checked)),
+    ]:
+        try:
+            items=loader()
+            if not items:
+                raise ValueError("No valid recent jobs")
+            jobs.extend(items)
+            status[provider]={"ok":True,"count":len(items)}
+            print(f"{provider}: imported {len(items)} vacancies")
+        except Exception as exc:
+            status[provider]={"ok":False,"count":0}
+            print(f"::warning::{provider} unavailable: {type(exc).__name__}")
     if not jobs:
-        raise ValueError("No valid recent jobs; previous deployment remains intact")
+        raise ValueError("All feeds failed; previous deployment remains intact")
+    jobs=list({j["source"]:j for j in jobs}.values())
     output=Path("_site/jobs.json")
     output.parent.mkdir(parents=True,exist_ok=True)
-    output.write_text(json.dumps({"checked":checked,"jobs":jobs},ensure_ascii=False),encoding="utf-8")
+    output.write_text(json.dumps({"checked":checked,"jobs":jobs,"sources":status},ensure_ascii=False),encoding="utf-8")
     print(f"Imported {len(jobs)} public vacancy links")
 if __name__=="__main__":
     main()
