@@ -37,6 +37,16 @@ jobs:
           cp "$D/tesseract.js-core/"*.wasm* /tmp/ocr-assets/core/
           cp "$D/@tesseract.js-data/eng/4.0.0_best_int/eng.traineddata.gz" "$D/@tesseract.js-data/rus/4.0.0_best_int/rus.traineddata.gz" /tmp/ocr-assets/lang/
           mv /tmp/ocr-assets _site/ocr
+      - name: Package and test local PDF generator
+        run: |
+          set -eu
+          npm install --prefix /tmp/seafarer-pdf --no-save --ignore-scripts --no-audit --no-fund pdfmake@0.2.20
+          D=/tmp/seafarer-pdf/node_modules/pdfmake
+          mkdir -p _site/pdf
+          cp "$D/build/pdfmake.min.js" "$D/build/vfs_fonts.js" _site/pdf/
+          cp "$D/LICENSE" _site/pdf/LICENSE.txt
+          node -e 'const p=require(process.argv[1]+"/build/pdfmake"); const v=require(process.argv[1]+"/build/vfs_fonts"); p.addVirtualFileSystem(v); p.createPdf({content:["Морская анкета — Seafarer CV"],defaultStyle:{font:"Roboto"}}).getBuffer(b=>{if(b.length<1000||b.toString("ascii",0,5)!=="%PDF-")process.exit(1);require("fs").writeFileSync("/tmp/test-seafarer.pdf",b); console.log("Bilingual PDF generation passed")});' "$D"
+          test -s /tmp/test-seafarer.pdf
       - name: Refresh job feed
         run: python3 scripts/refresh_jobs.py
       - uses: actions/upload-pages-artifact@v3
