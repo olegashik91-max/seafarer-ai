@@ -19,7 +19,7 @@ function cvClean(raw,source){
  if(!obj||typeof obj!=='object'||Array.isArray(obj))return null;
  const normalize=s=>s.normalize('NFKC').toLocaleLowerCase().replace(/\s+/g,' ').trim();
  const normalized=normalize(source);
- function pick(value,keys){const out={};if(!value||typeof value!=='object'||Array.isArray(value))return out;for(const key of keys){const v=value[key];if(typeof v!=='string')continue;const t=v.trim();const limit=key==='cvCert'||key==='cvEducation'?600:200;if(!t||t.length>limit||!normalized.includes(normalize(t))||/@|(?:\d[\s()+-]*){7,}/.test(t))continue;out[key]=t}return out}
+ function pick(value,keys){const out={};if(!value||typeof value!=='object'||Array.isArray(value))return out;for(const key of keys){const v=value[key];if(typeof v!=='string')continue;const t=v.trim();const limit=key==='cvCert'||key==='cvEducation'?600:200;if(!t||t.length>limit||!normalized.includes(normalize(t))||/@|(?:\d[\s()+-]*){7,}/.test(t.replace(/\b(?:\d{4}-\d{2}-\d{2}|\d{2}[.\/-]\d{2}[.\/-]\d{4})\b/g,'')))continue;out[key]=t}return out}
  const fields=pick(obj.fields,CV_FIELDS);
  const ships=Array.isArray(obj.ships)?obj.ships.slice(0,4).map(s=>pick(s,SHIP_FIELDS)).filter(s=>s.cvVessel):[];
  return {fields,ships};
