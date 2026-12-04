@@ -22,6 +22,8 @@ jobs:
           mkdir -p _site
           cp index.html _site/
           python3 scripts/refresh_jobs.py --test
+      - name: Test AI backend with mock inference
+        run: node --test ai-backend/test.mjs
       - name: Validate browser JavaScript
         run: |
           python3 -c "from pathlib import Path; import re; Path('/tmp/seafarer-inline.js').write_text('\n'.join(re.findall(r'<script>(.*?)</script>',Path('index.html').read_text(),re.S)))"
