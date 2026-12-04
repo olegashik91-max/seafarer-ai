@@ -22,6 +22,21 @@ jobs:
           mkdir -p _site
           cp index.html _site/
           python3 scripts/refresh_jobs.py --test
+      - name: Validate browser JavaScript
+        run: |
+          python3 -c "from pathlib import Path; import re; Path('/tmp/seafarer-inline.js').write_text('\n'.join(re.findall(r'<script>(.*?)</script>',Path('index.html').read_text(),re.S)))"
+          node --check /tmp/seafarer-inline.js
+      - name: Prepare self-hosted document recognition assets
+        continue-on-error: true
+        run: |
+          set -eu
+          npm install --prefix /tmp/seafarer-ocr --no-save --ignore-scripts --no-audit --no-fund tesseract.js@6.0.1 tesseract.js-core@6.0.0 @tesseract.js-data/eng@1.0.0 @tesseract.js-data/rus@1.0.0
+          D=/tmp/seafarer-ocr/node_modules
+          mkdir -p /tmp/ocr-assets/core /tmp/ocr-assets/lang
+          cp "$D/tesseract.js/dist/tesseract.min.js" "$D/tesseract.js/dist/worker.min.js" /tmp/ocr-assets/
+          cp "$D/tesseract.js-core/"*.wasm* /tmp/ocr-assets/core/
+          cp "$D/@tesseract.js-data/eng/4.0.0_best_int/eng.traineddata.gz" "$D/@tesseract.js-data/rus/4.0.0_best_int/rus.traineddata.gz" /tmp/ocr-assets/lang/
+          mv /tmp/ocr-assets _site/ocr
       - name: Refresh job feed
         run: python3 scripts/refresh_jobs.py
       - uses: actions/upload-pages-artifact@v3
