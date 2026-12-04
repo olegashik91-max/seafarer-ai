@@ -1,0 +1,33 @@
+{
+  "name": "seafarer-ai-assistant",
+  "main": "worker.mjs",
+  "compatibility_date": "2026-12-04",
+  "workers_dev": true,
+  "ai": {
+    "binding": "AI"
+  },
+  "vars": {
+    "AI_ENABLED": "false"
+  },
+  "observability": {
+    "enabled": false
+  },
+  "ratelimits": [
+    {
+      "name": "PER_CLIENT",
+      "namespace_id": "4096101",
+      "simple": {
+        "limit": 5,
+        "period": 60
+      }
+    },
+    {
+      "name": "PER_LOCATION",
+      "namespace_id": "4096102",
+      "simple": {
+        "limit": 25,
+        "period": 60
+      }
+    }
+  ]
+}
