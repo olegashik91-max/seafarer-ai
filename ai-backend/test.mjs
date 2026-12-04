@@ -38,3 +38,13 @@ assert.equal((await worker.fetch(extractReq({text:extractText,photo:'not allowed
 assert.equal((await worker.fetch(extractReq({text:'x'.repeat(3001)}),extractionEnv)).status,400);
 assert.equal((await worker.fetch(extractReq({text:extractText}),{...extractionEnv,AI:{run:async()=>({response:'not json'})}})).status,502);
 console.log('CV extraction validation tests passed');
+
+const translateReq=(body,secret=code)=>new Request('https://test.example/cv-translate',{method:'POST',headers:{Origin:origin,'Content-Type':'application/json',Authorization:'Bearer '+secret},body:JSON.stringify(body)});
+const trEnv={...env,AI:{run:async()=>({response:'["Able Seaman","STCW 2010"]'})}};
+const tr=await worker.fetch(translateReq({texts:['Матрос первого класса','STCW 2010']}),trEnv);
+assert.equal(tr.status,200);assert.deepEqual(await tr.json(),{translations:['Able Seaman','STCW 2010']});
+assert.equal((await worker.fetch(translateReq({texts:['Матрос']},'wrong'),trEnv)).status,401);
+for(const body of [{texts:['contact@example.com']},{texts:['123456789']},{texts:[]},{texts:Array(13).fill('test')},{texts:['x'.repeat(1201)]},{texts:['test'],name:'not allowed'}])assert.equal((await worker.fetch(translateReq(body),trEnv)).status,400);
+const altered=await worker.fetch(translateReq({texts:['STCW 2010']}),{...env,AI:{run:async()=>({response:'["STCW 2020"]'})}});
+assert.deepEqual(await altered.json(),{translations:[null]});
+console.log('CV translation tests passed');
