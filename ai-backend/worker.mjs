@@ -1,0 +1,25 @@
+const ORIGIN='https://olegashik91-max.github.io';
+const MODEL='@cf/meta/llama-3.1-8b-instruct-fp8-fast';
+const SYSTEM='You are the Seafarer AI educational assistant. Answer in the requested language. Explain maritime English and general maritime topics, help prepare interviews and translate non-sensitive text. Never claim access to live jobs, user documents, location or ship systems. Do not invent legal requirements, certificates, vacancies, contacts or sources. Distinguish general guidance from official rules. For operational navigation, collision avoidance, medical emergencies, safety or emergency situations, do not issue real-time operational instructions; refer to the master, official ship procedures and competent authorities. Do not request sensitive personal details or document numbers. No tools, actions or external web access are available. Keep answers concise.';
+function headers(origin){return {'Content-Type':'application/json; charset=utf-8','Cache-Control':'no-store','X-Content-Type-Options':'nosniff','Vary':'Origin',...(origin===ORIGIN?{'Access-Control-Allow-Origin':ORIGIN,'Access-Control-Allow-Methods':'POST, OPTIONS','Access-Control-Allow-Headers':'Content-Type'}:{})}}
+function reply(origin,status,body){return new Response(JSON.stringify(body),{status,headers:headers(origin)})}
+async function readLimited(request){const reader=request.body?.getReader();if(!reader)throw Error('body');const decoder=new TextDecoder('utf-8',{fatal:true});let n=0,s='';try{while(true){const {done,value}=await reader.read();if(done)break;n+=value.byteLength;if(n>8192)throw Error('too large');s+=decoder.decode(value,{stream:true})}return JSON.parse(s+decoder.decode())}finally{await reader.cancel().catch(()=>{})}}
+export default {async fetch(request,env){
+ const origin=request.headers.get('Origin')||'';
+ if(origin!==ORIGIN)return reply(origin,403,{error:'origin'});
+ if(new URL(request.url).pathname!=='/chat')return reply(origin,404,{error:'not_found'});
+ if(request.method==='OPTIONS')return new Response(null,{status:204,headers:headers(origin)});
+ if(request.method!=='POST')return reply(origin,405,{error:'method'});
+ if(env.AI_ENABLED!=='true')return reply(origin,503,{error:'disabled'});
+ if(!/^application\/json(?:;|$)/i.test(request.headers.get('Content-Type')||''))return reply(origin,415,{error:'content_type'});
+ let body;try{body=await readLimited(request)}catch{return reply(origin,400,{error:'invalid_request'})}
+ if(!body||typeof body.question!=='string'||body.question.length>1000||!body.question.trim()||!['ru','en'].includes(body.language)||Object.keys(body).some(k=>!['question','language'].includes(k)))return reply(origin,400,{error:'invalid_request'});
+ try{
+  const ip=request.headers.get('CF-Connecting-IP')||'unknown';
+  if(!(await env.PER_CLIENT.limit({key:ip})).success||!(await env.PER_LOCATION.limit({key:'chat'})).success)return reply(origin,429,{error:'rate_limit'});
+  const result=await env.AI.run(MODEL,{messages:[{role:'system',content:SYSTEM+'\nLanguage: '+(body.language==='ru'?'Russian':'English')},{role:'user',content:body.question.trim()}],max_tokens:450,temperature:0.3});
+  const answer=typeof result?.response==='string'?result.response.trim():'';
+  if(!answer)return reply(origin,502,{error:'empty_response'});
+  return reply(origin,200,{answer:answer.slice(0,4000)});
+ }catch{return reply(origin,503,{error:'unavailable'})}
+}};
