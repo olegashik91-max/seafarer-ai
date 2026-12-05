@@ -1,0 +1,257 @@
+{
+  "schema": 1,
+  "questions": [
+    {
+      "id": "fleet-dp-purpose",
+      "topic": "fleet",
+      "roles": [
+        "master",
+        "officer",
+        "engine",
+        "eto",
+        "motor",
+        "ab",
+        "os",
+        "bosun",
+        "cadet",
+        "deckhand"
+      ],
+      "level": 1,
+      "q": [
+        "Какую задачу выполняет система динамического позиционирования (DP)?",
+        "What is the purpose of a dynamic positioning (DP) system?",
+        [
+          "Удерживает заданное положение и курс",
+          "Измеряет глубину трюма",
+          "Управляет только якорной цепью"
+        ],
+        [
+          "Maintains the required position and heading",
+          "Measures hold depth",
+          "Controls only the anchor chain"
+        ],
+        0
+      ],
+      "why": [
+        "DP управляет движением судна с помощью движителей.",
+        "DP uses propulsion to control vessel movement."
+      ],
+      "source": {
+        "url": "https://www.dco.uscg.mil/OCSNCOE/DP/Overview/",
+        "section": "USCG: Dynamic Positioning Systems Overview: DP system",
+        "checked": "2026-12-05"
+      },
+      "status": "practice"
+    },
+    {
+      "id": "fleet-dp-subsystems",
+      "topic": "fleet",
+      "roles": [
+        "master",
+        "officer",
+        "engine",
+        "eto",
+        "motor",
+        "ab",
+        "os",
+        "bosun",
+        "cadet",
+        "deckhand"
+      ],
+      "level": 2,
+      "q": [
+        "Какие три подсистемы образуют систему DP?",
+        "Which three subsystems form a DP system?",
+        [
+          "Балласт, камбуз и отопление",
+          "Энергоснабжение, движители и управление DP",
+          "Радар, эхолот и навигационные огни"
+        ],
+        [
+          "Ballast, galley and heating",
+          "Power, thrusters and DP control",
+          "Radar, echo sounder and navigation lights"
+        ],
+        1
+      ],
+      "why": [
+        "Эти подсистемы совместно обеспечивают удержание положения.",
+        "These subsystems work together to maintain position."
+      ],
+      "source": {
+        "url": "https://www.dco.uscg.mil/OCSNCOE/DP/Overview/",
+        "section": "USCG: Dynamic Positioning Systems Overview: DP Sub-Systems",
+        "checked": "2026-12-05"
+      },
+      "status": "practice"
+    },
+    {
+      "id": "fleet-dp-reference",
+      "topic": "fleet",
+      "roles": [
+        "master",
+        "officer",
+        "engine",
+        "eto",
+        "motor",
+        "ab",
+        "os",
+        "bosun",
+        "cadet",
+        "deckhand"
+      ],
+      "level": 2,
+      "q": [
+        "Для чего в DP используются системы определения положения?",
+        "Why does DP use position reference systems?",
+        [
+          "Для измерения температуры масла",
+          "Для подсчёта запасов топлива",
+          "Для получения данных о положении судна"
+        ],
+        [
+          "To measure oil temperature",
+          "To count fuel stores",
+          "To provide vessel position data"
+        ],
+        2
+      ],
+      "why": [
+        "Контроллер использует данные положения вместе с другими показаниями.",
+        "The controller combines position data with other sensor inputs."
+      ],
+      "source": {
+        "url": "https://www.dco.uscg.mil/OCSNCOE/DP/Overview/",
+        "section": "USCG: Dynamic Positioning Systems Overview: DP Control System",
+        "checked": "2026-12-05"
+      },
+      "status": "practice"
+    },
+    {
+      "id": "fleet-dp-thrust",
+      "topic": "fleet",
+      "roles": [
+        "master",
+        "officer",
+        "engine",
+        "eto",
+        "motor",
+        "ab",
+        "os",
+        "bosun",
+        "cadet",
+        "deckhand"
+      ],
+      "level": 2,
+      "q": [
+        "Какова функция движителей в системе DP?",
+        "What is the function of the thrusters in a DP system?",
+        [
+          "Создавать требуемую силу тяги и её направление",
+          "Определять массу груза",
+          "Передавать только сигналы бедствия"
+        ],
+        [
+          "Produce the required thrust and direction",
+          "Determine cargo mass",
+          "Transmit distress signals only"
+        ],
+        0
+      ],
+      "why": [
+        "Движители выполняют команды системы управления.",
+        "Thrusters execute control system commands."
+      ],
+      "source": {
+        "url": "https://www.dco.uscg.mil/OCSNCOE/DP/Overview/",
+        "section": "USCG: Dynamic Positioning Systems Overview: Thruster System",
+        "checked": "2026-12-05"
+      },
+      "status": "practice"
+    },
+    {
+      "id": "fleet-dp-class-one",
+      "topic": "fleet",
+      "roles": [
+        "master",
+        "officer",
+        "engine",
+        "eto",
+        "motor",
+        "ab",
+        "os",
+        "bosun",
+        "cadet",
+        "deckhand"
+      ],
+      "level": 3,
+      "q": [
+        "Что допускает классификация DP класса 1 при единичном отказе?",
+        "What can happen after a single fault in a DP equipment class 1 system?",
+        [
+          "Гарантированное сохранение положения при любом отказе",
+          "Потеря положения или курса",
+          "Автоматическое превращение в DP класса 3"
+        ],
+        [
+          "Guaranteed position under every failure",
+          "Loss of position or heading",
+          "Automatic conversion to DP class 3"
+        ],
+        1
+      ],
+      "why": [
+        "Класс 1 не гарантирует сохранение положения при единичном отказе.",
+        "Class 1 does not guarantee position keeping following a single fault."
+      ],
+      "source": {
+        "url": "https://www.dco.uscg.mil/OCSNCOE/DP/Overview/",
+        "section": "USCG: Dynamic Positioning Systems Overview: Classes of DP Systems: Class 1",
+        "checked": "2026-12-05"
+      },
+      "status": "practice"
+    },
+    {
+      "id": "fleet-dp-power",
+      "topic": "fleet",
+      "roles": [
+        "master",
+        "officer",
+        "engine",
+        "eto",
+        "motor",
+        "ab",
+        "os",
+        "bosun",
+        "cadet",
+        "deckhand"
+      ],
+      "level": 2,
+      "q": [
+        "Почему системе DP необходимо надёжное электроснабжение?",
+        "Why does DP require a reliable power supply?",
+        [
+          "Только для зарядки телефонов",
+          "Только для освещения кают",
+          "Для питания управления и движителей"
+        ],
+        [
+          "Only for phone charging",
+          "Only for cabin lighting",
+          "To supply control equipment and propulsion"
+        ],
+        2
+      ],
+      "why": [
+        "Удержание позиции зависит от доступной мощности и работающего управления.",
+        "Position keeping depends on available power and operational control."
+      ],
+      "source": {
+        "url": "https://www.dco.uscg.mil/OCSNCOE/DP/Overview/",
+        "section": "USCG: Dynamic Positioning Systems Overview: Power System",
+        "checked": "2026-12-05"
+      },
+      "status": "practice"
+    }
+  ]
+}
