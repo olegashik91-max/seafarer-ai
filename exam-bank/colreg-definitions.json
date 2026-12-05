@@ -9,8 +9,8 @@
       ],
       "level": 1,
       "q": [
-        "Что определяет судно с механическим двигателем в МППСС-72?",
-        "Under COLREG, what defines a power-driven vessel?",
+        "Что определяет судно с механическим двигателем согласно международному правилу 3(b) МППСС-72?",
+        "Under international COLREG Rule 3(b), what defines a power-driven vessel?",
         [
           "Движение за счёт механического двигателя",
           "Наличие двигателя, который не используется",
@@ -32,7 +32,33 @@
         "section": "COLREG 3(b)",
         "checked": "2026-12-05"
       },
-      "status": "practice"
+      "status": "practice",
+      "review": {
+        "state": "source-checked",
+        "date": "2026-12-05",
+        "method": "AI item-by-item comparison with international COLREG text on USCG site",
+        "scope": {
+          "flag": "international",
+          "fleets": [
+            "merchant",
+            "passenger",
+            "offshore",
+            "fishing",
+            "tug",
+            "special",
+            "yacht",
+            "research",
+            "rescue"
+          ]
+        }
+      },
+      "context": {
+        "note": [
+          "Вопрос относится к международным МППСС-72; специальные местные правила могут действовать в портах, на реках и иных акваториях. Применимость зависит от района плавания, а не только от флага.",
+          "This question concerns international COLREGs; special local rules may apply in ports, rivers and other waters. Applicability depends on the navigation area, not solely on flag."
+        ],
+        "sources": []
+      }
     },
     {
       "id": "colreg-rule3-c",
@@ -65,7 +91,33 @@
         "section": "COLREG 3(c)",
         "checked": "2026-12-05"
       },
-      "status": "practice"
+      "status": "practice",
+      "review": {
+        "state": "source-checked",
+        "date": "2026-12-05",
+        "method": "AI item-by-item comparison with international COLREG text on USCG site",
+        "scope": {
+          "flag": "international",
+          "fleets": [
+            "merchant",
+            "passenger",
+            "offshore",
+            "fishing",
+            "tug",
+            "special",
+            "yacht",
+            "research",
+            "rescue"
+          ]
+        }
+      },
+      "context": {
+        "note": [
+          "Вопрос относится к международным МППСС-72; специальные местные правила могут действовать в портах, на реках и иных акваториях. Применимость зависит от района плавания, а не только от флага.",
+          "This question concerns international COLREGs; special local rules may apply in ports, rivers and other waters. Applicability depends on the navigation area, not solely on flag."
+        ],
+        "sources": []
+      }
     },
     {
       "id": "colreg-rule3-i",
@@ -98,7 +150,33 @@
         "section": "COLREG 3(i)",
         "checked": "2026-12-05"
       },
-      "status": "practice"
+      "status": "practice",
+      "review": {
+        "state": "source-checked",
+        "date": "2026-12-05",
+        "method": "AI item-by-item comparison with international COLREG text on USCG site",
+        "scope": {
+          "flag": "international",
+          "fleets": [
+            "merchant",
+            "passenger",
+            "offshore",
+            "fishing",
+            "tug",
+            "special",
+            "yacht",
+            "research",
+            "rescue"
+          ]
+        }
+      },
+      "context": {
+        "note": [
+          "Вопрос относится к международным МППСС-72; специальные местные правила могут действовать в портах, на реках и иных акваториях. Применимость зависит от района плавания, а не только от флага.",
+          "This question concerns international COLREGs; special local rules may apply in ports, rivers and other waters. Applicability depends on the navigation area, not solely on flag."
+        ],
+        "sources": []
+      }
     },
     {
       "id": "colreg-rule3-j",
@@ -131,7 +209,33 @@
         "section": "COLREG 3(j)",
         "checked": "2026-12-05"
       },
-      "status": "practice"
+      "status": "practice",
+      "review": {
+        "state": "source-checked",
+        "date": "2026-12-05",
+        "method": "AI item-by-item comparison with international COLREG text on USCG site",
+        "scope": {
+          "flag": "international",
+          "fleets": [
+            "merchant",
+            "passenger",
+            "offshore",
+            "fishing",
+            "tug",
+            "special",
+            "yacht",
+            "research",
+            "rescue"
+          ]
+        }
+      },
+      "context": {
+        "note": [
+          "Вопрос относится к международным МППСС-72; специальные местные правила могут действовать в портах, на реках и иных акваториях. Применимость зависит от района плавания, а не только от флага.",
+          "This question concerns international COLREGs; special local rules may apply in ports, rivers and other waters. Applicability depends on the navigation area, not solely on flag."
+        ],
+        "sources": []
+      }
     },
     {
       "id": "colreg-rule3-k",
@@ -141,8 +245,8 @@
       ],
       "level": 2,
       "q": [
-        "Два судна обнаруживают друг друга только радиолокатором. Считаются ли они находящимися на виду друг у друга по правилу 3(k)?",
-        "Two vessels detect each other only by radar. Are they in sight of one another under Rule 3(k)?",
+        "Два судна обнаружили друг друга только радаром и не могут наблюдать друг друга визуально. Считаются ли они находящимися на виду друг у друга по правилу 3(k)?",
+        "Two vessels detect one another by radar only and cannot see one another visually. Are they in sight of one another under Rule 3(k)?",
         [
           "Да",
           "Нет",
@@ -156,15 +260,41 @@
         1
       ],
       "why": [
-        "Нахождение на виду связано с возможностью визуального наблюдения.",
-        "Being in sight requires visual observation."
+        "Для применения этого определения необходима возможность визуального наблюдения одного судна с другого.",
+        "This definition requires that one vessel can be observed visually from the other."
       ],
       "source": {
         "url": "https://www.navcen.uscg.gov/navigation-rules-amalgamated",
         "section": "COLREG 3(k)",
         "checked": "2026-12-05"
       },
-      "status": "practice"
+      "status": "practice",
+      "review": {
+        "state": "source-checked",
+        "date": "2026-12-05",
+        "method": "AI item-by-item comparison with international COLREG text on USCG site",
+        "scope": {
+          "flag": "international",
+          "fleets": [
+            "merchant",
+            "passenger",
+            "offshore",
+            "fishing",
+            "tug",
+            "special",
+            "yacht",
+            "research",
+            "rescue"
+          ]
+        }
+      },
+      "context": {
+        "note": [
+          "Вопрос относится к международным МППСС-72; специальные местные правила могут действовать в портах, на реках и иных акваториях. Применимость зависит от района плавания, а не только от флага.",
+          "This question concerns international COLREGs; special local rules may apply in ports, rivers and other waters. Applicability depends on the navigation area, not solely on flag."
+        ],
+        "sources": []
+      }
     },
     {
       "id": "colreg-rule3-d",
@@ -197,7 +327,33 @@
         "section": "COLREG 3(d)",
         "checked": "2026-12-05"
       },
-      "status": "practice"
+      "status": "practice",
+      "review": {
+        "state": "source-checked",
+        "date": "2026-12-05",
+        "method": "AI item-by-item comparison with international COLREG text on USCG site",
+        "scope": {
+          "flag": "international",
+          "fleets": [
+            "merchant",
+            "passenger",
+            "offshore",
+            "fishing",
+            "tug",
+            "special",
+            "yacht",
+            "research",
+            "rescue"
+          ]
+        }
+      },
+      "context": {
+        "note": [
+          "Вопрос относится к международным МППСС-72; специальные местные правила могут действовать в портах, на реках и иных акваториях. Применимость зависит от района плавания, а не только от флага.",
+          "This question concerns international COLREGs; special local rules may apply in ports, rivers and other waters. Applicability depends on the navigation area, not solely on flag."
+        ],
+        "sources": []
+      }
     },
     {
       "id": "colreg-rule32-b",
@@ -230,7 +386,33 @@
         "section": "COLREG 32(b)",
         "checked": "2026-12-05"
       },
-      "status": "practice"
+      "status": "practice",
+      "review": {
+        "state": "source-checked",
+        "date": "2026-12-05",
+        "method": "AI item-by-item comparison with international COLREG text on USCG site",
+        "scope": {
+          "flag": "international",
+          "fleets": [
+            "merchant",
+            "passenger",
+            "offshore",
+            "fishing",
+            "tug",
+            "special",
+            "yacht",
+            "research",
+            "rescue"
+          ]
+        }
+      },
+      "context": {
+        "note": [
+          "Вопрос относится к международным МППСС-72; специальные местные правила могут действовать в портах, на реках и иных акваториях. Применимость зависит от района плавания, а не только от флага.",
+          "This question concerns international COLREGs; special local rules may apply in ports, rivers and other waters. Applicability depends on the navigation area, not solely on flag."
+        ],
+        "sources": []
+      }
     },
     {
       "id": "colreg-rule32-c",
@@ -263,7 +445,33 @@
         "section": "COLREG 32(c)",
         "checked": "2026-12-05"
       },
-      "status": "practice"
+      "status": "practice",
+      "review": {
+        "state": "source-checked",
+        "date": "2026-12-05",
+        "method": "AI item-by-item comparison with international COLREG text on USCG site",
+        "scope": {
+          "flag": "international",
+          "fleets": [
+            "merchant",
+            "passenger",
+            "offshore",
+            "fishing",
+            "tug",
+            "special",
+            "yacht",
+            "research",
+            "rescue"
+          ]
+        }
+      },
+      "context": {
+        "note": [
+          "Вопрос относится к международным МППСС-72; специальные местные правила могут действовать в портах, на реках и иных акваториях. Применимость зависит от района плавания, а не только от флага.",
+          "This question concerns international COLREGs; special local rules may apply in ports, rivers and other waters. Applicability depends on the navigation area, not solely on flag."
+        ],
+        "sources": []
+      }
     }
   ]
 }
