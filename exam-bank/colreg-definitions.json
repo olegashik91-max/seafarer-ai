@@ -1,0 +1,269 @@
+{
+  "schema": 1,
+  "questions": [
+    {
+      "id": "colreg-rule3-b",
+      "topic": "conventions",
+      "roles": [
+        "all"
+      ],
+      "level": 1,
+      "q": [
+        "Что определяет судно с механическим двигателем в МППСС-72?",
+        "Under COLREG, what defines a power-driven vessel?",
+        [
+          "Движение за счёт механического двигателя",
+          "Наличие двигателя, который не используется",
+          "Наличие парусов"
+        ],
+        [
+          "Propulsion by machinery",
+          "An unused installed engine",
+          "Having sails"
+        ],
+        0
+      ],
+      "why": [
+        "Определение связано со способом движения судна.",
+        "The definition concerns propulsion by machinery."
+      ],
+      "source": {
+        "url": "https://www.navcen.uscg.gov/navigation-rules-amalgamated",
+        "section": "COLREG 3(b)",
+        "checked": "2026-12-05"
+      },
+      "status": "practice"
+    },
+    {
+      "id": "colreg-rule3-c",
+      "topic": "conventions",
+      "roles": [
+        "all"
+      ],
+      "level": 2,
+      "q": [
+        "Судно идёт под парусом, но одновременно использует двигатель для движения. Считается ли оно парусным по правилу 3(c)?",
+        "A vessel is under sail and also uses its propulsion engine. Is it a sailing vessel under Rule 3(c)?",
+        [
+          "Да, если паруса подняты",
+          "Нет, пока используется двигатель",
+          "Да, если длина менее 20 м"
+        ],
+        [
+          "Yes, if sails are set",
+          "No, while using its propulsion machinery",
+          "Yes, if under 20 m"
+        ],
+        1
+      ],
+      "why": [
+        "Парусным считается судно под парусами, когда движитель, если он имеется, не используется.",
+        "The definition excludes a vessel using its propulsion machinery."
+      ],
+      "source": {
+        "url": "https://www.navcen.uscg.gov/navigation-rules-amalgamated",
+        "section": "COLREG 3(c)",
+        "checked": "2026-12-05"
+      },
+      "status": "practice"
+    },
+    {
+      "id": "colreg-rule3-i",
+      "topic": "conventions",
+      "roles": [
+        "all"
+      ],
+      "level": 2,
+      "q": [
+        "Судно остановилось в воде, но не стоит на якоре, не пришвартовано к берегу и не на мели. Каков его статус по правилу 3(i)?",
+        "A vessel is stopped in the water, not anchored, secured to shore or aground. What is its status under Rule 3(i)?",
+        [
+          "На якоре",
+          "На мели",
+          "На ходу"
+        ],
+        [
+          "At anchor",
+          "Aground",
+          "Underway"
+        ],
+        2
+      ],
+      "why": [
+        "Статус «на ходу» не обязательно означает наличие хода относительно воды.",
+        "Underway does not necessarily mean making way through the water."
+      ],
+      "source": {
+        "url": "https://www.navcen.uscg.gov/navigation-rules-amalgamated",
+        "section": "COLREG 3(i)",
+        "checked": "2026-12-05"
+      },
+      "status": "practice"
+    },
+    {
+      "id": "colreg-rule3-j",
+      "topic": "conventions",
+      "roles": [
+        "all"
+      ],
+      "level": 1,
+      "q": [
+        "Что подразумевается под длиной судна в правиле 3(j)?",
+        "What does vessel length mean in Rule 3(j)?",
+        [
+          "Наибольшая длина",
+          "Длина ватерлинии",
+          "Длина между перпендикулярами"
+        ],
+        [
+          "Length overall",
+          "Waterline length",
+          "Length between perpendiculars"
+        ],
+        0
+      ],
+      "why": [
+        "Для МППСС используется наибольшая длина.",
+        "COLREG uses length overall."
+      ],
+      "source": {
+        "url": "https://www.navcen.uscg.gov/navigation-rules-amalgamated",
+        "section": "COLREG 3(j)",
+        "checked": "2026-12-05"
+      },
+      "status": "practice"
+    },
+    {
+      "id": "colreg-rule3-k",
+      "topic": "conventions",
+      "roles": [
+        "all"
+      ],
+      "level": 2,
+      "q": [
+        "Два судна обнаруживают друг друга только радиолокатором. Считаются ли они находящимися на виду друг у друга по правилу 3(k)?",
+        "Two vessels detect each other only by radar. Are they in sight of one another under Rule 3(k)?",
+        [
+          "Да",
+          "Нет",
+          "Да, если дистанция меньше мили"
+        ],
+        [
+          "Yes",
+          "No",
+          "Yes, if closer than one mile"
+        ],
+        1
+      ],
+      "why": [
+        "Нахождение на виду связано с возможностью визуального наблюдения.",
+        "Being in sight requires visual observation."
+      ],
+      "source": {
+        "url": "https://www.navcen.uscg.gov/navigation-rules-amalgamated",
+        "section": "COLREG 3(k)",
+        "checked": "2026-12-05"
+      },
+      "status": "practice"
+    },
+    {
+      "id": "colreg-rule3-d",
+      "topic": "conventions",
+      "roles": [
+        "all"
+      ],
+      "level": 3,
+      "q": [
+        "Рыбалка с использованием снасти, не ограничивающей маневренность судна: относится ли она к определению судна, занятого ловом рыбы, по правилу 3(d)?",
+        "Fishing with gear that does not restrict manoeuvrability: does it meet the Rule 3(d) definition of a vessel engaged in fishing?",
+        [
+          "Да, любой лов подходит",
+          "Да, если лов коммерческий",
+          "Нет"
+        ],
+        [
+          "Yes, any fishing qualifies",
+          "Yes, if commercial",
+          "No"
+        ],
+        2
+      ],
+      "why": [
+        "Для этого определения снасть должна ограничивать маневренность.",
+        "This definition requires gear that restricts manoeuvrability."
+      ],
+      "source": {
+        "url": "https://www.navcen.uscg.gov/navigation-rules-amalgamated",
+        "section": "COLREG 3(d)",
+        "checked": "2026-12-05"
+      },
+      "status": "practice"
+    },
+    {
+      "id": "colreg-rule32-b",
+      "topic": "conventions",
+      "roles": [
+        "all"
+      ],
+      "level": 1,
+      "q": [
+        "Какова приблизительная длительность короткого звукового сигнала по правилу 32(b)?",
+        "Approximately how long is a short blast under Rule 32(b)?",
+        [
+          "1 секунда",
+          "3 секунды",
+          "6 секунд"
+        ],
+        [
+          "1 second",
+          "3 seconds",
+          "6 seconds"
+        ],
+        0
+      ],
+      "why": [
+        "Короткий сигнал длится около секунды.",
+        "A short blast lasts roughly one second."
+      ],
+      "source": {
+        "url": "https://www.navcen.uscg.gov/navigation-rules-amalgamated",
+        "section": "COLREG 32(b)",
+        "checked": "2026-12-05"
+      },
+      "status": "practice"
+    },
+    {
+      "id": "colreg-rule32-c",
+      "topic": "conventions",
+      "roles": [
+        "all"
+      ],
+      "level": 1,
+      "q": [
+        "Каков диапазон длительности продолжительного звукового сигнала по правилу 32(c)?",
+        "What is the duration range of a prolonged blast under Rule 32(c)?",
+        [
+          "1–2 секунды",
+          "4–6 секунд",
+          "8–10 секунд"
+        ],
+        [
+          "1–2 seconds",
+          "4–6 seconds",
+          "8–10 seconds"
+        ],
+        1
+      ],
+      "why": [
+        "Продолжительный сигнал имеет длительность от четырёх до шести секунд.",
+        "A prolonged blast lasts four to six seconds."
+      ],
+      "source": {
+        "url": "https://www.navcen.uscg.gov/navigation-rules-amalgamated",
+        "section": "COLREG 32(c)",
+        "checked": "2026-12-05"
+      },
+      "status": "practice"
+    }
+  ]
+}
