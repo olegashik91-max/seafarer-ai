@@ -68,3 +68,8 @@ Backup acceptance testing now includes actual JSON download, valid replacement a
 
 ### Paused by project owner — 2026-12-05
 Further exam question authoring and catalog expansion are deferred until explicitly resumed. Preserve the existing question bank and the 10,000-question long-term target. Continue other platform development; do not start additional question batches automatically.
+
+
+## Account activation gate
+
+See `firebase/ACCOUNT_SETUP.md`. Public Firebase Web App config and owner-approved Authentication settings are required. Registration stays inactive; CSP changes must be restricted to actual project endpoints and tested before activation. Account controls now report offline state and explain session-only login and non-isolated local records. Firestore remains disabled.
