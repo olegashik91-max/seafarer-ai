@@ -52,6 +52,17 @@ jobs:
           cp "$D/LICENSE" _site/pdf/LICENSE.txt
           node -e 'const p=require(process.argv[1]+"/build/pdfmake"); const v=require(process.argv[1]+"/build/vfs_fonts"); p.addVirtualFileSystem(v); p.createPdf({content:["Морская анкета — Seafarer CV"],defaultStyle:{font:"Roboto"}}).getBuffer(b=>{if(b.length<1000||b.toString("ascii",0,5)!=="%PDF-")process.exit(1);require("fs").writeFileSync("/tmp/test-seafarer.pdf",b); console.log("Bilingual PDF generation passed")});' "$D"
           test -s /tmp/test-seafarer.pdf
+      - name: Package local PDF reader
+        run: |
+          set -eu
+          npm install --prefix /tmp/seafarer-pdfreader --no-save --ignore-scripts --no-audit --no-fund pdfjs-dist@4.10.38
+          D=/tmp/seafarer-pdfreader/node_modules/pdfjs-dist
+          mkdir -p _site/pdfreader
+          cp "$D/legacy/build/pdf.mjs" "$D/legacy/build/pdf.worker.mjs" _site/pdfreader/
+          cp -r "$D/cmaps" "$D/standard_fonts" _site/pdfreader/
+          cp "$D/LICENSE" _site/pdfreader/LICENSE.txt
+          test -s _site/pdfreader/pdf.mjs
+          test -s _site/pdfreader/pdf.worker.mjs
       - name: Refresh job feed
         id: feed
         run: |
