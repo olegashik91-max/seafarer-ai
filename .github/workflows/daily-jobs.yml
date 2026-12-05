@@ -71,6 +71,10 @@ jobs:
           python3 scripts/refresh_jobs.py
           test -s _site/jobs.json
           echo "sha=$(sha256sum _site/jobs.json | cut -d' ' -f1)" >> "$GITHUB_OUTPUT"
+      - name: Package and validate offline mode
+        run: |
+          python3 scripts/build_offline.py
+          node --check _site/sw.js
       - uses: actions/upload-pages-artifact@v3
         with:
           path: _site
