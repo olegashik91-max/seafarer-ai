@@ -1,0 +1,413 @@
+{
+  "schema": 1,
+  "questions": [
+    {
+      "id": "eto-ohm-current",
+      "topic": "eto",
+      "roles": [
+        "eto",
+        "engine"
+      ],
+      "level": 2,
+      "q": [
+        "Какой ток протекает через резистор 12 Ом при постоянном напряжении 24 В?",
+        "What current flows through a 12 Ω resistor at a constant 24 V?",
+        [
+          "2 А",
+          "0,5 А",
+          "12 А"
+        ],
+        [
+          "2 A",
+          "0.5 A",
+          "12 A"
+        ],
+        0
+      ],
+      "why": [
+        "I = U/R = 24/12 = 2 А.",
+        "I = V/R = 24/12 = 2 A."
+      ],
+      "source": {
+        "url": "https://openstax.org/books/college-physics-2e/pages/20-2-ohms-law-resistance-and-simple-circuits",
+        "section": "OpenStax College Physics 2e §20.2",
+        "checked": "2026-12-05"
+      },
+      "status": "practice"
+    },
+    {
+      "id": "eto-ohm-voltage",
+      "topic": "eto",
+      "roles": [
+        "eto",
+        "engine"
+      ],
+      "level": 2,
+      "q": [
+        "Каково напряжение на резисторе 8 Ом при токе 3 А?",
+        "What is the voltage across an 8 Ω resistor carrying 3 A?",
+        [
+          "2,67 В",
+          "24 В",
+          "11 В"
+        ],
+        [
+          "2.67 V",
+          "24 V",
+          "11 V"
+        ],
+        1
+      ],
+      "why": [
+        "U = IR = 3 × 8 = 24 В.",
+        "V = IR = 3 × 8 = 24 V."
+      ],
+      "source": {
+        "url": "https://openstax.org/books/college-physics-2e/pages/20-2-ohms-law-resistance-and-simple-circuits",
+        "section": "OpenStax College Physics 2e §20.2",
+        "checked": "2026-12-05"
+      },
+      "status": "practice"
+    },
+    {
+      "id": "eto-ohm-resistance",
+      "topic": "eto",
+      "roles": [
+        "eto",
+        "engine"
+      ],
+      "level": 2,
+      "q": [
+        "Каково сопротивление омического элемента при 48 В и 4 А?",
+        "What is the resistance of an ohmic element at 48 V and 4 A?",
+        [
+          "192 Ом",
+          "44 Ом",
+          "12 Ом"
+        ],
+        [
+          "192 Ω",
+          "44 Ω",
+          "12 Ω"
+        ],
+        2
+      ],
+      "why": [
+        "R = U/I = 48/4 = 12 Ом.",
+        "R = V/I = 48/4 = 12 Ω."
+      ],
+      "source": {
+        "url": "https://openstax.org/books/college-physics-2e/pages/20-2-ohms-law-resistance-and-simple-circuits",
+        "section": "OpenStax College Physics 2e §20.2",
+        "checked": "2026-12-05"
+      },
+      "status": "practice"
+    },
+    {
+      "id": "eto-dc-power",
+      "topic": "eto",
+      "roles": [
+        "eto",
+        "engine"
+      ],
+      "level": 2,
+      "q": [
+        "Какова мощность нагрузки постоянного тока при 24 В и 5 А?",
+        "What is the power of a DC load at 24 V and 5 A?",
+        [
+          "120 Вт",
+          "4,8 Вт",
+          "29 Вт"
+        ],
+        [
+          "120 W",
+          "4.8 W",
+          "29 W"
+        ],
+        0
+      ],
+      "why": [
+        "P = UI = 24 × 5 = 120 Вт.",
+        "P = VI = 24 × 5 = 120 W."
+      ],
+      "source": {
+        "url": "https://openstax.org/books/college-physics/pages/20-4-electric-power-and-energy",
+        "section": "OpenStax College Physics §20.4",
+        "checked": "2026-12-05"
+      },
+      "status": "practice"
+    },
+    {
+      "id": "eto-resistive-loss",
+      "topic": "eto",
+      "roles": [
+        "eto",
+        "engine"
+      ],
+      "level": 3,
+      "q": [
+        "Какова мощность, рассеиваемая резистором 5 Ом при токе 4 А?",
+        "What power is dissipated by a 5 Ω resistor carrying 4 A?",
+        [
+          "20 Вт",
+          "80 Вт",
+          "1,25 Вт"
+        ],
+        [
+          "20 W",
+          "80 W",
+          "1.25 W"
+        ],
+        1
+      ],
+      "why": [
+        "P = I²R = 16 × 5 = 80 Вт.",
+        "P = I²R = 16 × 5 = 80 W."
+      ],
+      "source": {
+        "url": "https://openstax.org/books/college-physics/pages/20-4-electric-power-and-energy",
+        "section": "OpenStax College Physics §20.4",
+        "checked": "2026-12-05"
+      },
+      "status": "practice"
+    },
+    {
+      "id": "eto-energy",
+      "topic": "eto",
+      "roles": [
+        "eto",
+        "engine"
+      ],
+      "level": 2,
+      "q": [
+        "Сколько энергии потребляет нагрузка 2 кВт за 3 часа при постоянной мощности?",
+        "How much energy does a 2 kW load consume in 3 hours at constant power?",
+        [
+          "2 кВт·ч",
+          "1,5 кВт·ч",
+          "6 кВт·ч"
+        ],
+        [
+          "2 kWh",
+          "1.5 kWh",
+          "6 kWh"
+        ],
+        2
+      ],
+      "why": [
+        "E = Pt = 2 × 3 = 6 кВт·ч.",
+        "E = Pt = 2 × 3 = 6 kWh."
+      ],
+      "source": {
+        "url": "https://openstax.org/books/college-physics/pages/20-4-electric-power-and-energy",
+        "section": "OpenStax College Physics §20.4",
+        "checked": "2026-12-05"
+      },
+      "status": "practice"
+    },
+    {
+      "id": "eto-series-r",
+      "topic": "eto",
+      "roles": [
+        "eto",
+        "engine"
+      ],
+      "level": 2,
+      "q": [
+        "Два резистора 6 и 9 Ом соединены последовательно. Каково суммарное сопротивление?",
+        "Two resistors of 6 Ω and 9 Ω are in series. What is their total resistance?",
+        [
+          "15 Ом",
+          "3,6 Ом",
+          "3 Ом"
+        ],
+        [
+          "15 Ω",
+          "3.6 Ω",
+          "3 Ω"
+        ],
+        0
+      ],
+      "why": [
+        "При последовательном соединении сопротивления складываются.",
+        "Series resistances add."
+      ],
+      "source": {
+        "url": "https://openstax.org/books/college-physics-2e/pages/21-1-resistors-in-series-and-parallel",
+        "section": "OpenStax College Physics 2e §21.1",
+        "checked": "2026-12-05"
+      },
+      "status": "practice"
+    },
+    {
+      "id": "eto-parallel-r",
+      "topic": "eto",
+      "roles": [
+        "eto",
+        "engine"
+      ],
+      "level": 3,
+      "q": [
+        "Два резистора по 12 Ом соединены параллельно. Каково эквивалентное сопротивление?",
+        "Two 12 Ω resistors are connected in parallel. What is their equivalent resistance?",
+        [
+          "24 Ом",
+          "6 Ом",
+          "12 Ом"
+        ],
+        [
+          "24 Ω",
+          "6 Ω",
+          "12 Ω"
+        ],
+        1
+      ],
+      "why": [
+        "Для двух одинаковых параллельных резисторов Rэкв = R/2.",
+        "Two equal parallel resistors have equivalent resistance R/2."
+      ],
+      "source": {
+        "url": "https://openstax.org/books/college-physics-2e/pages/21-1-resistors-in-series-and-parallel",
+        "section": "OpenStax College Physics 2e §21.1",
+        "checked": "2026-12-05"
+      },
+      "status": "practice"
+    },
+    {
+      "id": "eto-series-current",
+      "topic": "eto",
+      "roles": [
+        "eto",
+        "engine"
+      ],
+      "level": 2,
+      "q": [
+        "Как соотносятся токи через два резистора в одной последовательной цепи без ответвлений?",
+        "How do currents through two resistors in an unbranched series circuit compare?",
+        [
+          "Больший резистор всегда имеет больший ток",
+          "Токи всегда различны",
+          "Ток одинаков"
+        ],
+        [
+          "The larger resistor always carries more current",
+          "Currents are always different",
+          "Current is the same"
+        ],
+        2
+      ],
+      "why": [
+        "В цепи без ответвлений через элементы проходит один и тот же ток.",
+        "The same current passes through unbranched series elements."
+      ],
+      "source": {
+        "url": "https://openstax.org/books/college-physics-2e/pages/21-1-resistors-in-series-and-parallel",
+        "section": "OpenStax College Physics 2e §21.1",
+        "checked": "2026-12-05"
+      },
+      "status": "practice"
+    },
+    {
+      "id": "eto-parallel-voltage",
+      "topic": "eto",
+      "roles": [
+        "eto",
+        "engine"
+      ],
+      "level": 2,
+      "q": [
+        "Как соотносятся напряжения на двух резисторах, подключённых к одной паре узлов?",
+        "How do voltages across two resistors connected to the same pair of nodes compare?",
+        [
+          "Одинаковы",
+          "Всегда обратно пропорциональны сопротивлению",
+          "Всегда различны"
+        ],
+        [
+          "Equal",
+          "Always inversely proportional to resistance",
+          "Always different"
+        ],
+        0
+      ],
+      "why": [
+        "При параллельном соединении разность потенциалов на ветвях одинакова.",
+        "Parallel branches share the same potential difference."
+      ],
+      "source": {
+        "url": "https://openstax.org/books/college-physics-2e/pages/21-1-resistors-in-series-and-parallel",
+        "section": "OpenStax College Physics 2e §21.1",
+        "checked": "2026-12-05"
+      },
+      "status": "practice"
+    },
+    {
+      "id": "eto-frequency",
+      "topic": "eto",
+      "roles": [
+        "eto",
+        "engine"
+      ],
+      "level": 1,
+      "q": [
+        "Что означает частота переменного тока 50 Гц?",
+        "What does a 50 Hz AC frequency mean?",
+        [
+          "50 вольт",
+          "50 полных циклов в секунду",
+          "50 ампер"
+        ],
+        [
+          "50 volts",
+          "50 complete cycles per second",
+          "50 amperes"
+        ],
+        1
+      ],
+      "why": [
+        "Герц обозначает один цикл в секунду.",
+        "One hertz is one cycle per second."
+      ],
+      "source": {
+        "url": "https://openstax.org/books/college-physics-2e/pages/20-introduction-to-electric-current-resistance-and-ohms-law",
+        "section": "OpenStax College Physics 2e Ch.20",
+        "checked": "2026-12-05"
+      },
+      "status": "practice"
+    },
+    {
+      "id": "eto-thermal-inspection",
+      "topic": "eto",
+      "roles": [
+        "eto",
+        "engine"
+      ],
+      "level": 2,
+      "q": [
+        "Какой диагностический метод рассматривается в морском руководстве MGN 132 для обслуживания электрооборудования?",
+        "Which diagnostic method is discussed in marine guidance MGN 132 for electrical maintenance?",
+        [
+          "Измерение осадки",
+          "Анализ цвета топлива",
+          "Тепловизионное обследование"
+        ],
+        [
+          "Draught measurement",
+          "Fuel colour analysis",
+          "Thermographic inspection"
+        ],
+        2
+      ],
+      "why": [
+        "Термография помогает выявлять аномальный нагрев; обследование выполняется компетентным персоналом по безопасным процедурам.",
+        "Thermography can reveal abnormal heating; competent personnel follow safe procedures."
+      ],
+      "source": {
+        "url": "https://www.gov.uk/government/publications/mgn-132-electrical-equipment-maintenance-and-incidents",
+        "section": "MCA MGN 132: Electrical equipment",
+        "checked": "2026-12-05"
+      },
+      "status": "practice"
+    }
+  ]
+}
