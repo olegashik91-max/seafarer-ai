@@ -48,3 +48,14 @@ for(const body of [{texts:['contact@example.com']},{texts:['123456789']},{texts:
 const altered=await worker.fetch(translateReq({texts:['STCW 2010']}),{...env,AI:{run:async()=>({response:'["STCW 2020"]'})}});
 assert.deepEqual(await altered.json(),{translations:[null]});
 console.log('CV translation tests passed');
+
+const contractReq=(body,secret=code)=>new Request('https://test.example/contract-review',{method:'POST',headers:{Origin:origin,'Content-Type':'application/json',Authorization:'Bearer '+secret},body:JSON.stringify(body)});
+const clause={text:'Basic wages: 2000 USD per month.',language:'ru'};
+const review={translation:'Основная зарплата: 2000 USD в месяц.',explanation:'Указана основная зарплата.',questions:['Включены ли сверхурочные?']};
+const contractEnv={...env,AI:{run:async()=>({response:JSON.stringify(review)})}};
+const reviewed=await worker.fetch(contractReq(clause),contractEnv);
+assert.equal(reviewed.status,200);assert.deepEqual(await reviewed.json(),review);
+assert.equal((await worker.fetch(contractReq(clause,'wrong'),contractEnv)).status,401);
+for(const body of [{text:'Email: test@example.com',language:'ru'},{text:'Passport: 123456789',language:'ru'},{text:'x'.repeat(1801),language:'ru'},{...clause,extra:true},{...clause,language:'de'}])assert.equal((await worker.fetch(contractReq(body),contractEnv)).status,400);
+assert.equal((await worker.fetch(contractReq(clause),{...contractEnv,AI:{run:async()=>({response:JSON.stringify({...review,translation:'Зарплата 3000 USD.'})})}})).status,502);
+console.log('Contract review validation tests passed');
