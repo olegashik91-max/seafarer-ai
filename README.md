@@ -56,3 +56,8 @@ Service worker caches only an explicit versioned list of public same-origin asse
 ## Website completion before native apps
 
 Native Android/iOS development is deferred until the web version is finished. The home screen groups all 13 existing sections into Employment, My workspace, Learning, and Support and tools; no section is removed. A Playwright Chromium smoke test is required before deployment, covering mobile-size navigation, RU/EN, font and theme controls, calendar persistence and offline reload, and vacancy suppression offline. This is a smoke test, not comprehensive device, accessibility, security or functional acceptance testing. Account/cloud, mail attachments, push, monetization and exam expansion remain deferred as previously documented.
+
+
+## User preferences and local data controls
+
+Language, normal/large text and light/dark theme are persisted locally; existing header controls and workspace selectors stay synchronized. A versioned local JSON backup contains only saved CVs (including stored portraits), document metadata, saved jobs, reminders, English progress, calendar events, exam statistics and preferences; no credentials, unsaved edits, scanned documents or email drafts. Explicit confirmation for download and replacement; 8 MB file limit, schema validation and allowlisted record reconstruction. Restore replaces the saved records and reloads, with best-effort rollback on storage failure. Two confirmations for local personal data deletion, retaining appearance preferences and unrelated browser storage. This is not cloud sync or encrypted storage. Browser testing still required. Exam bank and native app development remain paused.
