@@ -29,6 +29,16 @@ try{
  await page.waitForFunction(()=>!!navigator.serviceWorker.controller,{},{timeout:90000});
  await context.setOffline(true);await page.reload({waitUntil:'domcontentloaded'});await page.locator('#tiles button').first().waitFor();await page.locator('#tiles [data-destination="cab"]').click();assert.match(await page.locator('#calDayEvents').innerText(),/Offline smoke test/);
  await page.locator('#cab > .back').click();await page.locator('#tiles [data-destination="search"]').click();assert.equal(await page.locator('#results article').count(),0);
+ await page.locator('#search > .back').click();await page.locator('#tiles [data-destination="cab"]').click();
+ await page.locator('#prefLanguage').selectOption('en');await page.locator('#prefFont').selectOption('large');await page.locator('#prefTheme').selectOption('dark');
+ await page.reload({waitUntil:'domcontentloaded'});await page.locator('#tiles button').first().waitFor();
+ assert.equal(await page.locator('html').getAttribute('lang'),'en');assert.equal(await page.locator('#font').getAttribute('aria-pressed'),'true');assert.equal(await page.locator('body').evaluate(x=>x.classList.contains('dark')),true);
+ await page.locator('#tiles [data-destination="cab"]').click();
+ const snapshot=await page.evaluate(()=>backupCapture());assert.equal(snapshot.format,'seafarer-ai-local-backup');assert.equal(snapshot.data.calendar[0].title,'Offline smoke test');assert.equal(snapshot.data.preferences.language,'en');
+ const bad=await page.evaluate(()=>{try{backupNormalize({format:'seafarer-ai-local-backup',schema:1,data:{}});return false}catch{return true}});assert.equal(bad,true,'incomplete backup rejected');
+ await page.locator('#backupFile').setInputFiles({name:'invalid.json',mimeType:'application/json',buffer:Buffer.from('{}')});await page.locator('#backupRestore').click();assert.match(await page.locator('#prefStatus').innerText(),/not a valid Seafarer AI backup/);
+ const original=await page.evaluate(()=>backupCapture());assert.deepEqual(original,snapshot,'invalid restore leaves saved data unchanged');
+ console.log('Preferences persisted and invalid backup rejected without replacement');
  assert.deepEqual(errors,[],'uncaught browser errors');
  console.log('Browser smoke: 13 sections, RU/EN, font, theme, calendar persistence, offline reload and vacancy suppression passed');
  await context.close();
