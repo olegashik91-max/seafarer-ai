@@ -1,0 +1,475 @@
+{
+  "schema": 1,
+  "questions": [
+    {
+      "id": "fleet-lift",
+      "topic": "fleet",
+      "roles": [
+        "service",
+        "cook",
+        "master",
+        "officer",
+        "ab",
+        "os",
+        "bosun",
+        "cadet",
+        "deckhand",
+        "security",
+        "engine",
+        "motor",
+        "eto",
+        "fitter",
+        "other"
+      ],
+      "level": 1,
+      "q": [
+        "Что определяет возможность использования пассажирского лифта при аварии?",
+        "What determines whether a passenger lift may be used in an emergency?",
+        [
+          "Судовые аварийные инструкции и ограничения",
+          "Желание пассажира",
+          "Расстояние до каюты"
+        ],
+        [
+          "Ship emergency instructions and restrictions",
+          "Passenger preference",
+          "Distance to the cabin"
+        ],
+        0
+      ],
+      "why": [
+        "Персонал должен знать ограничения применения лифтов при аварии.",
+        "Personnel must know emergency restrictions on lift use."
+      ],
+      "source": {
+        "url": "https://www.imorules.com/Chunk1484089077.html",
+        "section": "A-V/2 paragraph 1",
+        "checked": "2026-12-05"
+      },
+      "status": "practice"
+    },
+    {
+      "id": "fleet-gestures",
+      "topic": "fleet",
+      "roles": [
+        "service",
+        "cook",
+        "master",
+        "officer",
+        "ab",
+        "os",
+        "bosun",
+        "cadet",
+        "deckhand",
+        "security",
+        "engine",
+        "motor",
+        "eto",
+        "fitter",
+        "other"
+      ],
+      "level": 2,
+      "q": [
+        "Как помочь пассажиру понять аварийное указание при языковом барьере?",
+        "How can emergency instructions be conveyed across a language barrier?",
+        [
+          "Повторять непонятные слова громче",
+          "Показать направление или действие понятным жестом",
+          "Отказаться от общения"
+        ],
+        [
+          "Repeat unfamiliar words louder",
+          "Demonstrate the direction or action using clear gestures",
+          "Stop communicating"
+        ],
+        1
+      ],
+      "why": [
+        "Невербальное объяснение дополняет устные инструкции.",
+        "Non-verbal guidance supplements spoken instructions."
+      ],
+      "source": {
+        "url": "https://www.imorules.com/Chunk1484089077.html",
+        "section": "A-V/2 paragraph 2",
+        "checked": "2026-12-05"
+      },
+      "status": "practice"
+    },
+    {
+      "id": "fleet-lifejacket-demo",
+      "topic": "fleet",
+      "roles": [
+        "service",
+        "cook",
+        "master",
+        "officer",
+        "ab",
+        "os",
+        "bosun",
+        "cadet",
+        "deckhand",
+        "security",
+        "engine",
+        "motor",
+        "eto",
+        "fitter",
+        "other"
+      ],
+      "level": 1,
+      "q": [
+        "Какую практическую помощь должен уметь оказать персонал, непосредственно обслуживающий пассажиров?",
+        "What practical assistance must direct passenger service staff be able to provide?",
+        [
+          "Управлять главным двигателем",
+          "Ремонтировать радиолокатор",
+          "Показать использование индивидуального спасательного средства"
+        ],
+        [
+          "Operate the main engine",
+          "Repair the radar",
+          "Demonstrate personal life-saving equipment"
+        ],
+        2
+      ],
+      "why": [
+        "Такая демонстрация предусмотрена подготовкой персонала обслуживания.",
+        "Such demonstration is part of direct passenger service safety training."
+      ],
+      "source": {
+        "url": "https://www.imorules.com/Chunk1484089077.html",
+        "section": "A-V/2 paragraph 2",
+        "checked": "2026-12-05"
+      },
+      "status": "practice"
+    },
+    {
+      "id": "fleet-escape-clear",
+      "topic": "fleet",
+      "roles": [
+        "service",
+        "cook",
+        "master",
+        "officer",
+        "ab",
+        "os",
+        "bosun",
+        "cadet",
+        "deckhand",
+        "security",
+        "engine",
+        "motor",
+        "eto",
+        "fitter",
+        "other"
+      ],
+      "level": 2,
+      "q": [
+        "Что важно для безопасного движения пассажиров к месту сбора?",
+        "What is important for safe passenger movement to a muster station?",
+        [
+          "Поддерживать пути эвакуации свободными",
+          "Размещать багаж на лестницах",
+          "Направлять всех обратно в каюты без указаний"
+        ],
+        [
+          "Keep escape routes unobstructed",
+          "Place luggage on stairways",
+          "Send everyone back to cabins without instructions"
+        ],
+        0
+      ],
+      "why": [
+        "Свободные проходы позволяют поддерживать организованное движение.",
+        "Clear passages support orderly movement."
+      ],
+      "source": {
+        "url": "https://www.imorules.com/Chunk1484089077.html",
+        "section": "Table A-V/2-1",
+        "checked": "2026-12-05"
+      },
+      "status": "practice"
+    },
+    {
+      "id": "fleet-crowd-orders",
+      "topic": "fleet",
+      "roles": [
+        "service",
+        "cook",
+        "master",
+        "officer",
+        "ab",
+        "os",
+        "bosun",
+        "cadet",
+        "deckhand",
+        "security",
+        "engine",
+        "motor",
+        "eto",
+        "fitter",
+        "other"
+      ],
+      "level": 2,
+      "q": [
+        "Какими должны быть команды экипажа пассажирам при организованном сборе?",
+        "How should crew issue instructions to passengers during mustering?",
+        [
+          "Противоречивыми",
+          "Краткими, ясными и спокойными",
+          "Максимально сложными"
+        ],
+        [
+          "Contradictory",
+          "Brief, clear and reassuring",
+          "As complicated as possible"
+        ],
+        1
+      ],
+      "why": [
+        "Понятные спокойные команды помогают поддерживать порядок.",
+        "Clear reassuring instructions help maintain order."
+      ],
+      "source": {
+        "url": "https://www.imorules.com/Chunk1484089077.html",
+        "section": "Table A-V/2-1",
+        "checked": "2026-12-05"
+      },
+      "status": "practice"
+    },
+    {
+      "id": "fleet-assist-mobility",
+      "topic": "fleet",
+      "roles": [
+        "service",
+        "cook",
+        "master",
+        "officer",
+        "ab",
+        "os",
+        "bosun",
+        "cadet",
+        "deckhand",
+        "security",
+        "engine",
+        "motor",
+        "eto",
+        "fitter",
+        "other"
+      ],
+      "level": 2,
+      "q": [
+        "Что следует учитывать при посадке и высадке пассажиров с ограниченной мобильностью?",
+        "What should be considered when embarking or disembarking passengers with limited mobility?",
+        [
+          "Помощь не нужна никому",
+          "Все обязаны двигаться с одинаковой скоростью",
+          "Индивидуальную потребность в помощи по судовым процедурам"
+        ],
+        [
+          "Nobody needs assistance",
+          "Everyone must move at the same speed",
+          "Individual assistance needs under ship procedures"
+        ],
+        2
+      ],
+      "why": [
+        "Подготовка предусматривает особое внимание людям, нуждающимся в помощи.",
+        "Training emphasizes passengers who need assistance."
+      ],
+      "source": {
+        "url": "https://www.imorules.com/Chunk1484089077.html",
+        "section": "A-V/2 paragraph 2",
+        "checked": "2026-12-05"
+      },
+      "status": "practice"
+    },
+    {
+      "id": "fleet-count",
+      "topic": "fleet",
+      "roles": [
+        "service",
+        "cook",
+        "master",
+        "officer",
+        "ab",
+        "os",
+        "bosun",
+        "cadet",
+        "deckhand",
+        "security",
+        "engine",
+        "motor",
+        "eto",
+        "fitter",
+        "other"
+      ],
+      "level": 2,
+      "q": [
+        "Для чего при сборе пассажиров могут использоваться пассажирские списки, когда это предусмотрено процедурой?",
+        "Why may passenger lists be used at muster when required by procedure?",
+        [
+          "Для учёта пассажиров",
+          "Для расчёта меню",
+          "Для проверки стоимости билетов"
+        ],
+        [
+          "To account for passengers",
+          "To calculate menus",
+          "To check ticket prices"
+        ],
+        0
+      ],
+      "why": [
+        "Учёт помогает определить, все ли пассажиры собраны.",
+        "Accounting helps establish whether passengers are accounted for."
+      ],
+      "source": {
+        "url": "https://www.imorules.com/Chunk1484089077.html",
+        "section": "Table A-V/2-1",
+        "checked": "2026-12-05"
+      },
+      "status": "practice"
+    },
+    {
+      "id": "fleet-designated-training",
+      "topic": "fleet",
+      "roles": [
+        "service",
+        "cook",
+        "master",
+        "officer",
+        "ab",
+        "os",
+        "bosun",
+        "cadet",
+        "deckhand",
+        "security",
+        "engine",
+        "motor",
+        "eto",
+        "fitter",
+        "other"
+      ],
+      "level": 3,
+      "q": [
+        "Какую специальную подготовку должен пройти сотрудник, назначенный расписанием по тревогам помогать пассажирам при аварии?",
+        "What specific training is required for a crew member assigned by the muster list to assist passengers in emergencies?",
+        [
+          "Только обучение продажам",
+          "Подготовку по управлению потоками пассажиров (crowd management)",
+          "Только курсы кулинарии"
+        ],
+        [
+          "Sales training only",
+          "Crowd management training",
+          "Cooking courses only"
+        ],
+        1
+      ],
+      "why": [
+        "STCW предусматривает crowd management для такого назначения.",
+        "STCW requires crowd management training for that assignment."
+      ],
+      "source": {
+        "url": "https://www.imorules.com/Chunk1484089077.html",
+        "section": "A-V/2 paragraph 3",
+        "checked": "2026-12-05"
+      },
+      "status": "practice"
+    },
+    {
+      "id": "fleet-hull-opening",
+      "topic": "fleet",
+      "roles": [
+        "service",
+        "cook",
+        "master",
+        "officer",
+        "ab",
+        "os",
+        "bosun",
+        "cadet",
+        "deckhand",
+        "security",
+        "engine",
+        "motor",
+        "eto",
+        "fitter",
+        "other"
+      ],
+      "level": 3,
+      "q": [
+        "Чем должен руководствоваться ответственный за закрытие носовых, кормовых или бортовых отверстий на судне ро-ро?",
+        "What must a person responsible for closing bow, stern or side openings on a ro-ro ship follow?",
+        [
+          "Расписанием питания",
+          "Указаниями пассажиров",
+          "Установленными судовыми процедурами закрытия и крепления"
+        ],
+        [
+          "Meal schedules",
+          "Passenger directions",
+          "Established ship procedures for closing and securing"
+        ],
+        2
+      ],
+      "why": [
+        "Подготовка предусматривает правильное выполнение судовых процедур для отверстий корпуса.",
+        "Training covers proper ship-specific procedures for hull openings."
+      ],
+      "source": {
+        "url": "https://www.imorules.com/Chunk1484089077.html",
+        "section": "A-V/2 paragraph 5",
+        "checked": "2026-12-05"
+      },
+      "status": "practice"
+    },
+    {
+      "id": "fleet-drills",
+      "topic": "fleet",
+      "roles": [
+        "service",
+        "cook",
+        "master",
+        "officer",
+        "ab",
+        "os",
+        "bosun",
+        "cadet",
+        "deckhand",
+        "security",
+        "engine",
+        "motor",
+        "eto",
+        "fitter",
+        "other"
+      ],
+      "level": 2,
+      "q": [
+        "Зачем организуют аварийные учения на пассажирском судне?",
+        "Why are emergency drills organized on passenger ships?",
+        [
+          "Для поддержания готовности и отработки процедур",
+          "Для замены всех аварийных инструкций",
+          "Только для развлечения пассажиров"
+        ],
+        [
+          "To maintain readiness and practise procedures",
+          "To replace all emergency instructions",
+          "Only to entertain passengers"
+        ],
+        0
+      ],
+      "why": [
+        "Учения помогают поддерживать готовность и выявлять недостатки.",
+        "Drills maintain readiness and help identify deficiencies."
+      ],
+      "source": {
+        "url": "https://www.imorules.com/Chunk1484089077.html",
+        "section": "Table A-V/2-2",
+        "checked": "2026-12-05"
+      },
+      "status": "practice"
+    }
+  ]
+}
