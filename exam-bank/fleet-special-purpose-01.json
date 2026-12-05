@@ -1,0 +1,263 @@
+{
+  "schema": 1,
+  "questions": [
+    {
+      "id": "fleet-special-ip-purpose",
+      "topic": "fleet",
+      "roles": [
+        "master",
+        "officer",
+        "ab",
+        "os",
+        "bosun",
+        "deckhand",
+        "cadet",
+        "engine",
+        "eto",
+        "motor",
+        "other"
+      ],
+      "level": 2,
+      "q": [
+        "Какова основная цель Международного кодекса IP?",
+        "What is the main purpose of the International IP Code?",
+        [
+          "Обеспечить безопасность перевозки промышленного персонала",
+          "Регулировать меню пассажирских ресторанов",
+          "Устанавливать тарифы на топливо"
+        ],
+        [
+          "Safeguard transport of industrial personnel",
+          "Regulate passenger restaurant menus",
+          "Set fuel prices"
+        ],
+        0
+      ],
+      "why": [
+        "Кодекс учитывает особые риски перевозки и пересадки работников морских объектов.",
+        "The code addresses specific risks of transporting and transferring offshore workers."
+      ],
+      "source": {
+        "url": "https://www.imo.org/en/mediacentre/pressbriefings/pages/msc106.aspx",
+        "section": "IMO MSC 106: IP Code: IP Code",
+        "checked": "2026-12-05"
+      },
+      "status": "practice"
+    },
+    {
+      "id": "fleet-special-sps",
+      "topic": "fleet",
+      "roles": [
+        "master",
+        "officer",
+        "ab",
+        "os",
+        "bosun",
+        "deckhand",
+        "cadet",
+        "engine",
+        "eto",
+        "motor",
+        "other"
+      ],
+      "level": 2,
+      "q": [
+        "Какие суда, помимо офшорных, могут подпадать под Кодекс SPS в зависимости от применимости?",
+        "Besides offshore vessels, which ships may fall under the SPS Code where applicable?",
+        [
+          "Только прогулочные лодки",
+          "Научно-исследовательские суда и кабелеукладчики",
+          "Только рыболовные шлюпки"
+        ],
+        [
+          "Recreational boats only",
+          "Research and cable-laying vessels",
+          "Fishing dinghies only"
+        ],
+        1
+      ],
+      "why": [
+        "Применимость зависит от назначения судна и установленных критериев.",
+        "Applicability depends on vessel purpose and the established criteria."
+      ],
+      "source": {
+        "url": "https://www.gov.uk/government/publications/mgn-701-m-application-of-the-industrial-personnel-code-and-the-special-purpose-ships-code/mgn-701-m-application-of-the-industrial-personnel-code-and-the-special-purpose-ships-code",
+        "section": "MCA MGN 701(M): 1.5",
+        "checked": "2026-12-05"
+      },
+      "status": "practice"
+    },
+    {
+      "id": "fleet-special-stop-transfer",
+      "topic": "fleet",
+      "roles": [
+        "master",
+        "officer",
+        "ab",
+        "os",
+        "bosun",
+        "deckhand",
+        "cadet",
+        "engine",
+        "eto",
+        "motor",
+        "other"
+      ],
+      "level": 2,
+      "q": [
+        "Кто вправе остановить пересадку промышленного персонала, если капитан считает её небезопасной?",
+        "Who has authority to stop an industrial personnel transfer when the master considers it unsafe?",
+        [
+          "Только поставщик питания",
+          "Только пассажир с билетом",
+          "Капитан судна"
+        ],
+        [
+          "Only the catering supplier",
+          "Only a ticketed passenger",
+          "The ship's master"
+        ],
+        2
+      ],
+      "why": [
+        "Капитан несёт конечную ответственность за безопасность людей на борту.",
+        "The master has ultimate responsibility for persons on board."
+      ],
+      "source": {
+        "url": "https://www.gov.uk/government/publications/mgn-701-m-application-of-the-industrial-personnel-code-and-the-special-purpose-ships-code/mgn-701-m-application-of-the-industrial-personnel-code-and-the-special-purpose-ships-code",
+        "section": "MCA MGN 701(M): 2.9",
+        "checked": "2026-12-05"
+      },
+      "status": "practice"
+    },
+    {
+      "id": "fleet-special-transfer-route",
+      "topic": "fleet",
+      "roles": [
+        "master",
+        "officer",
+        "ab",
+        "os",
+        "bosun",
+        "deckhand",
+        "cadet",
+        "engine",
+        "eto",
+        "motor",
+        "other"
+      ],
+      "level": 1,
+      "q": [
+        "Каким должен быть путь к месту пересадки промышленного персонала?",
+        "What should the access route to an industrial personnel transfer arrangement be like?",
+        [
+          "Безопасным и свободным от препятствий",
+          "Занятым незакреплённым грузом",
+          "Доступным только по случаю"
+        ],
+        [
+          "Safe and unobstructed",
+          "Blocked by unsecured cargo",
+          "Available only occasionally"
+        ],
+        0
+      ],
+      "why": [
+        "Свободный путь снижает риск травм при перемещении.",
+        "Unobstructed access reduces injury risks during movement."
+      ],
+      "source": {
+        "url": "https://www.gov.uk/government/publications/mgn-701-m-application-of-the-industrial-personnel-code-and-the-special-purpose-ships-code/mgn-701-m-application-of-the-industrial-personnel-code-and-the-special-purpose-ships-code",
+        "section": "MCA MGN 701(M): 2.11.3–2.11.4",
+        "checked": "2026-12-05"
+      },
+      "status": "practice"
+    },
+    {
+      "id": "fleet-special-transfer-comms",
+      "topic": "fleet",
+      "roles": [
+        "master",
+        "officer",
+        "ab",
+        "os",
+        "bosun",
+        "deckhand",
+        "cadet",
+        "engine",
+        "eto",
+        "motor",
+        "other"
+      ],
+      "level": 2,
+      "q": [
+        "Какая связь необходима при пересадке с помощью устройства морской установки?",
+        "What communication is needed during a transfer using equipment provided by an offshore installation?",
+        [
+          "Связь только после окончания работ",
+          "Постоянная чёткая связь ответственного на установке с мостиком судна",
+          "Только личные сообщения пассажиров"
+        ],
+        [
+          "Communication only after completion",
+          "Continuous clear communication between the responsible installation officer and vessel bridge",
+          "Personal passenger messages only"
+        ],
+        1
+      ],
+      "why": [
+        "Согласование между установкой и судном важно для безопасной пересадки.",
+        "Coordination between installation and vessel supports safe transfer."
+      ],
+      "source": {
+        "url": "https://www.gov.uk/government/publications/mgn-701-m-application-of-the-industrial-personnel-code-and-the-special-purpose-ships-code/mgn-701-m-application-of-the-industrial-personnel-code-and-the-special-purpose-ships-code",
+        "section": "MCA MGN 701(M): 2.11.1",
+        "checked": "2026-12-05"
+      },
+      "status": "practice"
+    },
+    {
+      "id": "fleet-special-transfer-staff",
+      "topic": "fleet",
+      "roles": [
+        "master",
+        "officer",
+        "ab",
+        "os",
+        "bosun",
+        "deckhand",
+        "cadet",
+        "engine",
+        "eto",
+        "motor",
+        "other"
+      ],
+      "level": 2,
+      "q": [
+        "Кому следует поручать судовые операции при пересадке промышленного персонала?",
+        "Who should carry out onboard operations during industrial personnel transfers?",
+        [
+          "Только прибывающим работникам независимо от подготовки",
+          "Любому человеку без подготовки",
+          "Персоналу, прошедшему соответствующую подготовку"
+        ],
+        [
+          "Arriving workers regardless of training",
+          "Anyone without training",
+          "Properly trained personnel"
+        ],
+        2
+      ],
+      "why": [
+        "Такие операции требуют подготовленного персонала и судовых процедур.",
+        "These operations require trained personnel and ship procedures."
+      ],
+      "source": {
+        "url": "https://www.gov.uk/government/publications/mgn-701-m-application-of-the-industrial-personnel-code-and-the-special-purpose-ships-code/mgn-701-m-application-of-the-industrial-personnel-code-and-the-special-purpose-ships-code",
+        "section": "MCA MGN 701(M): 2.11.2",
+        "checked": "2026-12-05"
+      },
+      "status": "practice"
+    }
+  ]
+}
