@@ -1,0 +1,797 @@
+{
+  "schema": 1,
+  "questions": [
+    {
+      "id": "conventions-solas-lsa",
+      "topic": "conventions",
+      "roles": [
+        "all"
+      ],
+      "level": 2,
+      "q": [
+        "Какой кодекс устанавливает технические требования к спасательным средствам согласно SOLAS III/34?",
+        "Which code specifies technical standards for life-saving appliances under SOLAS III/34?",
+        [
+          "LSA Code",
+          "IMDG Code",
+          "IBC Code"
+        ],
+        [
+          "LSA Code",
+          "IMDG Code",
+          "IBC Code"
+        ],
+        0
+      ],
+      "why": [
+        "Кодекс LSA устанавливает применимые технические требования к спасательным средствам.",
+        "The LSA Code sets applicable technical standards for life-saving appliances."
+      ],
+      "source": {
+        "url": "https://www.imo.org/en/about/conventions/pages/international-convention-for-the-safety-of-life-at-sea-(solas),-1974.aspx",
+        "section": "IMO SOLAS: Chapter III",
+        "checked": "2026-12-05"
+      },
+      "status": "practice"
+    },
+    {
+      "id": "conventions-solas-radio-chapter",
+      "topic": "conventions",
+      "roles": [
+        "all"
+      ],
+      "level": 1,
+      "q": [
+        "В какой главе SOLAS содержатся требования к радиосвязи, включая GMDSS?",
+        "Which SOLAS chapter addresses radiocommunications including GMDSS?",
+        [
+          "VI",
+          "IV",
+          "IX"
+        ],
+        [
+          "VI",
+          "IV",
+          "IX"
+        ],
+        1
+      ],
+      "why": [
+        "Глава IV посвящена радиосвязи и включает GMDSS.",
+        "Chapter IV covers radiocommunications and incorporates GMDSS."
+      ],
+      "source": {
+        "url": "https://www.imo.org/en/about/conventions/pages/international-convention-for-the-safety-of-life-at-sea-(solas),-1974.aspx",
+        "section": "IMO SOLAS: Chapter IV",
+        "checked": "2026-12-05"
+      },
+      "status": "practice"
+    },
+    {
+      "id": "conventions-solas-grain",
+      "topic": "conventions",
+      "roles": [
+        "all"
+      ],
+      "level": 2,
+      "q": [
+        "Какой международный кодекс применяется к перевозке зерна навалом в рамках SOLAS?",
+        "Which international code applies to the carriage of grain in bulk under SOLAS?",
+        [
+          "ISPS Code",
+          "IGC Code",
+          "International Grain Code"
+        ],
+        [
+          "ISPS Code",
+          "IGC Code",
+          "International Grain Code"
+        ],
+        2
+      ],
+      "why": [
+        "Глава VI требует соблюдения Международного зернового кодекса при перевозке зерна.",
+        "Chapter VI requires compliance with the International Grain Code for grain cargoes."
+      ],
+      "source": {
+        "url": "https://www.imo.org/en/about/conventions/pages/international-convention-for-the-safety-of-life-at-sea-(solas),-1974.aspx",
+        "section": "IMO SOLAS: Chapter VI",
+        "checked": "2026-12-05"
+      },
+      "status": "practice"
+    },
+    {
+      "id": "conventions-solas-hsc",
+      "topic": "conventions",
+      "roles": [
+        "all"
+      ],
+      "level": 2,
+      "q": [
+        "Какая глава SOLAS делает обязательным Кодекс безопасности высокоскоростных судов (HSC)?",
+        "Which SOLAS chapter makes the High-Speed Craft Code mandatory?",
+        [
+          "X",
+          "III",
+          "VIII"
+        ],
+        [
+          "X",
+          "III",
+          "VIII"
+        ],
+        0
+      ],
+      "why": [
+        "Глава X содержит меры безопасности для высокоскоростных судов.",
+        "Chapter X addresses safety measures for high-speed craft."
+      ],
+      "source": {
+        "url": "https://www.imo.org/en/about/conventions/pages/international-convention-for-the-safety-of-life-at-sea-(solas),-1974.aspx",
+        "section": "IMO SOLAS: Chapter X",
+        "checked": "2026-12-05"
+      },
+      "status": "practice"
+    },
+    {
+      "id": "conventions-marpol-annex2",
+      "topic": "conventions",
+      "roles": [
+        "all"
+      ],
+      "level": 2,
+      "q": [
+        "Какое приложение MARPOL регулирует загрязнение вредными жидкими веществами, перевозимыми наливом?",
+        "Which MARPOL annex controls pollution by noxious liquid substances carried in bulk?",
+        [
+          "IV",
+          "II",
+          "VI"
+        ],
+        [
+          "IV",
+          "II",
+          "VI"
+        ],
+        1
+      ],
+      "why": [
+        "Приложение II касается вредных жидких веществ наливом.",
+        "Annex II addresses noxious liquid substances carried in bulk."
+      ],
+      "source": {
+        "url": "https://www.imo.org/en/about/conventions/pages/international-convention-for-the-prevention-of-pollution-from-ships-(marpol).aspx",
+        "section": "IMO MARPOL: Annex II",
+        "checked": "2026-12-05"
+      },
+      "status": "practice"
+    },
+    {
+      "id": "conventions-marpol-annex3",
+      "topic": "conventions",
+      "roles": [
+        "all"
+      ],
+      "level": 2,
+      "q": [
+        "Какое приложение MARPOL посвящено вредным веществам, перевозимым в упаковке?",
+        "Which MARPOL annex addresses harmful substances carried in packaged form?",
+        [
+          "IV",
+          "I",
+          "III"
+        ],
+        [
+          "IV",
+          "I",
+          "III"
+        ],
+        2
+      ],
+      "why": [
+        "Приложение III охватывает вредные вещества в упаковке.",
+        "Annex III covers harmful substances in packaged form."
+      ],
+      "source": {
+        "url": "https://www.imo.org/en/about/conventions/pages/international-convention-for-the-prevention-of-pollution-from-ships-(marpol).aspx",
+        "section": "IMO MARPOL: Annex III",
+        "checked": "2026-12-05"
+      },
+      "status": "practice"
+    },
+    {
+      "id": "conventions-marpol-annex4",
+      "topic": "conventions",
+      "roles": [
+        "all"
+      ],
+      "level": 1,
+      "q": [
+        "Какое приложение MARPOL регулирует загрязнение сточными водами?",
+        "Which MARPOL annex regulates pollution by sewage?",
+        [
+          "IV",
+          "II",
+          "VI"
+        ],
+        [
+          "IV",
+          "II",
+          "VI"
+        ],
+        0
+      ],
+      "why": [
+        "Приложение IV содержит требования к предотвращению загрязнения сточными водами.",
+        "Annex IV contains requirements to prevent sewage pollution."
+      ],
+      "source": {
+        "url": "https://www.imo.org/en/about/conventions/pages/international-convention-for-the-prevention-of-pollution-from-ships-(marpol).aspx",
+        "section": "IMO MARPOL: Annex IV",
+        "checked": "2026-12-05"
+      },
+      "status": "practice"
+    },
+    {
+      "id": "conventions-marpol-annex6",
+      "topic": "conventions",
+      "roles": [
+        "all"
+      ],
+      "level": 1,
+      "q": [
+        "Какое приложение MARPOL устанавливает требования по выбросам оксидов серы и азота?",
+        "Which MARPOL annex regulates sulphur oxide and nitrogen oxide emissions?",
+        [
+          "III",
+          "VI",
+          "V"
+        ],
+        [
+          "III",
+          "VI",
+          "V"
+        ],
+        1
+      ],
+      "why": [
+        "Приложение VI посвящено загрязнению атмосферы с судов.",
+        "Annex VI addresses air pollution from ships."
+      ],
+      "source": {
+        "url": "https://www.imo.org/en/about/conventions/pages/international-convention-for-the-prevention-of-pollution-from-ships-(marpol).aspx",
+        "section": "IMO MARPOL: Annex VI",
+        "checked": "2026-12-05"
+      },
+      "status": "practice"
+    },
+    {
+      "id": "conventions-stcw-part-a",
+      "topic": "conventions",
+      "roles": [
+        "all"
+      ],
+      "level": 2,
+      "q": [
+        "Какой статус имеет часть A Кодекса STCW?",
+        "What is the status of Part A of the STCW Code?",
+        [
+          "Не относится к квалификации",
+          "Только рекомендательная",
+          "Обязательная"
+        ],
+        [
+          "Unrelated to qualifications",
+          "Advisory only",
+          "Mandatory"
+        ],
+        2
+      ],
+      "why": [
+        "Часть A содержит обязательные стандарты, часть B — рекомендации.",
+        "Part A contains mandatory standards; Part B provides guidance."
+      ],
+      "source": {
+        "url": "https://www.imo.org/en/ourwork/humanelement/pages/stcw-convention.aspx",
+        "section": "IMO STCW: STCW Code, Part A",
+        "checked": "2026-12-05"
+      },
+      "status": "practice"
+    },
+    {
+      "id": "conventions-stcw-engine-chapter",
+      "topic": "conventions",
+      "roles": [
+        "all"
+      ],
+      "level": 1,
+      "q": [
+        "Какая глава STCW относится к машинной команде?",
+        "Which STCW chapter concerns the engine department?",
+        [
+          "III",
+          "V",
+          "VIII"
+        ],
+        [
+          "III",
+          "V",
+          "VIII"
+        ],
+        0
+      ],
+      "why": [
+        "Глава III регулирует подготовку и квалификацию машинной команды.",
+        "Chapter III concerns engine department personnel."
+      ],
+      "source": {
+        "url": "https://www.imo.org/en/ourwork/humanelement/pages/stcw-convention.aspx",
+        "section": "IMO STCW: Chapter III",
+        "checked": "2026-12-05"
+      },
+      "status": "practice"
+    },
+    {
+      "id": "conventions-stcw-watchkeeping-chapter",
+      "topic": "conventions",
+      "roles": [
+        "all"
+      ],
+      "level": 1,
+      "q": [
+        "Какая глава STCW посвящена несению вахты?",
+        "Which STCW chapter deals with watchkeeping?",
+        [
+          "IV",
+          "VIII",
+          "VII"
+        ],
+        [
+          "IV",
+          "VIII",
+          "VII"
+        ],
+        1
+      ],
+      "why": [
+        "Глава VIII посвящена вахтенной службе.",
+        "Chapter VIII deals with watchkeeping."
+      ],
+      "source": {
+        "url": "https://www.imo.org/en/ourwork/humanelement/pages/stcw-convention.aspx",
+        "section": "IMO STCW: Chapter VIII",
+        "checked": "2026-12-05"
+      },
+      "status": "practice"
+    },
+    {
+      "id": "conventions-stcw-special-chapter",
+      "topic": "conventions",
+      "roles": [
+        "all"
+      ],
+      "level": 2,
+      "q": [
+        "Где в STCW находятся специальные требования к подготовке персонала на отдельных типах судов?",
+        "Where does STCW address special training for personnel on certain ship types?",
+        [
+          "Глава VII",
+          "Глава I",
+          "Глава V"
+        ],
+        [
+          "Chapter VII",
+          "Chapter I",
+          "Chapter V"
+        ],
+        2
+      ],
+      "why": [
+        "Глава V содержит требования к подготовке на определённых типах судов.",
+        "Chapter V addresses specialized training for certain ship types."
+      ],
+      "source": {
+        "url": "https://www.imo.org/en/ourwork/humanelement/pages/stcw-convention.aspx",
+        "section": "IMO STCW: Chapter V",
+        "checked": "2026-12-05"
+      },
+      "status": "practice"
+    },
+    {
+      "id": "conventions-mlc-examine-sea",
+      "topic": "conventions",
+      "roles": [
+        "all"
+      ],
+      "level": 1,
+      "q": [
+        "Какое право имеет моряк перед подписанием трудового договора SEA?",
+        "What right does a seafarer have before signing a seafarers' employment agreement (SEA)?",
+        [
+          "Изучить договор и получить консультацию",
+          "Получить текст только после посадки",
+          "Подписать договор без возможности ознакомиться"
+        ],
+        [
+          "Review the agreement and seek advice",
+          "Receive the text only after joining",
+          "Sign without an opportunity to review"
+        ],
+        0
+      ],
+      "why": [
+        "MLC предусматривает возможность заранее изучить условия и получить консультацию.",
+        "MLC provides an opportunity to review the terms and obtain advice beforehand."
+      ],
+      "source": {
+        "url": "https://normlex.ilo.org/dyn/nrmlx_en/f?p=NORMLEXPUB%3A91%3A0%3A%3ANO%3A%3AP91_SECTION%3AMLCA_AMEND_A2",
+        "section": "ILO MLC Title 2: A2.1(1)(b)",
+        "checked": "2026-12-05"
+      },
+      "status": "practice"
+    },
+    {
+      "id": "conventions-mlc-original-sea",
+      "topic": "conventions",
+      "roles": [
+        "all"
+      ],
+      "level": 1,
+      "q": [
+        "Кто должен иметь подписанный оригинал SEA при обычных трудовых отношениях, подпадающих под MLC?",
+        "Who must hold a signed original SEA in ordinary employment covered by MLC?",
+        [
+          "Только крюинговое агентство",
+          "И моряк, и судовладелец",
+          "Только капитан"
+        ],
+        [
+          "Only the crewing agency",
+          "Both seafarer and shipowner",
+          "Only the master"
+        ],
+        1
+      ],
+      "why": [
+        "Стандарт предусматривает подписанный оригинал для каждой стороны.",
+        "The standard provides for a signed original for each party."
+      ],
+      "source": {
+        "url": "https://normlex.ilo.org/dyn/nrmlx_en/f?p=NORMLEXPUB%3A91%3A0%3A%3ANO%3A%3AP91_SECTION%3AMLCA_AMEND_A2",
+        "section": "ILO MLC Title 2: A2.1(1)(c)",
+        "checked": "2026-12-05"
+      },
+      "status": "practice"
+    },
+    {
+      "id": "conventions-mlc-wage-account",
+      "topic": "conventions",
+      "roles": [
+        "all"
+      ],
+      "level": 1,
+      "q": [
+        "Как часто моряку предоставляют расчёт причитающихся и выплаченных сумм согласно MLC?",
+        "How often must a seafarer receive an account of amounts due and paid under MLC?",
+        [
+          "Только при списании",
+          "Раз в год",
+          "Ежемесячно"
+        ],
+        [
+          "Only at sign-off",
+          "Annually",
+          "Monthly"
+        ],
+        2
+      ],
+      "why": [
+        "Стандарт A2.2 требует ежемесячного отчёта о начислениях и выплатах.",
+        "Standard A2.2 requires a monthly statement of amounts due and paid."
+      ],
+      "source": {
+        "url": "https://normlex.ilo.org/dyn/nrmlx_en/f?p=NORMLEXPUB%3A91%3A0%3A%3ANO%3A%3AP91_SECTION%3AMLCA_AMEND_A2",
+        "section": "ILO MLC Title 2: A2.2(2)",
+        "checked": "2026-12-05"
+      },
+      "status": "practice"
+    },
+    {
+      "id": "conventions-mlc-leave-min",
+      "topic": "conventions",
+      "roles": [
+        "all"
+      ],
+      "level": 2,
+      "q": [
+        "Какова базовая минимальная норма оплачиваемого ежегодного отпуска по MLC за месяц работы?",
+        "What is the basic minimum paid annual leave accrual under MLC per month of employment?",
+        [
+          "2,5 календарного дня",
+          "1 календарный день",
+          "5 часов"
+        ],
+        [
+          "2.5 calendar days",
+          "1 calendar day",
+          "5 hours"
+        ],
+        0
+      ],
+      "why": [
+        "Базовая норма составляет 2,5 календарного дня за месяц; порядок расчёта определяется применимыми правилами.",
+        "The basic rate is 2.5 calendar days per month; calculation follows applicable rules."
+      ],
+      "source": {
+        "url": "https://www.ilo.org/dyn/normlex/en/f?p=NORMLEXPUB%3A91%3A0%3A%3ANO%3A%3AP91_SECTION%3AMLC_A2",
+        "section": "ILO MLC Title 2: A2.4(2)",
+        "checked": "2026-12-05"
+      },
+      "status": "practice"
+    },
+    {
+      "id": "conventions-ism-company",
+      "topic": "conventions",
+      "roles": [
+        "all"
+      ],
+      "level": 2,
+      "q": [
+        "Кто несёт обязанность создать систему управления безопасностью SMS по ISM?",
+        "Who must establish the safety management system (SMS) under ISM?",
+        [
+          "Только портовый агент",
+          "Компания, принявшая ответственность за эксплуатацию судна",
+          "Только капитан без участия компании"
+        ],
+        [
+          "Only the port agent",
+          "The company responsible for operating the ship",
+          "Only the master without company involvement"
+        ],
+        1
+      ],
+      "why": [
+        "ISM возлагает обязанность по созданию SMS на компанию.",
+        "ISM assigns responsibility for establishing the SMS to the company."
+      ],
+      "source": {
+        "url": "https://www.imo.org/en/ourwork/safety/pages/ro-roferries.aspx",
+        "section": "IMO ISM Code: ISM Code",
+        "checked": "2026-12-05"
+      },
+      "status": "practice"
+    },
+    {
+      "id": "conventions-ism-dpa-access",
+      "topic": "conventions",
+      "roles": [
+        "all"
+      ],
+      "level": 2,
+      "q": [
+        "К какому уровню руководства компании должен иметь прямой доступ назначенный береговой представитель DPA?",
+        "Which level of company management must the designated person ashore have direct access to?",
+        [
+          "Только к портовому агенту",
+          "Только к сменному диспетчеру",
+          "К высшему руководству"
+        ],
+        [
+          "Only the port agent",
+          "Only a shift dispatcher",
+          "The highest level of management"
+        ],
+        2
+      ],
+      "why": [
+        "Прямой доступ к высшему руководству позволяет поднимать вопросы безопасности.",
+        "Direct access to senior management allows safety concerns to be escalated."
+      ],
+      "source": {
+        "url": "https://www.imo.org/en/ourwork/safety/pages/ro-roferries.aspx",
+        "section": "IMO ISM Code: ISM Code, designated person ashore",
+        "checked": "2026-12-05"
+      },
+      "status": "practice"
+    },
+    {
+      "id": "conventions-ism-shore-support",
+      "topic": "conventions",
+      "roles": [
+        "all"
+      ],
+      "level": 2,
+      "q": [
+        "Что должна обеспечить компания для реализации политики безопасности по ISM?",
+        "What must the company provide to implement its ISM safety policy?",
+        [
+          "Необходимые ресурсы и береговую поддержку",
+          "Только форму экипажа",
+          "Только коммерческий график рейса"
+        ],
+        [
+          "Necessary resources and shore support",
+          "Only crew uniforms",
+          "Only a commercial voyage schedule"
+        ],
+        0
+      ],
+      "why": [
+        "Ресурсы и поддержка с берега необходимы для работы системы безопасности.",
+        "Resources and shore support enable the safety management system to function."
+      ],
+      "source": {
+        "url": "https://www.imo.org/en/ourwork/safety/pages/ro-roferries.aspx",
+        "section": "IMO ISM Code: ISM Code, company policy",
+        "checked": "2026-12-05"
+      },
+      "status": "practice"
+    },
+    {
+      "id": "conventions-ism-manual",
+      "topic": "conventions",
+      "roles": [
+        "all"
+      ],
+      "level": 1,
+      "q": [
+        "Где должен быть доступен экземпляр документации по судовым процедурам SMS?",
+        "Where should a copy of the ship's documented SMS procedures be available?",
+        [
+          "Только у фрахтователя",
+          "На борту",
+          "Только в архиве порта"
+        ],
+        [
+          "Only with the charterer",
+          "On board",
+          "Only in the port archive"
+        ],
+        1
+      ],
+      "why": [
+        "Документированные процедуры должны быть доступны на судне.",
+        "Documented procedures must be available aboard the ship."
+      ],
+      "source": {
+        "url": "https://www.imo.org/en/ourwork/safety/pages/ro-roferries.aspx",
+        "section": "IMO ISM Code: ISM Code, documented procedures",
+        "checked": "2026-12-05"
+      },
+      "status": "practice"
+    },
+    {
+      "id": "conventions-isps-normal",
+      "topic": "conventions",
+      "roles": [
+        "all"
+      ],
+      "level": 1,
+      "q": [
+        "Какой уровень охраны ISPS соответствует обычным условиям?",
+        "Which ISPS security level corresponds to normal conditions?",
+        [
+          "3",
+          "2",
+          "1"
+        ],
+        [
+          "3",
+          "2",
+          "1"
+        ],
+        2
+      ],
+      "why": [
+        "Уровень 1 предусматривает постоянные базовые меры охраны.",
+        "Level 1 requires baseline protective measures at all times."
+      ],
+      "source": {
+        "url": "https://www.imo.org/en/ourwork/security/pages/faq.aspx",
+        "section": "IMO Maritime security FAQ: Security levels",
+        "checked": "2026-12-05"
+      },
+      "status": "practice"
+    },
+    {
+      "id": "conventions-isps-heightened",
+      "topic": "conventions",
+      "roles": [
+        "all"
+      ],
+      "level": 2,
+      "q": [
+        "Какой уровень охраны ISPS соответствует повышенному риску происшествия, связанного с охраной?",
+        "Which ISPS security level applies when the risk of a security incident is heightened?",
+        [
+          "2",
+          "1",
+          "3"
+        ],
+        [
+          "2",
+          "1",
+          "3"
+        ],
+        0
+      ],
+      "why": [
+        "Уровень 2 требует дополнительных мер в период повышенного риска.",
+        "Level 2 requires additional measures during heightened risk."
+      ],
+      "source": {
+        "url": "https://www.imo.org/en/ourwork/security/pages/faq.aspx",
+        "section": "IMO Maritime security FAQ: Security levels",
+        "checked": "2026-12-05"
+      },
+      "status": "practice"
+    },
+    {
+      "id": "conventions-isps-exceptional",
+      "topic": "conventions",
+      "roles": [
+        "all"
+      ],
+      "level": 2,
+      "q": [
+        "Какой уровень охраны применяется ограниченное время при вероятной или неминуемой угрозе?",
+        "Which security level applies for a limited period when a security incident is probable or imminent?",
+        [
+          "1",
+          "3",
+          "2"
+        ],
+        [
+          "1",
+          "3",
+          "2"
+        ],
+        1
+      ],
+      "why": [
+        "Уровень 3 предназначен для исключительных обстоятельств.",
+        "Level 3 is intended for exceptional circumstances."
+      ],
+      "source": {
+        "url": "https://www.imo.org/en/ourwork/security/pages/faq.aspx",
+        "section": "IMO Maritime security FAQ: Security levels",
+        "checked": "2026-12-05"
+      },
+      "status": "practice"
+    },
+    {
+      "id": "conventions-isps-issc",
+      "topic": "conventions",
+      "roles": [
+        "all"
+      ],
+      "level": 2,
+      "q": [
+        "Как называется международное свидетельство об охране судна?",
+        "What is the international certificate for ship security called?",
+        [
+          "SMC",
+          "IOPP",
+          "ISSC"
+        ],
+        [
+          "SMC",
+          "IOPP",
+          "ISSC"
+        ],
+        2
+      ],
+      "why": [
+        "ISSC относится к охране судна; IOPP — предотвращение загрязнения нефтью, SMC — управление безопасностью.",
+        "ISSC concerns ship security; IOPP concerns oil pollution prevention; SMC concerns safety management."
+      ],
+      "source": {
+        "url": "https://www.imo.org/en/ourwork/security/pages/faq.aspx",
+        "section": "IMO Maritime security FAQ: Compliance and certification",
+        "checked": "2026-12-05"
+      },
+      "status": "practice"
+    }
+  ]
+}
