@@ -41,3 +41,8 @@ New feature: save vacancies in favorites, then select 2–3 in My workspace to c
 ## Contract preparation checklist removed
 
 The separate contract preparation checklist was removed at the user's request. Existing document expiry monitoring, reminders, vacancy comparison and contract review remain available. Any previously stored checklist record is no longer read or written; other local data is unchanged. Exam question expansion and deferred integrations remain paused.
+
+
+## Personal maritime calendar
+
+Monthly Monday-first calendar in My workspace, with six color-coded categories, inclusive date ranges, editing and deletion of up to 200 manual events, optional lead reminders and a day agenda. Automatically displays dated documents, CV availability (not confirmed joining), and active existing reminders. Optional local storage is separate from other workspace data; not included in deferred cloud backup. Calendar .ics export includes current/future events and VALARM entries; import into device calendar and verify alarms. No background push or automatic sync. Existing reminder UIDs retained for export compatibility. No exam bank changes. Browser and deployment verification remain necessary.
