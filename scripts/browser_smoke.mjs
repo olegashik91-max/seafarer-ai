@@ -36,7 +36,7 @@ try{
  await page.locator('#tiles [data-destination="cab"]').click();
  const snapshot=await page.evaluate(()=>backupCapture());assert.equal(snapshot.format,'seafarer-ai-local-backup');assert.equal(snapshot.data.calendar[0].title,'Offline smoke test');assert.equal(snapshot.data.preferences.language,'en');
  const bad=await page.evaluate(()=>{try{backupNormalize({format:'seafarer-ai-local-backup',schema:1,data:{}});return false}catch{return true}});assert.equal(bad,true,'incomplete backup rejected');
- await page.locator('#backupFile').setInputFiles({name:'invalid.json',mimeType:'application/json',buffer:Buffer.from('{}')});await page.locator('#backupRestore').click();assert.match(await page.locator('#prefStatus').innerText(),/not a valid Seafarer AI backup/);
+ await page.locator('#backupFile').setInputFiles({name:'invalid.json',mimeType:'application/json',buffer:Buffer.from('{}')});await page.locator('#backupRestore').click();await page.waitForFunction(()=>document.getElementById('prefStatus').textContent.includes('not a valid Seafarer AI backup'));assert.match(await page.locator('#prefStatus').innerText(),/not a valid Seafarer AI backup/);
  const original=await page.evaluate(()=>backupCapture());assert.deepEqual(original,snapshot,'invalid restore leaves saved data unchanged');
  console.log('Preferences persisted and invalid backup rejected without replacement');
  // Verify actual download, valid replacement, reload and scoped deletion with synthetic test records only.
