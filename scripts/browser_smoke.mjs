@@ -16,13 +16,14 @@ try{
  const page=await context.newPage(),errors=[];page.on('pageerror',e=>errors.push(e.message));
  const url='http://127.0.0.1:'+server.address().port+'/seafarer-ai/';
  await page.goto(url);await page.locator('#tiles button').first().waitFor();
- const sections=['search','cv','crewing','docs','cab','english','ai','translator','safety','calc','library','exams','help'];
+ const sections=['search','cv','crewing','docs','cab','english','ai','translator','safety','calc','library','exams','signals','help'];
  assert.equal(await page.locator('#tiles button').count(),sections.length);
  for(const id of sections){await page.locator('#tiles [data-destination="'+id+'"]').click();assert.equal(await page.locator('#'+id).isVisible(),true,id);await page.locator('#'+id+' > .back').click();assert.equal(await page.locator('#home').isVisible(),true);}
- await page.locator('#lang').click();assert.equal(await page.locator('html').getAttribute('lang'),'en');assert.equal(await page.locator('#tiles button').count(),13);await page.locator('#lang').click();
+ await page.locator('#lang').click();assert.equal(await page.locator('html').getAttribute('lang'),'en');assert.equal(await page.locator('#tiles button').count(),sections.length);await page.locator('#lang').click();
  await page.locator('#font').click();assert.equal(await page.locator('#font').getAttribute('aria-pressed'),'true');await page.locator('#font').click();
  await page.locator('#theme').click();assert.equal(await page.locator('body').evaluate(x=>x.classList.contains('dark')),true);await page.locator('#theme').click();
  await page.locator('#tiles [data-destination="cab"]').click();
+ assert.equal(await page.locator('#accountConnect').isDisabled(),true,'registration must remain disabled without configuration');
  await page.locator('#calPersist').check();await page.locator('#calEditor summary').click();await page.locator('#calName').fill('Offline smoke test');
  const date=await page.locator('#calStart').inputValue();assert.match(date,/^\d{4}-\d{2}-\d{2}$/);
  await page.locator('#calForm button[type=submit]').click();assert.match(await page.locator('#calDayEvents').innerText(),/Offline smoke test/);
@@ -65,6 +66,6 @@ try{
  console.log('Downloaded backup, valid restoration, scoped deletion and preserved preferences verified');
 
  assert.deepEqual(errors,[],'uncaught browser errors');
- console.log('Browser smoke: 13 sections, RU/EN, font, theme, calendar persistence, offline reload and vacancy suppression passed');
+ console.log('Browser smoke: 14 sections, RU/EN, font, theme, calendar persistence, offline reload and vacancy suppression passed');
  await context.close();
 }finally{if(browser)await browser.close();await new Promise(r=>server.close(r))}
