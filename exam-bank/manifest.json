@@ -78,6 +78,11 @@
       "file": "english-smcp-work-01.json",
       "topic": "english",
       "count": 26
+    },
+    {
+      "file": "conventions-international-01.json",
+      "topic": "conventions",
+      "count": 24
     }
   ]
 }
