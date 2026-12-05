@@ -51,3 +51,8 @@ Monthly Monday-first calendar in My workspace, with six color-coded categories, 
 ## Offline mode
 
 Service worker caches only an explicit versioned list of public same-origin assets: HTML, modular exam manifest and packs, PDF generator and fonts. Build script hashes the exact deployed content, and the workflow validates the generated worker. Install succeeds only when all required assets have been cached. New versions wait until old controlled tabs close; no forced reload while working. Live vacancy feed, remote AI, external links, speech recognition, OCR and PDF reading are not guaranteed offline. Network failure hides live vacancies instead of serving cached listings; saved favorites remain local. Personal data is never stored in the service-worker cache; existing opt-in browser storage applies. No background sync, push or account activation. Offline browser/device acceptance testing remains required (load connected, wait for ready, reload in airplane mode, verify data and PDF, restore connection and test feed). Exam expansion still paused.
+
+
+## Website completion before native apps
+
+Native Android/iOS development is deferred until the web version is finished. The home screen groups all 13 existing sections into Employment, My workspace, Learning, and Support and tools; no section is removed. A Playwright Chromium smoke test is required before deployment, covering mobile-size navigation, RU/EN, font and theme controls, calendar persistence and offline reload, and vacancy suppression offline. This is a smoke test, not comprehensive device, accessibility, security or functional acceptance testing. Account/cloud, mail attachments, push, monetization and exam expansion remain deferred as previously documented.
