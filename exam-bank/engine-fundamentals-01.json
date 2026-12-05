@@ -1,0 +1,449 @@
+{
+  "schema": 1,
+  "questions": [
+    {
+      "id": "engine-cycle4",
+      "topic": "engine",
+      "roles": [
+        "engine",
+        "motor",
+        "eto",
+        "fitter",
+        "cadet"
+      ],
+      "level": 1,
+      "q": [
+        "Сколько оборотов коленчатого вала занимает полный рабочий цикл четырёхтактного двигателя?",
+        "How many crankshaft revolutions complete one four-stroke engine cycle?",
+        [
+          "Два",
+          "Один",
+          "Четыре"
+        ],
+        [
+          "Two",
+          "One",
+          "Four"
+        ],
+        0
+      ],
+      "why": [
+        "Четыре такта соответствуют двум оборотам.",
+        "Four strokes span two revolutions."
+      ],
+      "source": {
+        "url": "https://www.wartsila.com/about/this-is-wartsila/faq",
+        "section": "Wärtsilä: FAQ and glossary",
+        "checked": "2026-12-05"
+      },
+      "status": "practice"
+    },
+    {
+      "id": "engine-cycle2",
+      "topic": "engine",
+      "roles": [
+        "engine",
+        "motor",
+        "eto",
+        "fitter",
+        "cadet"
+      ],
+      "level": 1,
+      "q": [
+        "Сколько оборотов коленчатого вала приходится на цикл двухтактного двигателя?",
+        "How many crankshaft revolutions complete one two-stroke engine cycle?",
+        [
+          "Два",
+          "Один",
+          "Четыре"
+        ],
+        [
+          "Two",
+          "One",
+          "Four"
+        ],
+        1
+      ],
+      "why": [
+        "Цикл двухтактного двигателя завершается за один оборот.",
+        "A two-stroke cycle occupies one revolution."
+      ],
+      "source": {
+        "url": "https://www.wartsila.com/about/this-is-wartsila/faq",
+        "section": "Wärtsilä: FAQ and glossary",
+        "checked": "2026-12-05"
+      },
+      "status": "practice"
+    },
+    {
+      "id": "engine-turbo-purpose",
+      "topic": "engine",
+      "roles": [
+        "engine",
+        "motor",
+        "eto",
+        "fitter",
+        "cadet"
+      ],
+      "level": 2,
+      "q": [
+        "Как турбокомпрессор позволяет увеличить потенциальную мощность двигателя?",
+        "How does a turbocharger enable greater engine power?",
+        [
+          "Уменьшая давление воздуха на впуске",
+          "Увеличивая сопротивление выхлопу как основную цель",
+          "Подавая больше сжатого воздуха в цилиндры"
+        ],
+        [
+          "By lowering intake pressure",
+          "By deliberately restricting exhaust as its primary purpose",
+          "By supplying more compressed air to the cylinders"
+        ],
+        2
+      ],
+      "why": [
+        "Увеличение количества воздуха позволяет сжигать больше топлива при соответствующем управлении двигателем.",
+        "More air supports greater fuel combustion under suitable engine control."
+      ],
+      "source": {
+        "url": "https://www.wartsila.com/encyclopedia/term/turbocharger",
+        "section": "Wärtsilä: Turbocharger",
+        "checked": "2026-12-05"
+      },
+      "status": "practice"
+    },
+    {
+      "id": "engine-pump-priming",
+      "topic": "engine",
+      "roles": [
+        "engine",
+        "motor",
+        "eto",
+        "fitter",
+        "cadet"
+      ],
+      "level": 2,
+      "q": [
+        "Какое обстоятельство обычно требует предварительного заполнения обычного несамовсасывающего центробежного насоса?",
+        "When does a conventional non-self-priming centrifugal pump generally require priming?",
+        [
+          "Уровень жидкости ниже насоса, а корпус пуст",
+          "Насос уже полностью заполнен жидкостью",
+          "Насос имеет затопленный всасывающий патрубок и заполненный корпус"
+        ],
+        [
+          "Liquid level below pump and casing empty",
+          "Casing already full of liquid",
+          "Flooded suction with full casing"
+        ],
+        0
+      ],
+      "why": [
+        "Обычный центробежный насос не обеспечивает нормальную подачу при заполнении корпуса воздухом.",
+        "A conventional centrifugal pump cannot deliver normally with an air-filled casing."
+      ],
+      "source": {
+        "url": "https://www.wartsila.com/encyclopedia/term/pump",
+        "section": "Wärtsilä: Pump",
+        "checked": "2026-12-05"
+      },
+      "status": "practice"
+    },
+    {
+      "id": "engine-displacement",
+      "topic": "engine",
+      "roles": [
+        "engine",
+        "motor",
+        "eto",
+        "fitter",
+        "cadet"
+      ],
+      "level": 2,
+      "q": [
+        "На чём основано действие объёмного насоса?",
+        "What is the operating principle of a positive displacement pump?",
+        [
+          "Только на гравитационном перепаде",
+          "На изменении объёма рабочих камер",
+          "Только на нагреве жидкости"
+        ],
+        [
+          "Gravity head alone",
+          "Changing the volume of working chambers",
+          "Heating the liquid alone"
+        ],
+        1
+      ],
+      "why": [
+        "Перемещение рабочей среды связано с изменением объёма камер.",
+        "Fluid is displaced by changes in chamber volume."
+      ],
+      "source": {
+        "url": "https://www.wartsila.com/encyclopedia/term/pump",
+        "section": "Wärtsilä: Pump",
+        "checked": "2026-12-05"
+      },
+      "status": "practice"
+    },
+    {
+      "id": "engine-reciprocating",
+      "topic": "engine",
+      "roles": [
+        "engine",
+        "motor",
+        "eto",
+        "fitter",
+        "cadet"
+      ],
+      "level": 2,
+      "q": [
+        "Для какой задачи характерен поршневой объёмный насос?",
+        "Which duty is typical of a reciprocating positive displacement pump?",
+        [
+          "Большой расход при минимальном напоре как единственная задача",
+          "Перемещение только воздуха",
+          "Относительно малый расход при высоком давлении"
+        ],
+        [
+          "Large flow at minimal head as its sole duty",
+          "Moving air only",
+          "Relatively small flow at high pressure"
+        ],
+        2
+      ],
+      "why": [
+        "Поршневые насосы подходят для сравнительно малых подач при высоких давлениях.",
+        "Reciprocating pumps suit relatively low flow and high pressure."
+      ],
+      "source": {
+        "url": "https://www.wartsila.com/encyclopedia/term/pump",
+        "section": "Wärtsilä: Pump",
+        "checked": "2026-12-05"
+      },
+      "status": "practice"
+    },
+    {
+      "id": "engine-charge-air",
+      "topic": "engine",
+      "roles": [
+        "engine",
+        "motor",
+        "eto",
+        "fitter",
+        "cadet"
+      ],
+      "level": 1,
+      "q": [
+        "Что называют наддувочным воздухом дизеля?",
+        "What is charge air in a diesel engine?",
+        [
+          "Свежий воздух, подаваемый в цилиндр перед сжатием",
+          "Выхлопные газы после турбины",
+          "Воздух вентиляции жилых помещений"
+        ],
+        [
+          "Fresh air supplied to the cylinder before compression",
+          "Exhaust gas after the turbine",
+          "Accommodation ventilation air"
+        ],
+        0
+      ],
+      "why": [
+        "Это воздух для рабочего процесса в цилиндре.",
+        "Charge air is supplied for the cylinder's working cycle."
+      ],
+      "source": {
+        "url": "https://www.wartsila.com/encyclopedia/term/charge-air",
+        "section": "Wärtsilä: Charge air",
+        "checked": "2026-12-05"
+      },
+      "status": "practice"
+    },
+    {
+      "id": "engine-oil-cooler",
+      "topic": "engine",
+      "roles": [
+        "engine",
+        "motor",
+        "eto",
+        "fitter",
+        "cadet"
+      ],
+      "level": 1,
+      "q": [
+        "Какова основная функция охладителя циркуляционного масла?",
+        "What is the main function of a circulating lubricating oil cooler?",
+        [
+          "Увеличение давления топлива",
+          "Отвод тепла от масла",
+          "Удаление выхлопных газов"
+        ],
+        [
+          "Increasing fuel pressure",
+          "Removing heat from oil",
+          "Removing exhaust gas"
+        ],
+        1
+      ],
+      "why": [
+        "Охладитель отводит тепло из масляного контура.",
+        "The cooler removes heat from the oil circuit."
+      ],
+      "source": {
+        "url": "https://www.wartsila.com/encyclopedia/term/main-engine-lubricating-oil-system",
+        "section": "Wärtsilä: Main engine lubricating oil system",
+        "checked": "2026-12-05"
+      },
+      "status": "practice"
+    },
+    {
+      "id": "engine-oil-thermostat",
+      "topic": "engine",
+      "roles": [
+        "engine",
+        "motor",
+        "eto",
+        "fitter",
+        "cadet"
+      ],
+      "level": 2,
+      "q": [
+        "Какой элемент типового масляного контура регулирует температурный режим потока?",
+        "Which component of a typical oil circuit regulates the flow's temperature conditions?",
+        [
+          "Якорная лебёдка",
+          "Топливная форсунка",
+          "Термостатический клапан"
+        ],
+        [
+          "Anchor windlass",
+          "Fuel injector",
+          "Thermostatic valve"
+        ],
+        2
+      ],
+      "why": [
+        "Термостатический клапан участвует в регулировании температуры масла.",
+        "The thermostatic valve helps regulate oil temperature."
+      ],
+      "source": {
+        "url": "https://www.wartsila.com/encyclopedia/term/main-engine-lubricating-oil-system",
+        "section": "Wärtsilä: Main engine lubricating oil system",
+        "checked": "2026-12-05"
+      },
+      "status": "practice"
+    },
+    {
+      "id": "engine-bilge-purpose",
+      "topic": "engine",
+      "roles": [
+        "engine",
+        "motor",
+        "eto",
+        "fitter",
+        "cadet"
+      ],
+      "level": 1,
+      "q": [
+        "Для чего предназначена осушительная система машинных и других помещений?",
+        "What is the purpose of a bilge system serving machinery and other spaces?",
+        [
+          "Сбор и удаление скапливающейся воды",
+          "Подача питьевой воды на камбуз",
+          "Подача воздуха в цилиндры"
+        ],
+        [
+          "Collecting and removing accumulated water",
+          "Supplying drinking water to the galley",
+          "Supplying cylinder air"
+        ],
+        0
+      ],
+      "why": [
+        "Осушительная система обслуживает воду, накопившуюся в помещениях; обращение с ней регулируется применимыми правилами.",
+        "Bilge systems handle accumulated water, subject to applicable disposal requirements."
+      ],
+      "source": {
+        "url": "https://www.wartsila.com/encyclopedia/term/bilge-system",
+        "section": "Wärtsilä: Bilge system",
+        "checked": "2026-12-05"
+      },
+      "status": "practice"
+    },
+    {
+      "id": "engine-ows-purpose",
+      "topic": "engine",
+      "roles": [
+        "engine",
+        "motor",
+        "eto",
+        "fitter",
+        "cadet"
+      ],
+      "level": 2,
+      "q": [
+        "Какую задачу выполняет сепаратор нефтесодержащих льяльных вод?",
+        "What is the purpose of an oily bilge water separator?",
+        [
+          "Повышает содержание масла в очищенной воде",
+          "Снижает содержание масла в воде",
+          "Заменяет все требования к сбросу"
+        ],
+        [
+          "Increasing oil in treated water",
+          "Reducing oil content in water",
+          "Replacing all discharge requirements"
+        ],
+        1
+      ],
+      "why": [
+        "Очистка уменьшает содержание нефтепродуктов; сама по себе не разрешает сброс.",
+        "Treatment reduces oil content; it is not by itself authorization to discharge."
+      ],
+      "source": {
+        "url": "https://www.wartsila.com/encyclopedia/term/oily-water-separator-bilge-water-separator",
+        "section": "Wärtsilä: Oily water separator",
+        "checked": "2026-12-05"
+      },
+      "status": "practice"
+    },
+    {
+      "id": "engine-technical-file",
+      "topic": "engine",
+      "roles": [
+        "engine",
+        "motor",
+        "eto",
+        "fitter",
+        "cadet"
+      ],
+      "level": 3,
+      "q": [
+        "Что относится к критическим для выбросов компонентам, которые могут быть указаны в техническом файле двигателя?",
+        "Which emissions-critical component may be listed in an engine technical file?",
+        [
+          "Камбузная плита",
+          "Шлюпбалка",
+          "Топливная форсунка"
+        ],
+        [
+          "Galley stove",
+          "Lifeboat davit",
+          "Fuel injection nozzle"
+        ],
+        2
+      ],
+      "why": [
+        "Параметры впрыска связаны с характеристиками выбросов двигателя.",
+        "Fuel injection characteristics affect engine emissions."
+      ],
+      "source": {
+        "url": "https://www.wartsila.com/encyclopedia/term/technical-file-of-an-engine",
+        "section": "Wärtsilä: Technical file of an engine",
+        "checked": "2026-12-05"
+      },
+      "status": "practice"
+    }
+  ]
+}
