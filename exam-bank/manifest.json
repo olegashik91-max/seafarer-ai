@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "target": 10000,
+  "targets": {
+    "officers": 1500,
+    "deck": 1000,
+    "engine": 1500,
+    "motor": 700,
+    "eto": 800,
+    "service": 500,
+    "fleet": 1000,
+    "english": 1000,
+    "conventions": 1000,
+    "safety": 1000
+  },
+  "packs": [
+    {
+      "file": "colreg-definitions.json",
+      "topic": "conventions",
+      "count": 8
+    }
+  ]
+}
