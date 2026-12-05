@@ -18,6 +18,16 @@
       "file": "colreg-definitions.json",
       "topic": "conventions",
       "count": 8
+    },
+    {
+      "file": "deck-safety-01.json",
+      "topic": "deck",
+      "count": 12
+    },
+    {
+      "file": "officers-colreg-01.json",
+      "topic": "officers",
+      "count": 12
     }
   ]
 }
