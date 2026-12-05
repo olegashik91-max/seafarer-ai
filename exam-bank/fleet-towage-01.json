@@ -1,0 +1,257 @@
+{
+  "schema": 1,
+  "questions": [
+    {
+      "id": "fleet-tow-bollard",
+      "topic": "fleet",
+      "roles": [
+        "master",
+        "officer",
+        "ab",
+        "os",
+        "bosun",
+        "deckhand",
+        "cadet",
+        "engine",
+        "motor",
+        "eto"
+      ],
+      "level": 2,
+      "q": [
+        "Какой показатель тяги важно учитывать при выборе буксира для операции?",
+        "Which pulling capability is important when selecting a tug for an operation?",
+        [
+          "Тяга на гаке при швартовном испытании (bollard pull)",
+          "Объём пресной воды",
+          "Число кают"
+        ],
+        [
+          "Bollard pull",
+          "Freshwater tank volume",
+          "Number of cabins"
+        ],
+        0
+      ],
+      "why": [
+        "Тяговые возможности должны соответствовать работе и ожидаемым условиям.",
+        "Pulling capability must suit the task and expected conditions."
+      ],
+      "source": {
+        "url": "https://www.gov.uk/government/publications/mgn-468-amendment-1-m-voluntary-towage-endorsement-scheme/annex-1-competence-standards-for-general-towage-endorsement",
+        "section": "MCA: General Towage Competence Standards: GT 4",
+        "checked": "2026-12-05"
+      },
+      "status": "practice"
+    },
+    {
+      "id": "fleet-tow-chafe",
+      "topic": "fleet",
+      "roles": [
+        "master",
+        "officer",
+        "ab",
+        "os",
+        "bosun",
+        "deckhand",
+        "cadet",
+        "engine",
+        "motor",
+        "eto"
+      ],
+      "level": 2,
+      "q": [
+        "Что проверяют при оценке мест возможного перетирания буксирного троса?",
+        "What should be assessed at potential towline chafing points?",
+        [
+          "Цвет окраски рубки",
+          "Контакт троса с поверхностями, способными повредить его",
+          "Название судна"
+        ],
+        [
+          "Wheelhouse paint colour",
+          "Contact with surfaces that could damage the line",
+          "Vessel name"
+        ],
+        1
+      ],
+      "why": [
+        "Перетирание способно снизить прочность буксирного троса.",
+        "Chafing can weaken a towline."
+      ],
+      "source": {
+        "url": "https://www.gov.uk/government/publications/mgn-468-amendment-1-m-voluntary-towage-endorsement-scheme/annex-1-competence-standards-for-general-towage-endorsement",
+        "section": "MCA: General Towage Competence Standards: GT 6",
+        "checked": "2026-12-05"
+      },
+      "status": "practice"
+    },
+    {
+      "id": "fleet-tow-snatch",
+      "topic": "fleet",
+      "roles": [
+        "master",
+        "officer",
+        "ab",
+        "os",
+        "bosun",
+        "deckhand",
+        "cadet",
+        "engine",
+        "motor",
+        "eto"
+      ],
+      "level": 2,
+      "q": [
+        "Какое воздействие на буксирный трос необходимо предотвращать?",
+        "Which loading effect should be avoided during towing?",
+        [
+          "Контроль нагрузки",
+          "Плавное изменение натяжения в допустимых пределах",
+          "Резкие динамические рывки"
+        ],
+        [
+          "Load monitoring",
+          "Smooth changes within permitted limits",
+          "Sudden dynamic shock loads"
+        ],
+        2
+      ],
+      "why": [
+        "Рывок может создать опасный пик натяжения.",
+        "Shock loading can produce dangerous tension peaks."
+      ],
+      "source": {
+        "url": "https://www.gov.uk/government/publications/mgn-468-amendment-1-m-voluntary-towage-endorsement-scheme/annex-1-competence-standards-for-general-towage-endorsement",
+        "section": "MCA: General Towage Competence Standards: GT 6.17",
+        "checked": "2026-12-05"
+      },
+      "status": "practice"
+    },
+    {
+      "id": "fleet-tow-doors",
+      "topic": "fleet",
+      "roles": [
+        "master",
+        "officer",
+        "ab",
+        "os",
+        "bosun",
+        "deckhand",
+        "cadet",
+        "engine",
+        "motor",
+        "eto"
+      ],
+      "level": 1,
+      "q": [
+        "Зачем на буксире держат двери и люки закрытыми во время буксировки согласно судовым процедурам?",
+        "Why are tug doors and hatches kept closed during towing under ship procedures?",
+        [
+          "Для снижения риска поступления воды",
+          "Для увеличения оборотов двигателя",
+          "Чтобы повысить температуру троса"
+        ],
+        [
+          "To reduce the risk of water ingress",
+          "To increase engine speed",
+          "To raise towline temperature"
+        ],
+        0
+      ],
+      "why": [
+        "Открытые проёмы повышают опасность затопления при крене.",
+        "Openings increase flooding risk when the tug heels."
+      ],
+      "source": {
+        "url": "https://www.gov.uk/maib-reports/safety-warning-video-issued-following-the-capsize-and-sinking-of-the-tug-biter-while-assisting-the-passenger-vessel-hebridean-princess-with-the-loss-of-two-lives",
+        "section": "MAIB Safety Bulletin 1/2026: safety issues: Safety issues",
+        "checked": "2026-12-05"
+      },
+      "status": "practice"
+    },
+    {
+      "id": "fleet-tow-gog",
+      "topic": "fleet",
+      "roles": [
+        "master",
+        "officer",
+        "ab",
+        "os",
+        "bosun",
+        "deckhand",
+        "cadet",
+        "engine",
+        "motor",
+        "eto"
+      ],
+      "level": 3,
+      "q": [
+        "Какова одна из задач правильно подобранного буксирного ограничительного устройства (gog rope)?",
+        "What is one purpose of a correctly selected gog rope arrangement?",
+        [
+          "Измерение глубины",
+          "Снижение риска опасной поперечной тяги и опрокидывания (girting)",
+          "Охлаждение двигателя"
+        ],
+        [
+          "Measuring water depth",
+          "Reducing girting risk",
+          "Cooling the engine"
+        ],
+        1
+      ],
+      "why": [
+        "Ограничение направления тяги помогает снизить риск girting; схема зависит от буксира.",
+        "Restricting the towline lead helps reduce girting risk; arrangements are tug-specific."
+      ],
+      "source": {
+        "url": "https://www.gov.uk/government/publications/mgn-468-amendment-1-m-voluntary-towage-endorsement-scheme/annex-1-competence-standards-for-general-towage-endorsement",
+        "section": "MCA: General Towage Competence Standards: GT 6.16",
+        "checked": "2026-12-05"
+      },
+      "status": "practice"
+    },
+    {
+      "id": "fleet-tow-gear-cert",
+      "topic": "fleet",
+      "roles": [
+        "master",
+        "officer",
+        "ab",
+        "os",
+        "bosun",
+        "deckhand",
+        "cadet",
+        "engine",
+        "motor",
+        "eto"
+      ],
+      "level": 2,
+      "q": [
+        "Что необходимо проверить при подборе буксирного оборудования?",
+        "What should be checked when selecting towing equipment?",
+        [
+          "Только страну изготовления",
+          "Только внешний цвет",
+          "Пригодность по нагрузке, состояние и требуемые документы"
+        ],
+        [
+          "Country of manufacture only",
+          "Colour only",
+          "Load suitability, condition and required documentation"
+        ],
+        2
+      ],
+      "why": [
+        "Оборудование должно соответствовать задаче и установленным ограничениям.",
+        "Equipment must suit the task and applicable limits."
+      ],
+      "source": {
+        "url": "https://www.gov.uk/government/publications/mgn-468-amendment-1-m-voluntary-towage-endorsement-scheme/annex-1-competence-standards-for-general-towage-endorsement",
+        "section": "MCA: General Towage Competence Standards: GT 4 and GT 7",
+        "checked": "2026-12-05"
+      },
+      "status": "practice"
+    }
+  ]
+}
