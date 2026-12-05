@@ -43,6 +43,16 @@
       "file": "eto-circuits-01.json",
       "topic": "eto",
       "count": 12
+    },
+    {
+      "file": "service-food-hygiene-01.json",
+      "topic": "service",
+      "count": 12
+    },
+    {
+      "file": "fleet-passenger-safety-01.json",
+      "topic": "fleet",
+      "count": 10
     }
   ]
 }
