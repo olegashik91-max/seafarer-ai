@@ -64,3 +64,7 @@ Language, normal/large text and light/dark theme are persisted locally; existing
 
 
 Backup acceptance testing now includes actual JSON download, valid replacement and reload, and confirmed deletion in a synthetic browser profile, while preserving preferences and unrelated local storage. Close other tabs before replacement or deletion. The build runner is pinned to Ubuntu 24.04 for Playwright compatibility. Publication requires passing browser tests; real-device and account integration checks remain outstanding.
+
+
+### Paused by project owner — 2026-12-05
+Further exam question authoring and catalog expansion are deferred until explicitly resumed. Preserve the existing question bank and the 10,000-question long-term target. Continue other platform development; do not start additional question batches automatically.
