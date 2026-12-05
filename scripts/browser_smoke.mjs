@@ -39,6 +39,31 @@ try{
  await page.locator('#backupFile').setInputFiles({name:'invalid.json',mimeType:'application/json',buffer:Buffer.from('{}')});await page.locator('#backupRestore').click();assert.match(await page.locator('#prefStatus').innerText(),/not a valid Seafarer AI backup/);
  const original=await page.evaluate(()=>backupCapture());assert.deepEqual(original,snapshot,'invalid restore leaves saved data unchanged');
  console.log('Preferences persisted and invalid backup rejected without replacement');
+ // Verify actual download, valid replacement, reload and scoped deletion with synthetic test records only.
+ page.on('dialog',dialog=>dialog.accept());
+ const downloadWait=page.waitForEvent('download');
+ await page.locator('#backupExport').click();
+ const download=await downloadWait;
+ assert.match(download.suggestedFilename(),/^Seafarer_backup_.*\.json$/);
+ const downloaded=JSON.parse(await readFile(await download.path(),'utf8'));
+ assert.deepEqual(downloaded,snapshot,'download matches saved snapshot');
+ await page.evaluate(()=>{localStorage.setItem('unrelated-smoke-key','keep');});
+ const replacement=structuredClone(downloaded);
+ replacement.data.calendar[0].title='Restored smoke test';
+ await page.locator('#backupFile').setInputFiles({name:'valid.json',mimeType:'application/json',buffer:Buffer.from(JSON.stringify(replacement))});
+ await Promise.all([page.waitForNavigation({waitUntil:'domcontentloaded'}),page.locator('#backupRestore').click()]);
+ await page.locator('#tiles button').first().waitFor();
+ await page.locator('#tiles [data-destination="cab"]').click();
+ assert.match(await page.locator('#calDayEvents').innerText(),/Restored smoke test/);
+ assert.equal(await page.evaluate(()=>backupCapture().data.calendar[0].title),'Restored smoke test');
+ await Promise.all([page.waitForNavigation({waitUntil:'domcontentloaded'}),page.locator('#backupDelete').click()]);
+ await page.locator('#tiles button').first().waitFor();
+ const afterDelete=await page.evaluate(()=>({data:backupCapture().data,unrelated:localStorage.getItem('unrelated-smoke-key')}));
+ for(const [key,value] of Object.entries(afterDelete.data))if(key!=='preferences')assert.equal(value,null,'deleted '+key);
+ assert.equal(afterDelete.data.preferences.language,'en');
+ assert.equal(afterDelete.unrelated,'keep','unrelated local storage preserved');
+ console.log('Downloaded backup, valid restoration, scoped deletion and preserved preferences verified');
+
  assert.deepEqual(errors,[],'uncaught browser errors');
  console.log('Browser smoke: 13 sections, RU/EN, font, theme, calendar persistence, offline reload and vacancy suppression passed');
  await context.close();
