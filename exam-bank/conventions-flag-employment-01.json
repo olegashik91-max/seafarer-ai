@@ -36,13 +36,29 @@
       "review": {
         "state": "source-checked",
         "date": "2026-12-05",
-        "method": "AI comparison with official administration or IMO source",
+        "method": "AI item-by-item source and bilingual answer review",
         "scope": {
           "flag": "international",
           "fleets": [
             "merchant"
           ]
         }
+      },
+      "context": {
+        "note": [
+          "Условия признания зависят от администрации флага, страны выдачи и категории документа. Проверяйте конкретные требования перед трудоустройством.",
+          "Recognition depends on the flag administration, issuing country and certificate category. Check the actual requirements before employment."
+        ],
+        "sources": [
+          {
+            "url": "https://www.gov.uk/guidance/how-to-apply-for-a-fse-for-deck-and-engineer-officers",
+            "section": "UK MCA — FSE procedure"
+          },
+          {
+            "url": "https://www.deutsche-flagge.de/en/competency/certificates/recognition/endorsement-of-recognition",
+            "section": "German Flag — recognition conditions"
+          }
+        ]
       }
     },
     {
@@ -80,13 +96,29 @@
       "review": {
         "state": "source-checked",
         "date": "2026-12-05",
-        "method": "AI comparison with official administration or IMO source",
+        "method": "AI item-by-item source and bilingual answer review",
         "scope": {
           "flag": "international",
           "fleets": [
             "merchant"
           ]
         }
+      },
+      "context": {
+        "note": [
+          "Условия признания зависят от администрации флага, страны выдачи и категории документа. Проверяйте конкретные требования перед трудоустройством.",
+          "Recognition depends on the flag administration, issuing country and certificate category. Check the actual requirements before employment."
+        ],
+        "sources": [
+          {
+            "url": "https://www.gov.uk/guidance/how-to-apply-for-a-fse-for-deck-and-engineer-officers",
+            "section": "UK MCA — FSE procedure"
+          },
+          {
+            "url": "https://www.deutsche-flagge.de/en/competency/certificates/recognition/endorsement-of-recognition",
+            "section": "German Flag — recognition conditions"
+          }
+        ]
       }
     },
     {
@@ -127,13 +159,25 @@
       "review": {
         "state": "source-checked",
         "date": "2026-12-05",
-        "method": "AI comparison with official administration or IMO source",
+        "method": "AI item-by-item source and bilingual answer review",
         "scope": {
           "flag": "GB",
           "fleets": [
             "merchant"
           ]
         }
+      },
+      "context": {
+        "note": [
+          "Термин FSE/CEC относится к британской процедуре. Другие администрации оформляют признание собственным способом; перечни признанных государств различаются.",
+          "FSE/CEC here refers to the UK procedure. Other administrations have their own processes and recognition lists."
+        ],
+        "sources": [
+          {
+            "url": "https://www.imo.org/en/ourwork/humanelement/pages/recognizedcertificates.aspx",
+            "section": "IMO STCW I/10 — recognition arrangements"
+          }
+        ]
       }
     },
     {
@@ -174,13 +218,25 @@
       "review": {
         "state": "source-checked",
         "date": "2026-12-05",
-        "method": "AI comparison with official administration or IMO source",
+        "method": "AI item-by-item source and bilingual answer review",
         "scope": {
           "flag": "DE",
           "fleets": [
             "merchant"
           ]
         }
+      },
+      "context": {
+        "note": [
+          "BSH отвечает за немецкую процедуру, а MCA — за британскую. Требования к признанию, включая национальное законодательство, проверяются отдельно.",
+          "BSH handles German recognition; MCA handles UK recognition. Requirements including national law must be checked separately."
+        ],
+        "sources": [
+          {
+            "url": "https://www.imo.org/en/ourwork/humanelement/pages/recognizedcertificates.aspx",
+            "section": "IMO STCW I/10 — recognition arrangements"
+          }
+        ]
       }
     },
     {
@@ -221,13 +277,25 @@
       "review": {
         "state": "source-checked",
         "date": "2026-12-05",
-        "method": "AI comparison with official administration or IMO source",
+        "method": "AI item-by-item source and bilingual answer review",
         "scope": {
           "flag": "MT",
           "fleets": [
             "merchant"
           ]
         }
+      },
+      "context": {
+        "note": [
+          "Это процедура Мальты. Проверка подлинности не заменяет проверку перечня признаваемых администраций и иных условий конкретного флага.",
+          "This is Malta's procedure. Authenticity checks do not replace checking recognized administrations and other flag-specific conditions."
+        ],
+        "sources": [
+          {
+            "url": "https://www.imo.org/en/ourwork/humanelement/pages/recognizedcertificates.aspx",
+            "section": "IMO STCW I/10 — recognition arrangements"
+          }
+        ]
       }
     },
     {
@@ -268,13 +336,25 @@
       "review": {
         "state": "source-checked",
         "date": "2026-12-05",
-        "method": "AI comparison with official administration or IMO source",
+        "method": "AI item-by-item source and bilingual answer review",
         "scope": {
           "flag": "MH",
           "fleets": [
             "merchant"
           ]
         }
+      },
+      "context": {
+        "note": [
+          "Это условие реестра Маршалловых Островов. Признание одним государством не гарантирует признания другим.",
+          "This is an RMI condition. Recognition by one administration does not guarantee recognition by another."
+        ],
+        "sources": [
+          {
+            "url": "https://www.imo.org/en/ourwork/humanelement/pages/recognizedcertificates.aspx",
+            "section": "IMO STCW I/10 — recognition arrangements"
+          }
+        ]
       }
     },
     {
@@ -312,13 +392,25 @@
       "review": {
         "state": "source-checked",
         "date": "2026-12-05",
-        "method": "AI comparison with official administration or IMO source",
+        "method": "AI item-by-item source and bilingual answer review",
         "scope": {
           "flag": "LR",
           "fleets": [
             "merchant"
           ]
         }
+      },
+      "context": {
+        "note": [
+          "SEA System — сервис Либерии. Системы подачи и условия работы по подтверждению подачи различаются у администраций.",
+          "SEA System belongs to Liberia. Application systems and conditions for service pending recognition vary between administrations."
+        ],
+        "sources": [
+          {
+            "url": "https://www.imo.org/en/ourwork/humanelement/pages/recognizedcertificates.aspx",
+            "section": "IMO STCW I/10 — recognition arrangements"
+          }
+        ]
       }
     },
     {
@@ -360,13 +452,83 @@
       "review": {
         "state": "source-checked",
         "date": "2026-12-05",
-        "method": "AI comparison with official administration or IMO source",
+        "method": "AI item-by-item source and bilingual answer review",
         "scope": {
           "flag": "PA",
           "fleets": [
             "merchant"
           ]
         }
+      },
+      "context": {
+        "note": [
+          "Категория II/5 предусмотрена STCW, но порядок выдачи и признания документа определяется соответствующей администрацией.",
+          "STCW sets the II/5 category, while issuance and recognition procedures depend on the relevant administration."
+        ],
+        "sources": [
+          {
+            "url": "https://www.imo.org/en/ourwork/humanelement/pages/recognizedcertificates.aspx",
+            "section": "IMO STCW I/10 — recognition arrangements"
+          }
+        ]
+      }
+    },
+    {
+      "id": "conventions-employment-uk-de-law-comparison",
+      "topic": "conventions",
+      "roles": [
+        "officer",
+        "engine",
+        "master"
+      ],
+      "level": 3,
+      "q": [
+        "Как различаются требования к знанию национального морского законодательства для старшего помощника капитана с иностранным CoC при признании документов для торговых судов Великобритании и Германии?",
+        "How do national maritime law knowledge requirements differ for a chief mate with a foreign CoC seeking recognition for UK and German merchant ships?",
+        [
+          "Обе администрации требуют один и тот же экзамен UKLAP1",
+          "В Великобритании необходимы знания UKLAP2, проверяемые работодателем, а в Германии — одобренный курс немецкого морского права",
+          "Обе администрации освобождают старпомов от знания национального законодательства"
+        ],
+        [
+          "Both require the same UKLAP1 exam",
+          "The UK requires UKLAP2 knowledge confirmed by the employer, while Germany requires an approved German maritime law course",
+          "Both exempt chief mates from national maritime law knowledge"
+        ],
+        1
+      ],
+      "why": [
+        "Для старпомов британская MCA предусматривает знания UKLAP2 без обязательного отдельного экзамена UKLAP2, а немецкая администрация требует одобренный курс. Остальные условия признания проверяются отдельно.",
+        "For chief mates the UK MCA requires UKLAP2 knowledge without a mandatory separate UKLAP2 exam, while the German administration requires an approved course. Other recognition conditions must be checked separately."
+      ],
+      "source": {
+        "url": "https://www.gov.uk/guidance/how-to-apply-for-a-fse-for-deck-and-engineer-officers",
+        "section": "UK MCA — UKLAP: chief mates, chief engineers and second engineers",
+        "checked": "2026-12-05"
+      },
+      "status": "practice",
+      "review": {
+        "state": "source-checked",
+        "date": "2026-12-05",
+        "method": "AI comparison of two official flag administration sources",
+        "scope": {
+          "flag": "international",
+          "fleets": [
+            "merchant"
+          ]
+        }
+      },
+      "context": {
+        "note": [
+          "Сравнение касается старших помощников при признании иностранного диплома, а не всех должностей. Для капитанов, иных типов судов и других администраций действуют свои условия.",
+          "This comparison concerns chief mates seeking recognition of a foreign certificate, not all ranks. Masters, other vessel types and other administrations have different conditions."
+        ],
+        "sources": [
+          {
+            "url": "https://www.deutsche-flagge.de/en/competency/certificates/recognition/endorsement-of-recognition",
+            "section": "German Flag — conditions for recognition"
+          }
+        ]
       }
     }
   ]
