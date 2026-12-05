@@ -1,0 +1,373 @@
+{
+  "schema": 1,
+  "questions": [
+    {
+      "id": "conventions-employment-i10-flag-recognition",
+      "topic": "conventions",
+      "roles": [
+        "all"
+      ],
+      "level": 2,
+      "q": [
+        "Гарантирует ли наличие действующего иностранного диплома автоматическое признание на любом судне, подпадающем под STCW?",
+        "Does a valid foreign certificate automatically guarantee recognition on every vessel subject to STCW?",
+        [
+          "Нет, необходимо проверить признание администрацией флага и применимые требования",
+          "Да, в любом государстве",
+          "Да, если работодатель расположен в Европе"
+        ],
+        [
+          "No, check flag administration recognition and applicable requirements",
+          "Yes, in every state",
+          "Yes, if the employer is based in Europe"
+        ],
+        0
+      ],
+      "why": [
+        "IMO публикует сведения о том, документы каких государств признаются для службы на судах соответствующего флага. Применимость зависит от вида документа и должности.",
+        "IMO publishes information on certificates recognized for service under each flag. Applicability depends on certificate type and rank."
+      ],
+      "source": {
+        "url": "https://www.imo.org/en/ourwork/humanelement/pages/recognizedcertificates.aspx",
+        "section": "IMO: Parties whose certificates are recognized under regulation I/10",
+        "checked": "2026-12-05"
+      },
+      "status": "practice",
+      "review": {
+        "state": "source-checked",
+        "date": "2026-12-05",
+        "method": "AI comparison with official administration or IMO source",
+        "scope": {
+          "flag": "international",
+          "fleets": [
+            "merchant"
+          ]
+        }
+      }
+    },
+    {
+      "id": "conventions-employment-i10-source",
+      "topic": "conventions",
+      "roles": [
+        "all"
+      ],
+      "level": 2,
+      "q": [
+        "Где можно начать проверку признания иностранного документа по STCW I/10?",
+        "Where can you start checking recognition of foreign certificates under STCW I/10?",
+        [
+          "В рекламном объявлении без источника",
+          "В базе IMO о признании и у администрации соответствующего флага",
+          "Только в списке стран работодателя"
+        ],
+        [
+          "In an unsourced job advertisement",
+          "In the IMO recognition resource and with the relevant flag administration",
+          "Only in a list of employers' countries"
+        ],
+        1
+      ],
+      "why": [
+        "Сведения IMO помогают найти применимые договорённости; действующие условия уточняют у администрации флага.",
+        "IMO information helps identify recognition arrangements; confirm current conditions with the flag administration."
+      ],
+      "source": {
+        "url": "https://www.imo.org/en/ourwork/humanelement/pages/recognizedcertificates.aspx",
+        "section": "IMO: Parties whose certificates are recognized under regulation I/10",
+        "checked": "2026-12-05"
+      },
+      "status": "practice",
+      "review": {
+        "state": "source-checked",
+        "date": "2026-12-05",
+        "method": "AI comparison with official administration or IMO source",
+        "scope": {
+          "flag": "international",
+          "fleets": [
+            "merchant"
+          ]
+        }
+      }
+    },
+    {
+      "id": "conventions-employment-gb-fse",
+      "topic": "conventions",
+      "roles": [
+        "master",
+        "officer",
+        "engine",
+        "eto"
+      ],
+      "level": 2,
+      "q": [
+        "Как называется подтверждение признания иностранного CoC для офицеров на британских судах?",
+        "What is the endorsement recognizing a foreign CoC for officers on UK-registered vessels called?",
+        [
+          "IOPP",
+          "LSA",
+          "Flag State Endorsement (FSE)"
+        ],
+        [
+          "IOPP",
+          "LSA",
+          "Flag State Endorsement (FSE)"
+        ],
+        2
+      ],
+      "why": [
+        "MCA использует FSE; также встречается наименование CEC. Проверяются признание администрации выдачи и иные условия.",
+        "MCA uses FSE, also known as CEC. Recognition of the issuing administration and other conditions must be checked."
+      ],
+      "source": {
+        "url": "https://www.gov.uk/guidance/how-to-apply-for-a-fse-for-deck-and-engineer-officers",
+        "section": "MCA: How to apply for a FSE for deck and engineer officers",
+        "checked": "2026-12-05"
+      },
+      "status": "practice",
+      "review": {
+        "state": "source-checked",
+        "date": "2026-12-05",
+        "method": "AI comparison with official administration or IMO source",
+        "scope": {
+          "flag": "GB",
+          "fleets": [
+            "merchant"
+          ]
+        }
+      }
+    },
+    {
+      "id": "conventions-employment-de-bsh",
+      "topic": "conventions",
+      "roles": [
+        "master",
+        "officer",
+        "engine",
+        "eto"
+      ],
+      "level": 2,
+      "q": [
+        "Какой орган отвечает за признание иностранного морского диплома для работы под немецким флагом?",
+        "Which authority handles recognition of foreign seafarer certificates for service under the German flag?",
+        [
+          "BSH — Федеральное морское и гидрографическое агентство Германии",
+          "IMO как орган выдачи немецких дипломов",
+          "Любой крюинг"
+        ],
+        [
+          "BSH — Federal Maritime and Hydrographic Agency",
+          "IMO as issuer of German certificates",
+          "Any crewing agency"
+        ],
+        0
+      ],
+      "why": [
+        "По вопросам признания следует обращаться в BSH; условия зависят от документа и страны его выдачи.",
+        "Contact BSH for recognition; conditions depend on certificate and issuing country."
+      ],
+      "source": {
+        "url": "https://www.deutsche-flagge.de/en/competency/certificates/recognition/endorsement-of-recognition",
+        "section": "German Flag: Recognition of foreign certificates",
+        "checked": "2026-12-05"
+      },
+      "status": "practice",
+      "review": {
+        "state": "source-checked",
+        "date": "2026-12-05",
+        "method": "AI comparison with official administration or IMO source",
+        "scope": {
+          "flag": "DE",
+          "fleets": [
+            "merchant"
+          ]
+        }
+      }
+    },
+    {
+      "id": "conventions-employment-mt-authenticity",
+      "topic": "conventions",
+      "roles": [
+        "master",
+        "officer",
+        "engine",
+        "eto"
+      ],
+      "level": 2,
+      "q": [
+        "Что проверяет администрация Мальты перед выдачей подтверждения признания иностранного диплома?",
+        "What must Malta verify before issuing an endorsement recognizing a foreign certificate?",
+        [
+          "Только цвет обложки",
+          "Действительность и подлинность представленных сертификатов",
+          "Только название компании"
+        ],
+        [
+          "Cover colour only",
+          "Validity and authenticity of submitted certificates",
+          "Company name only"
+        ],
+        1
+      ],
+      "why": [
+        "Transport Malta указывает, что подтверждение выдаётся после проверки действительности и подлинности документов.",
+        "Transport Malta states that endorsement follows verification of validity and authenticity."
+      ],
+      "source": {
+        "url": "https://www.transport.gov.mt/maritime/ship-and-yacht-registry/ship-registration/mlc-2006-stcw-139",
+        "section": "Transport Malta: MLC 2006 & STCW",
+        "checked": "2026-12-05"
+      },
+      "status": "practice",
+      "review": {
+        "state": "source-checked",
+        "date": "2026-12-05",
+        "method": "AI comparison with official administration or IMO source",
+        "scope": {
+          "flag": "MT",
+          "fleets": [
+            "merchant"
+          ]
+        }
+      }
+    },
+    {
+      "id": "conventions-employment-mh-equivalence",
+      "topic": "conventions",
+      "roles": [
+        "master",
+        "officer",
+        "engine",
+        "eto"
+      ],
+      "level": 2,
+      "q": [
+        "При каком общем условии Маршалловы Острова могут выдать equivalent endorsement обладателю иностранного диплома?",
+        "Under what general condition may the Marshall Islands issue an equivalent endorsement to a foreign certificate holder?",
+        [
+          "Достаточно любого загранпаспорта",
+          "Достаточно устной рекомендации коллеги",
+          "Система подготовки и экзаменов страны выдачи признана приемлемой администрацией"
+        ],
+        [
+          "Any passport is sufficient",
+          "A colleague's oral recommendation is sufficient",
+          "The issuing country's education and examination system is acceptable to the Administration"
+        ],
+        2
+      ],
+      "why": [
+        "IRI указывает на приемлемость системы подготовки и экзаменов; конкретные требования приведены в MI-118.",
+        "IRI identifies acceptability of the education and examination system; specific requirements are in MI-118."
+      ],
+      "source": {
+        "url": "https://www.register-iri.com/seafarers/officer-licensing-certification/",
+        "section": "IRI: Officer Licensing & Certification",
+        "checked": "2026-12-05"
+      },
+      "status": "practice",
+      "review": {
+        "state": "source-checked",
+        "date": "2026-12-05",
+        "method": "AI comparison with official administration or IMO source",
+        "scope": {
+          "flag": "MH",
+          "fleets": [
+            "merchant"
+          ]
+        }
+      }
+    },
+    {
+      "id": "conventions-employment-lr-sea",
+      "topic": "conventions",
+      "roles": [
+        "all"
+      ],
+      "level": 2,
+      "q": [
+        "Какой официальный ресурс Либерийского реестра позволяет подавать заявления моряков и получать подтверждения подачи?",
+        "Which official Liberian Registry service supports seafarer applications and Certificates of Receipt of Application?",
+        [
+          "SEA System",
+          "Кодекс COLREG",
+          "Портовый прогноз погоды"
+        ],
+        [
+          "SEA System",
+          "COLREG",
+          "Port weather forecast"
+        ],
+        0
+      ],
+      "why": [
+        "Либерийский реестр описывает электронную систему SEA для заявлений и CRA; документ о подаче не равен автоматическому допуску.",
+        "The registry describes SEA for applications and CRAs; receipt is not automatic authorization to serve."
+      ],
+      "source": {
+        "url": "https://www.liscr.com/seafarers",
+        "section": "Liberian Registry: Seafarers",
+        "checked": "2026-12-05"
+      },
+      "status": "practice",
+      "review": {
+        "state": "source-checked",
+        "date": "2026-12-05",
+        "method": "AI comparison with official administration or IMO source",
+        "scope": {
+          "flag": "LR",
+          "fleets": [
+            "merchant"
+          ]
+        }
+      }
+    },
+    {
+      "id": "conventions-employment-pa-ab-certificate",
+      "topic": "conventions",
+      "roles": [
+        "ab",
+        "bosun",
+        "os",
+        "deckhand",
+        "cadet"
+      ],
+      "level": 2,
+      "q": [
+        "Какая категория указана в перечне Panama Maritime Authority для Able Seafarer Deck?",
+        "Which category does the Panama Maritime Authority list for Able Seafarer Deck?",
+        [
+          "STCW III/7",
+          "STCW II/5",
+          "STCW IV/2"
+        ],
+        [
+          "STCW III/7",
+          "STCW II/5",
+          "STCW IV/2"
+        ],
+        1
+      ],
+      "why": [
+        "PMA публикует требования по категории Able Seafarer Deck II/5. Для конкретного моряка нужно проверить порядок оформления и признания его документов.",
+        "PMA publishes requirements for Able Seafarer Deck II/5. Check the individual documentation and recognition procedure."
+      ],
+      "source": {
+        "url": "https://www.amp.gob.pa/servicios/requisitos-para-la-gente-de-mar/requisitos-para-titulacion/",
+        "section": "PMA: Requirements for certification, Able Seafarer Deck II/5",
+        "checked": "2026-12-05"
+      },
+      "status": "practice",
+      "review": {
+        "state": "source-checked",
+        "date": "2026-12-05",
+        "method": "AI comparison with official administration or IMO source",
+        "scope": {
+          "flag": "PA",
+          "fleets": [
+            "merchant"
+          ]
+        }
+      }
+    }
+  ]
+}
