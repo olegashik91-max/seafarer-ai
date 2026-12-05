@@ -59,3 +59,13 @@ assert.equal((await worker.fetch(contractReq(clause,'wrong'),contractEnv)).statu
 for(const body of [{text:'Email: test@example.com',language:'ru'},{text:'Passport: 123456789',language:'ru'},{text:'x'.repeat(1801),language:'ru'},{...clause,extra:true},{...clause,language:'de'}])assert.equal((await worker.fetch(contractReq(body),contractEnv)).status,400);
 assert.equal((await worker.fetch(contractReq(clause),{...contractEnv,AI:{run:async()=>({response:JSON.stringify({...review,translation:'Зарплата 3000 USD.'})})}})).status,502);
 console.log('Contract review validation tests passed');
+
+const marineReq=(body,secret=code)=>new Request('https://test.example/marine-translate',{method:'POST',headers:{Origin:origin,'Content-Type':'application/json',Authorization:'Bearer '+secret},body:JSON.stringify(body)});
+const marineBody={text:'Basic wages: 2000 USD.',source:'en',target:'ru'};
+const marineEnv={...env,AI:{run:async()=>({response:JSON.stringify({translation:'Основная зарплата: 2000 USD.'})})}};
+const marine=await worker.fetch(marineReq(marineBody),marineEnv);
+assert.equal(marine.status,200);assert.deepEqual(await marine.json(),{translation:'Основная зарплата: 2000 USD.'});
+assert.equal((await worker.fetch(marineReq(marineBody,'wrong'),marineEnv)).status,401);
+for(const b of [{...marineBody,target:'en'},{...marineBody,text:'Contact test@example.com'},{...marineBody,text:'x'.repeat(1801)},{...marineBody,extra:1}])assert.equal((await worker.fetch(marineReq(b),marineEnv)).status,400);
+assert.equal((await worker.fetch(marineReq(marineBody),{...marineEnv,AI:{run:async()=>({response:'{"translation":"Зарплата: 3000 USD."}'})}})).status,502);
+console.log('Maritime translation endpoint tests passed');
