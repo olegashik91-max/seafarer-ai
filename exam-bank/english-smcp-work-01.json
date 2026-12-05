@@ -1,0 +1,923 @@
+{
+  "schema": 1,
+  "questions": [
+    {
+      "id": "english-marker-warning",
+      "topic": "english",
+      "roles": [
+        "all"
+      ],
+      "level": 1,
+      "q": [
+        "Какой маркер сообщает об опасности?",
+        "Which message marker introduces a hazard warning?",
+        [
+          "Warning",
+          "Answer",
+          "Request"
+        ],
+        [
+          "Warning",
+          "Answer",
+          "Request"
+        ],
+        0
+      ],
+      "why": [
+        "Warning предупреждает о потенциальной опасности.",
+        "Warning introduces information about a potential hazard."
+      ],
+      "source": {
+        "url": "https://www.imorules.com/GUID-825276B4-84EC-4A5D-9AB5-BF643959BEAE.html",
+        "section": "IMO A.918(22), General: 3 Message markers",
+        "checked": "2026-12-05"
+      },
+      "status": "practice"
+    },
+    {
+      "id": "english-marker-intention",
+      "topic": "english",
+      "roles": [
+        "all"
+      ],
+      "level": 2,
+      "q": [
+        "Как обозначить сообщение о собственном намерении выполнить манёвр?",
+        "Which marker introduces a statement of your own intended manoeuvre?",
+        [
+          "Question",
+          "Intention",
+          "Advice"
+        ],
+        [
+          "Question",
+          "Intention",
+          "Advice"
+        ],
+        1
+      ],
+      "why": [
+        "Intention обозначает намерение отправителя.",
+        "Intention indicates the sender's intended action."
+      ],
+      "source": {
+        "url": "https://www.imorules.com/GUID-825276B4-84EC-4A5D-9AB5-BF643959BEAE.html",
+        "section": "IMO A.918(22), General: 3 Message markers",
+        "checked": "2026-12-05"
+      },
+      "status": "practice"
+    },
+    {
+      "id": "english-marker-request",
+      "topic": "english",
+      "roles": [
+        "all"
+      ],
+      "level": 1,
+      "q": [
+        "Какой маркер подходит для просьбы предоставить буксир?",
+        "Which marker is appropriate for asking for tug assistance?",
+        [
+          "Answer",
+          "Warning",
+          "Request"
+        ],
+        [
+          "Answer",
+          "Warning",
+          "Request"
+        ],
+        2
+      ],
+      "why": [
+        "Request обозначает просьбу о действии или помощи.",
+        "Request indicates that action or assistance is sought."
+      ],
+      "source": {
+        "url": "https://www.imorules.com/GUID-825276B4-84EC-4A5D-9AB5-BF643959BEAE.html",
+        "section": "IMO A.918(22), General: 3 Message markers",
+        "checked": "2026-12-05"
+      },
+      "status": "practice"
+    },
+    {
+      "id": "english-marker-advice",
+      "topic": "english",
+      "roles": [
+        "all"
+      ],
+      "level": 2,
+      "q": [
+        "Какой маркер обозначает рекомендацию, а не обязательное указание?",
+        "Which marker introduces a recommendation rather than a mandatory instruction?",
+        [
+          "Advice",
+          "Instruction",
+          "Answer"
+        ],
+        [
+          "Advice",
+          "Instruction",
+          "Answer"
+        ],
+        0
+      ],
+      "why": [
+        "Advice обозначает рекомендацию; Instruction — указание.",
+        "Advice introduces a recommendation; Instruction introduces a directive."
+      ],
+      "source": {
+        "url": "https://puc.overheid.nl/nsi/doc/PUC_1418_14/1/",
+        "section": "IMO A.918(22), Netherlands Regulatory Framework: A1/6 Application of message markers",
+        "checked": "2026-12-05"
+      },
+      "status": "practice"
+    },
+    {
+      "id": "english-marker-information",
+      "topic": "english",
+      "roles": [
+        "all"
+      ],
+      "level": 1,
+      "q": [
+        "Какой маркер подходит для передачи сведений о состоянии причала без просьбы или команды?",
+        "Which marker introduces facts about berth conditions without a request or order?",
+        [
+          "Request",
+          "Information",
+          "Intention"
+        ],
+        [
+          "Request",
+          "Information",
+          "Intention"
+        ],
+        1
+      ],
+      "why": [
+        "Information обозначает сообщение сведений.",
+        "Information introduces factual information."
+      ],
+      "source": {
+        "url": "https://www.imorules.com/GUID-825276B4-84EC-4A5D-9AB5-BF643959BEAE.html",
+        "section": "IMO A.918(22), General: 3 Message markers",
+        "checked": "2026-12-05"
+      },
+      "status": "practice"
+    },
+    {
+      "id": "english-radio-repeat",
+      "topic": "english",
+      "roles": [
+        "all"
+      ],
+      "level": 1,
+      "q": [
+        "Вы не расслышали сообщение по радио. Какую короткую фразу следует использовать для просьбы повторить?",
+        "You did not hear a radio message clearly. Which short phrase asks for it again?",
+        [
+          "Finished with engines",
+          "Stand by engine",
+          "Say again, please"
+        ],
+        [
+          "Finished with engines",
+          "Stand by engine",
+          "Say again, please"
+        ],
+        2
+      ],
+      "why": [
+        "Say again — просьба повторить непонятое или нерасслышанное сообщение.",
+        "Say again requests retransmission of a message."
+      ],
+      "source": {
+        "url": "https://puc.overheid.nl/nsi/doc/PUC_1418_14/1/",
+        "section": "IMO A.918(22), Netherlands Regulatory Framework: General 9 Repetition",
+        "checked": "2026-12-05"
+      },
+      "status": "practice"
+    },
+    {
+      "id": "english-spell-m",
+      "topic": "english",
+      "roles": [
+        "all"
+      ],
+      "level": 1,
+      "q": [
+        "Как передать букву M по международному фонетическому алфавиту?",
+        "How is the letter M spelled using the SMCP phonetic alphabet?",
+        [
+          "Mike",
+          "November",
+          "Oscar"
+        ],
+        [
+          "Mike",
+          "November",
+          "Oscar"
+        ],
+        0
+      ],
+      "why": [
+        "Mike соответствует букве M.",
+        "Mike represents the letter M."
+      ],
+      "source": {
+        "url": "https://www.imorules.com/GUID-825276B4-84EC-4A5D-9AB5-BF643959BEAE.html",
+        "section": "IMO A.918(22), General: 2.1 Spelling of letters",
+        "checked": "2026-12-05"
+      },
+      "status": "practice"
+    },
+    {
+      "id": "english-spell-r",
+      "topic": "english",
+      "roles": [
+        "all"
+      ],
+      "level": 1,
+      "q": [
+        "Как передать букву R по международному фонетическому алфавиту?",
+        "How is the letter R spelled using the SMCP phonetic alphabet?",
+        [
+          "Sierra",
+          "Romeo",
+          "Papa"
+        ],
+        [
+          "Sierra",
+          "Romeo",
+          "Papa"
+        ],
+        1
+      ],
+      "why": [
+        "Romeo соответствует букве R.",
+        "Romeo represents the letter R."
+      ],
+      "source": {
+        "url": "https://www.imorules.com/GUID-825276B4-84EC-4A5D-9AB5-BF643959BEAE.html",
+        "section": "IMO A.918(22), General: 2.1 Spelling of letters",
+        "checked": "2026-12-05"
+      },
+      "status": "practice"
+    },
+    {
+      "id": "english-helm-midships",
+      "topic": "english",
+      "roles": [
+        "master",
+        "officer",
+        "ab",
+        "os",
+        "bosun",
+        "cadet",
+        "deckhand"
+      ],
+      "level": 1,
+      "q": [
+        "Рулевой слышит команду Midships. Какое положение руля требуется?",
+        "A helmsman hears Midships. What rudder position is required?",
+        [
+          "Руль на 15° вправо",
+          "Руль полностью на левый борт",
+          "Руль по диаметральной плоскости"
+        ],
+        [
+          "15 degrees starboard rudder",
+          "Hard port rudder",
+          "Rudder aligned fore and aft"
+        ],
+        2
+      ],
+      "why": [
+        "Midships требует удерживать руль в среднем положении.",
+        "Midships requires the rudder to be held centrally."
+      ],
+      "source": {
+        "url": "https://puc.overheid.nl/nsi/doc/PUC_1418_14/1/",
+        "section": "IMO A.918(22), Netherlands Regulatory Framework: A2/1 Standard wheel orders",
+        "checked": "2026-12-05"
+      },
+      "status": "practice"
+    },
+    {
+      "id": "english-helm-port-ten",
+      "topic": "english",
+      "roles": [
+        "master",
+        "officer",
+        "ab",
+        "os",
+        "bosun",
+        "cadet",
+        "deckhand"
+      ],
+      "level": 1,
+      "q": [
+        "Как следует понять команду Port ten?",
+        "What does the wheel order Port ten mean?",
+        [
+          "Удерживать руль на 10° влево",
+          "Изменить курс на 10° вправо",
+          "Перевести двигатель на 10 оборотов"
+        ],
+        [
+          "Hold 10 degrees of port rudder",
+          "Alter course 10 degrees to starboard",
+          "Set the engine to 10 revolutions"
+        ],
+        0
+      ],
+      "why": [
+        "Команда задаёт угол руля, а не изменение курса на указанное число градусов.",
+        "The order specifies rudder angle, not a heading change of that amount."
+      ],
+      "source": {
+        "url": "https://puc.overheid.nl/nsi/doc/PUC_1418_14/1/",
+        "section": "IMO A.918(22), Netherlands Regulatory Framework: A2/1 Standard wheel orders",
+        "checked": "2026-12-05"
+      },
+      "status": "practice"
+    },
+    {
+      "id": "english-helm-starboard-five",
+      "topic": "english",
+      "roles": [
+        "master",
+        "officer",
+        "ab",
+        "os",
+        "bosun",
+        "cadet",
+        "deckhand"
+      ],
+      "level": 1,
+      "q": [
+        "Какой угол руля требуется при команде Starboard five?",
+        "What rudder angle does Starboard five require?",
+        [
+          "5° влево",
+          "5° вправо",
+          "25° вправо"
+        ],
+        [
+          "5 degrees port",
+          "5 degrees starboard",
+          "25 degrees starboard"
+        ],
+        1
+      ],
+      "why": [
+        "Starboard обозначает правый борт.",
+        "Starboard denotes the right-hand side facing forward."
+      ],
+      "source": {
+        "url": "https://puc.overheid.nl/nsi/doc/PUC_1418_14/1/",
+        "section": "IMO A.918(22), Netherlands Regulatory Framework: A2/1 Standard wheel orders",
+        "checked": "2026-12-05"
+      },
+      "status": "practice"
+    },
+    {
+      "id": "english-engine-dead-slow",
+      "topic": "english",
+      "roles": [
+        "master",
+        "officer",
+        "engine",
+        "motor",
+        "eto",
+        "cadet",
+        "fitter"
+      ],
+      "level": 1,
+      "q": [
+        "Как перевести машинную команду Dead slow ahead?",
+        "What movement is requested by the engine order Dead slow ahead?",
+        [
+          "Стоп машина",
+          "Полный назад",
+          "Самый малый вперёд"
+        ],
+        [
+          "Stop engines",
+          "Full astern",
+          "Lowest ahead manoeuvring setting"
+        ],
+        2
+      ],
+      "why": [
+        "Dead slow обозначает самый малый ход; ahead — вперёд.",
+        "Dead slow denotes the lowest manoeuvring setting; ahead denotes forward thrust."
+      ],
+      "source": {
+        "url": "https://puc.overheid.nl/nsi/doc/PUC_1418_14/1/",
+        "section": "IMO A.918(22), Netherlands Regulatory Framework: A2/2 Standard engine orders",
+        "checked": "2026-12-05"
+      },
+      "status": "practice"
+    },
+    {
+      "id": "english-engine-astern-half",
+      "topic": "english",
+      "roles": [
+        "master",
+        "officer",
+        "engine",
+        "motor",
+        "eto",
+        "cadet",
+        "fitter"
+      ],
+      "level": 1,
+      "q": [
+        "Что означает машинная команда Half astern?",
+        "What does the engine order Half astern request?",
+        [
+          "Средний назад",
+          "Средний вперёд",
+          "Самый малый вперёд"
+        ],
+        [
+          "Half astern setting",
+          "Half ahead setting",
+          "Dead slow ahead setting"
+        ],
+        0
+      ],
+      "why": [
+        "Astern обозначает работу на задний ход.",
+        "Astern denotes reverse thrust."
+      ],
+      "source": {
+        "url": "https://puc.overheid.nl/nsi/doc/PUC_1418_14/1/",
+        "section": "IMO A.918(22), Netherlands Regulatory Framework: A2/2 Standard engine orders",
+        "checked": "2026-12-05"
+      },
+      "status": "practice"
+    },
+    {
+      "id": "english-engine-repeat-order",
+      "topic": "english",
+      "roles": [
+        "master",
+        "officer",
+        "engine",
+        "motor",
+        "eto",
+        "cadet",
+        "fitter"
+      ],
+      "level": 2,
+      "q": [
+        "Для чего оператор машинного телеграфа повторяет полученную команду?",
+        "Why does the bridge telegraph operator repeat an engine order?",
+        [
+          "Для отмены команды",
+          "Для подтверждения правильного понимания",
+          "Для изменения её по своему усмотрению"
+        ],
+        [
+          "To cancel it",
+          "To confirm correct understanding",
+          "To change it independently"
+        ],
+        1
+      ],
+      "why": [
+        "Повтор команды помогает обнаружить недопонимание.",
+        "Repeating the order helps detect misunderstandings."
+      ],
+      "source": {
+        "url": "https://puc.overheid.nl/nsi/doc/PUC_1418_14/1/",
+        "section": "IMO A.918(22), Netherlands Regulatory Framework: A2/2 Standard engine orders",
+        "checked": "2026-12-05"
+      },
+      "status": "practice"
+    },
+    {
+      "id": "english-mooring-release",
+      "topic": "english",
+      "roles": [
+        "master",
+        "officer",
+        "ab",
+        "os",
+        "bosun",
+        "cadet",
+        "deckhand"
+      ],
+      "level": 1,
+      "q": [
+        "Что означает Let go the stern line в контексте отшвартовки?",
+        "What action does Let go the stern line request during unberthing?",
+        [
+          "Подать буксир",
+          "Выбрать носовой швартов",
+          "Отдать кормовой швартов"
+        ],
+        [
+          "Send a tug",
+          "Heave in the head line",
+          "Release the stern mooring line"
+        ],
+        2
+      ],
+      "why": [
+        "Let go означает отдать или освободить указанный конец.",
+        "Let go means release the specified line."
+      ],
+      "source": {
+        "url": "https://puc.overheid.nl/nsi/doc/PUC_1418_14/1/",
+        "section": "IMO A.918(22), Netherlands Regulatory Framework: A2/3 Unberthing",
+        "checked": "2026-12-05"
+      },
+      "status": "practice"
+    },
+    {
+      "id": "english-mooring-slack",
+      "topic": "english",
+      "roles": [
+        "master",
+        "officer",
+        "ab",
+        "os",
+        "bosun",
+        "cadet",
+        "deckhand"
+      ],
+      "level": 2,
+      "q": [
+        "Какое действие обозначает Slack away применительно к швартовному концу?",
+        "What action does Slack away describe for a mooring line?",
+        [
+          "Потравить конец",
+          "Выбрать конец",
+          "Заменить лебёдку"
+        ],
+        [
+          "Pay out the line to reduce tension",
+          "Heave in the line",
+          "Replace the winch"
+        ],
+        0
+      ],
+      "why": [
+        "Slack away означает ослабить натяжение, потравив конец.",
+        "Slack away means easing the line by paying it out."
+      ],
+      "source": {
+        "url": "https://puc.overheid.nl/nsi/doc/PUC_1418_14/1/",
+        "section": "IMO A.918(22), Netherlands Regulatory Framework: A2/3 Unberthing",
+        "checked": "2026-12-05"
+      },
+      "status": "practice"
+    },
+    {
+      "id": "english-bilge-word",
+      "topic": "english",
+      "roles": [
+        "master",
+        "officer",
+        "engine",
+        "motor",
+        "eto",
+        "cadet",
+        "fitter"
+      ],
+      "level": 1,
+      "q": [
+        "Где обычно собирается bilge water?",
+        "Where does bilge water typically collect?",
+        [
+          "На верхней площадке мачты",
+          "В нижних частях трюмов или машинных помещений",
+          "В рулевой рубке"
+        ],
+        [
+          "At the top of a mast",
+          "In low parts of holds or machinery spaces",
+          "In the wheelhouse"
+        ],
+        1
+      ],
+      "why": [
+        "Bilge water — льяльная вода, собирающаяся в нижних частях судовых помещений.",
+        "Bilge water collects in low parts of ship spaces."
+      ],
+      "source": {
+        "url": "https://www.wartsila.com/encyclopedia/term/252",
+        "section": "Wärtsilä Encyclopedia, bilge and stern lines: Bilges",
+        "checked": "2026-12-05"
+      },
+      "status": "practice"
+    },
+    {
+      "id": "english-stern-line-word",
+      "topic": "english",
+      "roles": [
+        "master",
+        "officer",
+        "ab",
+        "os",
+        "bosun",
+        "cadet",
+        "deckhand"
+      ],
+      "level": 1,
+      "q": [
+        "Какой конец называется stern line?",
+        "Which mooring line is a stern line?",
+        [
+          "Якорный трос с носа",
+          "Бросательный конец с мостика",
+          "Швартов, поданный с кормовой части"
+        ],
+        [
+          "An anchor cable from the bow",
+          "A heaving line from the bridge",
+          "A mooring line led from the stern"
+        ],
+        2
+      ],
+      "why": [
+        "Stern line — кормовой швартов.",
+        "Stern line refers to a mooring line led from the after end."
+      ],
+      "source": {
+        "url": "https://www.wartsila.com/encyclopedia/term/252",
+        "section": "Wärtsilä Encyclopedia, bilge and stern lines: Stern lines",
+        "checked": "2026-12-05"
+      },
+      "status": "practice"
+    },
+    {
+      "id": "english-emergency-flooded",
+      "topic": "english",
+      "roles": [
+        "all"
+      ],
+      "level": 1,
+      "q": [
+        "В докладе сказано Engine room flooded. Как понять сообщение?",
+        "A report says Engine room flooded. What has happened?",
+        [
+          "Машинное отделение затоплено",
+          "Машинное отделение очищено",
+          "Двигатель запущен"
+        ],
+        [
+          "The engine room is flooded",
+          "The engine room is clean",
+          "The engine has started"
+        ],
+        0
+      ],
+      "why": [
+        "Flooded означает затоплено.",
+        "Flooded means water has entered and inundated the space."
+      ],
+      "source": {
+        "url": "https://puc.overheid.nl/nsi/doc/PUC_1418_14/1/",
+        "section": "IMO A.918(22), Netherlands Regulatory Framework: B2/4 Damage control",
+        "checked": "2026-12-05"
+      },
+      "status": "practice"
+    },
+    {
+      "id": "english-emergency-injured",
+      "topic": "english",
+      "roles": [
+        "all"
+      ],
+      "level": 1,
+      "q": [
+        "Какой информации требует вопрос о number of injured persons?",
+        "What information is requested by asking for the number of injured persons?",
+        [
+          "Число свободных коек",
+          "Число пострадавших",
+          "Число шлюпок"
+        ],
+        [
+          "Number of spare bunks",
+          "Number of injured people",
+          "Number of lifeboats"
+        ],
+        1
+      ],
+      "why": [
+        "Injured persons — люди, получившие травмы.",
+        "Injured persons are people who have suffered injuries."
+      ],
+      "source": {
+        "url": "https://puc.overheid.nl/nsi/doc/PUC_1418_14/1/",
+        "section": "IMO A.918(22), Netherlands Regulatory Framework: B2/2 Search and rescue",
+        "checked": "2026-12-05"
+      },
+      "status": "practice"
+    },
+    {
+      "id": "english-emergency-aground",
+      "topic": "english",
+      "roles": [
+        "all"
+      ],
+      "level": 1,
+      "q": [
+        "Что произошло, если судно сообщает We are aground?",
+        "What has happened if a ship reports We are aground?",
+        [
+          "Судно идёт полным ходом",
+          "Судно стоит у причала",
+          "Судно село на мель"
+        ],
+        [
+          "The vessel is at full speed",
+          "The vessel is alongside",
+          "The vessel is grounded"
+        ],
+        2
+      ],
+      "why": [
+        "Aground обозначает посадку на грунт или мель.",
+        "Aground means the vessel has grounded."
+      ],
+      "source": {
+        "url": "https://puc.overheid.nl/nsi/doc/PUC_1418_14/1/",
+        "section": "IMO A.918(22), Netherlands Regulatory Framework: B2/4 Grounding",
+        "checked": "2026-12-05"
+      },
+      "status": "practice"
+    },
+    {
+      "id": "english-interview-availability",
+      "topic": "english",
+      "roles": [
+        "all"
+      ],
+      "level": 1,
+      "q": [
+        "Работодатель спрашивает: When can you join the vessel? Что он хочет узнать?",
+        "An employer asks: When can you join the vessel? What information is needed?",
+        [
+          "Дату готовности к посадке",
+          "Название предыдущего судна",
+          "Размер спецодежды"
+        ],
+        [
+          "Your availability date",
+          "Your previous vessel's name",
+          "Your workwear size"
+        ],
+        0
+      ],
+      "why": [
+        "Join the vessel в данном контексте означает прибыть на судно для работы.",
+        "Join the vessel means report aboard for employment in this context."
+      ],
+      "source": {
+        "url": "https://seamanenglish.com/guides/interview-english/",
+        "section": "Seaman English, interview practice: Availability",
+        "checked": "2026-12-05"
+      },
+      "status": "practice"
+    },
+    {
+      "id": "english-interview-rank",
+      "topic": "english",
+      "roles": [
+        "all"
+      ],
+      "level": 1,
+      "q": [
+        "Какую информацию требует вопрос What rank did you serve in on your last vessel?",
+        "What information does What rank did you serve in on your last vessel? request?",
+        [
+          "Флаг первого судна",
+          "Должность на последнем судне",
+          "Желаемую зарплату"
+        ],
+        [
+          "Your first vessel's flag",
+          "Your rank on your last vessel",
+          "Your expected salary"
+        ],
+        1
+      ],
+      "why": [
+        "Rank в анкете моряка означает судовую должность.",
+        "Rank refers to the position held on board."
+      ],
+      "source": {
+        "url": "https://seamanenglish.com/guides/interview-english/",
+        "section": "Seaman English, interview practice: Rank and experience",
+        "checked": "2026-12-05"
+      },
+      "status": "practice"
+    },
+    {
+      "id": "english-interview-duties",
+      "topic": "english",
+      "roles": [
+        "all"
+      ],
+      "level": 2,
+      "q": [
+        "Какой ответ по смыслу подходит на вопрос Describe your usual duties on board?",
+        "Which type of answer fits Describe your usual duties on board?",
+        [
+          "Только ожидаемый оклад",
+          "Только название страны рождения",
+          "Описание фактических рабочих обязанностей"
+        ],
+        [
+          "Only expected salary",
+          "Only country of birth",
+          "A description of actual work responsibilities"
+        ],
+        2
+      ],
+      "why": [
+        "Duties означает обязанности; отвечать следует по реальному опыту.",
+        "Duties means responsibilities; answer using your actual experience."
+      ],
+      "source": {
+        "url": "https://seamanenglish.com/guides/interview-english/",
+        "section": "Seaman English, interview practice: Duties",
+        "checked": "2026-12-05"
+      },
+      "status": "practice"
+    },
+    {
+      "id": "english-interview-type",
+      "topic": "english",
+      "roles": [
+        "all"
+      ],
+      "level": 1,
+      "q": [
+        "Что хочет выяснить крюинг вопросом What types of vessels have you worked on?",
+        "What does a crewing recruiter want to know by asking What types of vessels have you worked on?",
+        [
+          "Типы судов, на которых вы работали",
+          "Количество языков, которыми вы владеете",
+          "Дату окончания паспорта"
+        ],
+        [
+          "The vessel types you have served on",
+          "How many languages you speak",
+          "Your passport expiry date"
+        ],
+        0
+      ],
+      "why": [
+        "Vessel types — категории судов, например general cargo или tug.",
+        "Vessel types are categories of ships, such as general cargo vessels or tugs."
+      ],
+      "source": {
+        "url": "https://seamanenglish.com/guides/interview-english/",
+        "section": "Seaman English, interview practice: Vessel types",
+        "checked": "2026-12-05"
+      },
+      "status": "practice"
+    },
+    {
+      "id": "english-interview-expiry",
+      "topic": "english",
+      "roles": [
+        "all"
+      ],
+      "level": 2,
+      "q": [
+        "Что проверяет работодатель, спрашивая When does your medical certificate expire?",
+        "What does an employer want to check by asking When does your medical certificate expire?",
+        [
+          "Дату последней зарплаты",
+          "Срок окончания действия медсертификата",
+          "Продолжительность прошлого рейса"
+        ],
+        [
+          "Your last payday",
+          "Your medical certificate expiry date",
+          "The length of your last voyage"
+        ],
+        1
+      ],
+      "why": [
+        "Expire означает истечь по сроку действия.",
+        "Expire means reach the end of the validity period."
+      ],
+      "source": {
+        "url": "https://seamanenglish.com/guides/interview-english/",
+        "section": "Seaman English, interview practice: Documents",
+        "checked": "2026-12-05"
+      },
+      "status": "practice"
+    }
+  ]
+}
