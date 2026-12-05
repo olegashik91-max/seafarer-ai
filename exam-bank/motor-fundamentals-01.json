@@ -1,0 +1,355 @@
+{
+  "schema": 1,
+  "questions": [
+    {
+      "id": "motor-oil-flow",
+      "topic": "motor",
+      "roles": [
+        "motor",
+        "engine",
+        "fitter"
+      ],
+      "level": 2,
+      "q": [
+        "В описанной Wärtsilä типовой схеме циркуляции масла что обеспечивает движение масла из циркуляционной цистерны?",
+        "In Wärtsilä's example circulating oil system, what moves oil from the circulating tank?",
+        [
+          "Масляный насос",
+          "Масляный фильтр",
+          "Термостатический клапан"
+        ],
+        [
+          "Oil pump",
+          "Oil filter",
+          "Thermostatic valve"
+        ],
+        0
+      ],
+      "why": [
+        "Насос создаёт циркуляцию по контуру.",
+        "The pump provides circulation through the circuit."
+      ],
+      "source": {
+        "url": "https://www.wartsila.com/encyclopedia/term/main-engine-lubricating-oil-system",
+        "section": "Wärtsilä: Main engine lubricating oil system",
+        "checked": "2026-12-05"
+      },
+      "status": "practice"
+    },
+    {
+      "id": "motor-oil-filter",
+      "topic": "motor",
+      "roles": [
+        "motor",
+        "engine",
+        "fitter"
+      ],
+      "level": 1,
+      "q": [
+        "Для чего предназначен полнопоточный фильтр масла?",
+        "What is the purpose of a full-flow oil filter?",
+        [
+          "Для нагрева топлива",
+          "Для задержания загрязнений в потоке масла",
+          "Для увеличения объёма цистерны"
+        ],
+        [
+          "Heating fuel",
+          "Capturing contaminants in the oil flow",
+          "Increasing tank volume"
+        ],
+        1
+      ],
+      "why": [
+        "Фильтр удаляет частицы из проходящего через него масла.",
+        "The filter captures particles in the oil passing through it."
+      ],
+      "source": {
+        "url": "https://www.wartsila.com/encyclopedia/term/main-engine-lubricating-oil-system",
+        "section": "Wärtsilä: Main engine lubricating oil system",
+        "checked": "2026-12-05"
+      },
+      "status": "practice"
+    },
+    {
+      "id": "motor-air-filter",
+      "topic": "motor",
+      "roles": [
+        "motor",
+        "engine",
+        "fitter"
+      ],
+      "level": 1,
+      "q": [
+        "Какой элемент в описанной системе продувочного воздуха защищает вход компрессора от загрязнений воздуха?",
+        "Which element in the described scavenge-air system protects the compressor inlet from airborne contamination?",
+        [
+          "Топливная форсунка",
+          "Сепаратор льяльной воды",
+          "Воздушный фильтр"
+        ],
+        [
+          "Fuel injector",
+          "Bilge water separator",
+          "Air filter"
+        ],
+        2
+      ],
+      "why": [
+        "Перед компрессором предусмотрена фильтрация поступающего воздуха.",
+        "Incoming air is filtered before the compressor."
+      ],
+      "source": {
+        "url": "https://www.wartsila.com/encyclopedia/term/scavenge-air-system",
+        "section": "Wärtsilä: Scavenge air system",
+        "checked": "2026-12-05"
+      },
+      "status": "practice"
+    },
+    {
+      "id": "motor-turbo-parts",
+      "topic": "motor",
+      "roles": [
+        "motor",
+        "engine",
+        "fitter"
+      ],
+      "level": 1,
+      "q": [
+        "Какой механизм приводит компрессор турбокомпрессора?",
+        "Which mechanism drives the compressor in a turbocharger?",
+        [
+          "Турбина",
+          "Термостат",
+          "Фильтр"
+        ],
+        [
+          "Turbine",
+          "Thermostat",
+          "Filter"
+        ],
+        0
+      ],
+      "why": [
+        "Турбина передаёт вращение компрессору.",
+        "The turbine drives the compressor."
+      ],
+      "source": {
+        "url": "https://www.wartsila.com/encyclopedia/term/turbocharger",
+        "section": "Wärtsilä: Turbocharger",
+        "checked": "2026-12-05"
+      },
+      "status": "practice"
+    },
+    {
+      "id": "motor-prelube",
+      "topic": "motor",
+      "roles": [
+        "motor",
+        "engine",
+        "fitter"
+      ],
+      "level": 2,
+      "q": [
+        "Для чего служит насос предварительной смазки двигателя?",
+        "What is the purpose of an engine pre-lubricating pump?",
+        [
+          "Для подачи воздуха в машинное отделение",
+          "Для предварительной подачи смазочного масла",
+          "Для очистки питьевой воды"
+        ],
+        [
+          "Supplying engine-room ventilation",
+          "Providing lubricating oil in advance",
+          "Treating drinking water"
+        ],
+        1
+      ],
+      "why": [
+        "Предварительная смазка обеспечивает подачу масла до рабочего режима; конкретный порядок определяется изготовителем.",
+        "Pre-lubrication supplies oil before operating conditions; procedures are manufacturer-specific."
+      ],
+      "source": {
+        "url": "https://www.wartsila.com/marine/products/engines-and-generating-sets/generating-sets/wartsila-engines-auxiliary-systems",
+        "section": "Wärtsilä: Engine auxiliary systems",
+        "checked": "2026-12-05"
+      },
+      "status": "practice"
+    },
+    {
+      "id": "motor-coolant-pump",
+      "topic": "motor",
+      "roles": [
+        "motor",
+        "engine",
+        "fitter"
+      ],
+      "level": 1,
+      "q": [
+        "Какой вспомогательный механизм обеспечивает циркуляцию охлаждающей воды?",
+        "Which auxiliary machine circulates cooling water?",
+        [
+          "Воздушный фильтр",
+          "Топливная форсунка",
+          "Насос охлаждающей воды"
+        ],
+        [
+          "Air filter",
+          "Fuel injector",
+          "Cooling-water pump"
+        ],
+        2
+      ],
+      "why": [
+        "Насос обеспечивает движение теплоносителя.",
+        "The pump moves coolant through its circuit."
+      ],
+      "source": {
+        "url": "https://www.wartsila.com/marine/products/engines-and-generating-sets/generating-sets/wartsila-engines-auxiliary-systems",
+        "section": "Wärtsilä: Engine auxiliary systems",
+        "checked": "2026-12-05"
+      },
+      "status": "practice"
+    },
+    {
+      "id": "motor-bilge-origin",
+      "topic": "motor",
+      "roles": [
+        "motor",
+        "engine",
+        "fitter"
+      ],
+      "level": 1,
+      "q": [
+        "Какой из перечисленных процессов может привести к появлению воды в льялах?",
+        "Which process can cause water to collect in bilges?",
+        [
+          "Конденсация",
+          "Дипломирование экипажа",
+          "Измерение частоты тока"
+        ],
+        [
+          "Condensation",
+          "Crew certification",
+          "Measuring electrical frequency"
+        ],
+        0
+      ],
+      "why": [
+        "Вода может скапливаться вследствие конденсации, утечек и других причин.",
+        "Water may collect through condensation, leakage and other causes."
+      ],
+      "source": {
+        "url": "https://www.wartsila.com/encyclopedia/term/bilge-system",
+        "section": "Wärtsilä: Bilge system",
+        "checked": "2026-12-05"
+      },
+      "status": "practice"
+    },
+    {
+      "id": "motor-isolation-planning",
+      "topic": "motor",
+      "roles": [
+        "motor",
+        "engine",
+        "fitter"
+      ],
+      "level": 2,
+      "q": [
+        "В каком документированном процессе согласно MCA MGN 248 должны учитываться процедуры изоляции механизмов перед обслуживанием?",
+        "Under MCA MGN 248, where should machinery isolation procedures before maintenance be included?",
+        [
+          "В меню камбуза",
+          "В системе планового технического обслуживания",
+          "В списке вакансий"
+        ],
+        [
+          "Galley menu",
+          "Planned maintenance system",
+          "Vacancy list"
+        ],
+        1
+      ],
+      "why": [
+        "Изоляция должна быть частью установленного процесса безопасного обслуживания.",
+        "Isolation belongs in the established safe maintenance process."
+      ],
+      "source": {
+        "url": "https://www.gov.uk/government/publications/mgn-248-safety-preparations-prior-to-machinery-maintenance",
+        "section": "MCA MGN 248: Machinery maintenance",
+        "checked": "2026-12-05"
+      },
+      "status": "practice"
+    },
+    {
+      "id": "motor-cycle-comparison",
+      "topic": "motor",
+      "roles": [
+        "motor",
+        "engine",
+        "fitter"
+      ],
+      "level": 2,
+      "q": [
+        "При одинаковой частоте вращения у какого двигателя больше рабочих ходов одного цилиндра за минуту: двухтактного или четырёхтактного?",
+        "At equal RPM, which engine has more power strokes per cylinder per minute, a two-stroke or four-stroke?",
+        [
+          "Четырёхтактного",
+          "Одинаково",
+          "Двухтактного"
+        ],
+        [
+          "Four-stroke",
+          "Equal",
+          "Two-stroke"
+        ],
+        2
+      ],
+      "why": [
+        "В двухтактном цикле рабочий ход приходится на каждый оборот, в четырёхтактном — на каждый второй.",
+        "A two-stroke has one power stroke per revolution, a four-stroke one per two."
+      ],
+      "source": {
+        "url": "https://www.wartsila.com/about/this-is-wartsila/faq",
+        "section": "Wärtsilä: FAQ and glossary",
+        "checked": "2026-12-05"
+      },
+      "status": "practice"
+    },
+    {
+      "id": "motor-pump-application",
+      "topic": "motor",
+      "roles": [
+        "motor",
+        "engine",
+        "fitter"
+      ],
+      "level": 1,
+      "q": [
+        "Какой тип насоса широко применяется для циркуляции охлаждающей воды на судах?",
+        "Which pump type is widely used for shipboard cooling-water circulation?",
+        [
+          "Центробежный",
+          "Топливная форсунка",
+          "Компрессор воздуха"
+        ],
+        [
+          "Centrifugal",
+          "Fuel injector",
+          "Air compressor"
+        ],
+        0
+      ],
+      "why": [
+        "Центробежные насосы широко применяются в системах охлаждения.",
+        "Centrifugal pumps are widely used in cooling systems."
+      ],
+      "source": {
+        "url": "https://www.wartsila.com/encyclopedia/term/pump",
+        "section": "Wärtsilä: Pump",
+        "checked": "2026-12-05"
+      },
+      "status": "practice"
+    }
+  ]
+}
