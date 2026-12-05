@@ -1,0 +1,245 @@
+{
+  "schema": 1,
+  "questions": [
+    {
+      "id": "fleet-fish-high-weight",
+      "topic": "fleet",
+      "roles": [
+        "master",
+        "officer",
+        "ab",
+        "os",
+        "bosun",
+        "deckhand",
+        "cadet",
+        "other"
+      ],
+      "level": 2,
+      "q": [
+        "Почему перенос тяжёлой лебёдки выше на рыболовном судне требует оценки остойчивости?",
+        "Why does relocating a heavy winch higher on a fishing vessel require a stability assessment?",
+        [
+          "Это может поднять центр тяжести и ухудшить остойчивость",
+          "Это всегда улучшает остойчивость",
+          "Это влияет только на радиосвязь"
+        ],
+        [
+          "It can raise the centre of gravity and reduce stability",
+          "It always improves stability",
+          "It only affects radio communications"
+        ],
+        0
+      ],
+      "why": [
+        "Изменение высоты расположения тяжёлого оборудования влияет на остойчивость.",
+        "Changing the height of heavy equipment affects stability."
+      ],
+      "source": {
+        "url": "https://www.gov.uk/government/publications/the-code-of-practice-for-the-safety-of-small-fishing-vessels-of-less-than-15m-length-overall/the-code-of-practice-for-the-safety-of-small-fishing-vessels-of-less-than-15m-length-overall",
+        "section": "MCA: UK small fishing vessel code: 3.4.5",
+        "checked": "2026-12-05"
+      },
+      "status": "practice"
+    },
+    {
+      "id": "fleet-fish-freeboard",
+      "topic": "fleet",
+      "roles": [
+        "master",
+        "officer",
+        "ab",
+        "os",
+        "bosun",
+        "deckhand",
+        "cadet",
+        "other"
+      ],
+      "level": 1,
+      "q": [
+        "Зачем сохранять достаточный запас надводного борта рыболовного судна?",
+        "Why must a fishing vessel maintain adequate reserve freeboard?",
+        [
+          "Только для увеличения скорости",
+          "Для уменьшения риска заливания и потери плавучести",
+          "Чтобы не измерять осадку"
+        ],
+        [
+          "Only to increase speed",
+          "To reduce the risk of water ingress and loss of buoyancy",
+          "To avoid measuring draught"
+        ],
+        1
+      ],
+      "why": [
+        "Запас надводного борта важен для способности судна оставаться на плаву.",
+        "Reserve freeboard helps the vessel remain afloat."
+      ],
+      "source": {
+        "url": "https://www.gov.uk/guidance/fishing-vessel-stability",
+        "section": "MCA: Fishing vessel stability: Using the Wolfson Method",
+        "checked": "2026-12-05"
+      },
+      "status": "practice"
+    },
+    {
+      "id": "fleet-fish-operator-view",
+      "topic": "fleet",
+      "roles": [
+        "master",
+        "officer",
+        "ab",
+        "os",
+        "bosun",
+        "deckhand",
+        "cadet",
+        "other"
+      ],
+      "level": 2,
+      "q": [
+        "Что должен видеть оператор выбирающего рыболовные снасти механизма?",
+        "What must the operator of fishing gear hauling machinery be able to see?",
+        [
+          "Только дисплей эхолота",
+          "Только часы",
+          "Механизм и работающих рядом членов экипажа"
+        ],
+        [
+          "Only the echo sounder display",
+          "Only a clock",
+          "The machinery and crew working nearby"
+        ],
+        2
+      ],
+      "why": [
+        "Обзор необходим для контроля опасной рабочей зоны.",
+        "Visibility supports monitoring of the hazardous work area."
+      ],
+      "source": {
+        "url": "https://www.gov.uk/government/publications/the-code-of-practice-for-the-safety-of-small-fishing-vessels-of-less-than-15m-length-overall/the-code-of-practice-for-the-safety-of-small-fishing-vessels-of-less-than-15m-length-overall",
+        "section": "MCA: UK small fishing vessel code: 6.11.8–6.11.9",
+        "checked": "2026-12-05"
+      },
+      "status": "practice"
+    },
+    {
+      "id": "fleet-fish-change-method",
+      "topic": "fleet",
+      "roles": [
+        "master",
+        "officer",
+        "ab",
+        "os",
+        "bosun",
+        "deckhand",
+        "cadet",
+        "other"
+      ],
+      "level": 3,
+      "q": [
+        "Что требуется при переходе подпадающего под британский код малого рыболовного судна на ранее не применявшийся способ лова?",
+        "What is required when a small fishing vessel covered by the UK code changes to a previously unused fishing method?",
+        [
+          "Обратиться в MCA и проверить применимые требования остойчивости",
+          "Только обновить название судна",
+          "Не предпринимать ничего"
+        ],
+        [
+          "Consult MCA and check applicable stability requirements",
+          "Only update the vessel name",
+          "Take no action"
+        ],
+        0
+      ],
+      "why": [
+        "Новый метод лова может изменить нагрузки и условия сертификации.",
+        "A new fishing method can change loads and certification conditions."
+      ],
+      "source": {
+        "url": "https://www.gov.uk/government/publications/the-code-of-practice-for-the-safety-of-small-fishing-vessels-of-less-than-15m-length-overall/the-code-of-practice-for-the-safety-of-small-fishing-vessels-of-less-than-15m-length-overall",
+        "section": "MCA: UK small fishing vessel code: 3.12.7–3.13.1",
+        "checked": "2026-12-05"
+      },
+      "status": "practice"
+    },
+    {
+      "id": "fleet-fish-deck-comms",
+      "topic": "fleet",
+      "roles": [
+        "master",
+        "officer",
+        "ab",
+        "os",
+        "bosun",
+        "deckhand",
+        "cadet",
+        "other"
+      ],
+      "level": 1,
+      "q": [
+        "Что необходимо для согласованной работы рулевой рубки и рабочей палубы при выборе снастей?",
+        "What supports coordination between the wheelhouse and working deck when hauling gear?",
+        [
+          "Только музыка в рубке",
+          "Надёжная связь и знание согласованных сигналов",
+          "Отсутствие обмена информацией"
+        ],
+        [
+          "Music in the wheelhouse only",
+          "Reliable communication and knowledge of agreed signals",
+          "No exchange of information"
+        ],
+        1
+      ],
+      "why": [
+        "Связь помогает согласовать действия операторов и палубной команды.",
+        "Communication coordinates machinery operators and deck crew."
+      ],
+      "source": {
+        "url": "https://www.gov.uk/government/publications/the-code-of-practice-for-the-safety-of-small-fishing-vessels-of-less-than-15m-length-overall/the-code-of-practice-for-the-safety-of-small-fishing-vessels-of-less-than-15m-length-overall",
+        "section": "MCA: UK small fishing vessel code: 6.11.10",
+        "checked": "2026-12-05"
+      },
+      "status": "practice"
+    },
+    {
+      "id": "fleet-fish-gear-stop",
+      "topic": "fleet",
+      "roles": [
+        "master",
+        "officer",
+        "ab",
+        "os",
+        "bosun",
+        "deckhand",
+        "cadet",
+        "other"
+      ],
+      "level": 2,
+      "q": [
+        "Для чего на механизмах подъёма и выборки снастей предусмотрены устройства аварийной остановки?",
+        "Why is emergency stopping equipment provided for fishing gear hauling and hoisting machinery?",
+        [
+          "Для изменения цвета снастей",
+          "Для увеличения тяги",
+          "Для остановки опасного движения при необходимости"
+        ],
+        [
+          "To change gear colour",
+          "To increase pulling force",
+          "To stop hazardous movement when necessary"
+        ],
+        2
+      ],
+      "why": [
+        "Аварийная остановка является средством защиты; порядок применения определяется подготовкой и процедурами.",
+        "Emergency stopping is a protective measure; its use follows training and procedures."
+      ],
+      "source": {
+        "url": "https://www.gov.uk/government/publications/the-code-of-practice-for-the-safety-of-small-fishing-vessels-of-less-than-15m-length-overall/the-code-of-practice-for-the-safety-of-small-fishing-vessels-of-less-than-15m-length-overall",
+        "section": "MCA: UK small fishing vessel code: 6.11.7",
+        "checked": "2026-12-05"
+      },
+      "status": "practice"
+    }
+  ]
+}
