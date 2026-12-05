@@ -1,0 +1,473 @@
+{
+  "schema": 1,
+  "questions": [
+    {
+      "id": "deck-breast",
+      "topic": "deck",
+      "roles": [
+        "ab",
+        "os",
+        "bosun",
+        "deckhand",
+        "cadet",
+        "officer",
+        "master"
+      ],
+      "level": 2,
+      "q": [
+        "Какое направление перемещения судна преимущественно ограничивает прижимной швартов?",
+        "Which direction of vessel movement does a breast line mainly restrain?",
+        [
+          "Поперечное",
+          "Продольное",
+          "Вертикальное"
+        ],
+        [
+          "Transverse",
+          "Longitudinal",
+          "Vertical"
+        ],
+        0
+      ],
+      "why": [
+        "Прижимные концы главным образом ограничивают поперечное смещение.",
+        "Breast lines mainly restrain transverse movement."
+      ],
+      "source": {
+        "url": "https://www.gov.uk/government/publications/mgn-592-mf-anchoring-mooring-towing-or-hauling-equipment/mgn-592-mf-amendment-2-anchoring-mooring-towing-or-hauling-equipment-on-all-vessels",
+        "section": "MGN 592, 4.6",
+        "checked": "2026-12-05"
+      },
+      "status": "practice"
+    },
+    {
+      "id": "deck-spring",
+      "topic": "deck",
+      "roles": [
+        "ab",
+        "os",
+        "bosun",
+        "deckhand",
+        "cadet",
+        "officer",
+        "master"
+      ],
+      "level": 2,
+      "q": [
+        "Для ограничения какого смещения служит преимущественно шпринг?",
+        "Which movement is mainly restrained by a spring line?",
+        [
+          "Вертикального",
+          "Продольного",
+          "Поперечного"
+        ],
+        [
+          "Vertical",
+          "Longitudinal",
+          "Transverse"
+        ],
+        1
+      ],
+      "why": [
+        "Шпринги ограничивают перемещение вдоль причала.",
+        "Springs restrain movement along the berth."
+      ],
+      "source": {
+        "url": "https://www.gov.uk/government/publications/mgn-592-mf-anchoring-mooring-towing-or-hauling-equipment/mgn-592-mf-amendment-2-anchoring-mooring-towing-or-hauling-equipment-on-all-vessels",
+        "section": "MGN 592, 4.6",
+        "checked": "2026-12-05"
+      },
+      "status": "practice"
+    },
+    {
+      "id": "deck-short-lines",
+      "topic": "deck",
+      "roles": [
+        "ab",
+        "os",
+        "bosun",
+        "deckhand",
+        "cadet",
+        "officer",
+        "master"
+      ],
+      "level": 3,
+      "q": [
+        "При одинаковых прочих условиях какое свойство слишком короткого швартова отмечает MCA?",
+        "Other things being equal, what drawback of very short mooring lines does MCA identify?",
+        [
+          "Они не передают нагрузку",
+          "Они исключают рывки",
+          "Они могут принимать повышенную долю нагрузки"
+        ],
+        [
+          "They transmit no load",
+          "They eliminate snatch loads",
+          "They may take a larger share of the load"
+        ],
+        2
+      ],
+      "why": [
+        "Короткие концы способны неравномерно воспринимать нагрузку при перемещении судна.",
+        "Short lines may take a disproportionate load as the ship moves."
+      ],
+      "source": {
+        "url": "https://www.gov.uk/government/publications/mgn-592-mf-anchoring-mooring-towing-or-hauling-equipment/mgn-592-mf-amendment-2-anchoring-mooring-towing-or-hauling-equipment-on-all-vessels",
+        "section": "MGN 592, 4.6",
+        "checked": "2026-12-05"
+      },
+      "status": "practice"
+    },
+    {
+      "id": "deck-bight",
+      "topic": "deck",
+      "roles": [
+        "ab",
+        "os",
+        "bosun",
+        "deckhand",
+        "cadet",
+        "officer",
+        "master"
+      ],
+      "level": 1,
+      "q": [
+        "Как называется опасная петля или изгиб каната, внутри которого нельзя находиться при швартовке?",
+        "What is the dangerous loop or bend of rope that personnel must not stand inside during mooring called?",
+        [
+          "Bight",
+          "Fairlead",
+          "Bollard"
+        ],
+        [
+          "Bight",
+          "Fairlead",
+          "Bollard"
+        ],
+        0
+      ],
+      "why": [
+        "Bight — изгиб или петля каната, опасная при натяжении.",
+        "A bight is a loop or bend that presents a hazard if tension develops."
+      ],
+      "source": {
+        "url": "https://www.gov.uk/government/publications/mgn-592-mf-anchoring-mooring-towing-or-hauling-equipment/mgn-592-mf-amendment-2-anchoring-mooring-towing-or-hauling-equipment-on-all-vessels",
+        "section": "MGN 592, 5.1",
+        "checked": "2026-12-05"
+      },
+      "status": "practice"
+    },
+    {
+      "id": "deck-snapback",
+      "topic": "deck",
+      "roles": [
+        "ab",
+        "os",
+        "bosun",
+        "deckhand",
+        "cadet",
+        "officer",
+        "master"
+      ],
+      "level": 2,
+      "q": [
+        "Какое утверждение о зоне обратного удара швартова верно?",
+        "Which statement about mooring line snap-back hazards is correct?",
+        [
+          "Опасность ограничена только нарисованной зоной",
+          "Опасность может распространяться на всю швартовную палубу",
+          "Опасность существует только у клюза"
+        ],
+        [
+          "Risk is limited to painted areas",
+          "The entire mooring deck may be hazardous",
+          "Risk exists only at the fairlead"
+        ],
+        1
+      ],
+      "why": [
+        "Границы опасности зависят от схемы проводки и натяжения концов.",
+        "Hazards depend on line leads and tension, not just markings."
+      ],
+      "source": {
+        "url": "https://www.gov.uk/government/publications/mgn-592-mf-anchoring-mooring-towing-or-hauling-equipment/mgn-592-mf-amendment-2-anchoring-mooring-towing-or-hauling-equipment-on-all-vessels",
+        "section": "MGN 592, 5.2",
+        "checked": "2026-12-05"
+      },
+      "status": "practice"
+    },
+    {
+      "id": "deck-roller",
+      "topic": "deck",
+      "roles": [
+        "ab",
+        "os",
+        "bosun",
+        "deckhand",
+        "cadet",
+        "officer",
+        "master"
+      ],
+      "level": 3,
+      "q": [
+        "Как проводка натянутого швартова вокруг роликового кипа влияет на зону возможного обратного удара?",
+        "How can leading a tensioned mooring line around a pedestal roller affect snap-back exposure?",
+        [
+          "Всегда устраняет её",
+          "Не влияет",
+          "Изменяет и может расширять опасную область"
+        ],
+        [
+          "Always eliminates it",
+          "Has no effect",
+          "Changes and may enlarge the hazardous area"
+        ],
+        2
+      ],
+      "why": [
+        "Проводка вокруг ролика меняет геометрию высвобождения энергии.",
+        "A roller changes the geometry of released stored energy."
+      ],
+      "source": {
+        "url": "https://www.gov.uk/government/publications/mgn-592-mf-anchoring-mooring-towing-or-hauling-equipment/mgn-592-mf-amendment-2-anchoring-mooring-towing-or-hauling-equipment-on-all-vessels",
+        "section": "MGN 592, 5.5",
+        "checked": "2026-12-05"
+      },
+      "status": "practice"
+    },
+    {
+      "id": "deck-heaving-weight",
+      "topic": "deck",
+      "roles": [
+        "ab",
+        "os",
+        "bosun",
+        "deckhand",
+        "cadet",
+        "officer",
+        "master"
+      ],
+      "level": 1,
+      "q": [
+        "Какой предмет недопустим в качестве дополнительного утяжелителя бросательного конца согласно MCA?",
+        "Which item is prohibited as added weight on a heaving line under MCA guidance?",
+        [
+          "Металлическая скоба",
+          "Канатный узел без добавочного груза",
+          "Допустимый мягкий мешочек по рекомендации MCA"
+        ],
+        [
+          "Metal shackle",
+          "Rope knot without added weight",
+          "A compliant soft pouch under MCA guidance"
+        ],
+        0
+      ],
+      "why": [
+        "Металлический груз создаёт риск травмы принимающего конец.",
+        "Metal weights can injure the person receiving the line."
+      ],
+      "source": {
+        "url": "https://www.gov.uk/government/publications/mgn-592-mf-anchoring-mooring-towing-or-hauling-equipment/mgn-592-mf-amendment-2-anchoring-mooring-towing-or-hauling-equipment-on-all-vessels",
+        "section": "MGN 592, 4.9",
+        "checked": "2026-12-05"
+      },
+      "status": "practice"
+    },
+    {
+      "id": "deck-winch-competence",
+      "topic": "deck",
+      "roles": [
+        "ab",
+        "os",
+        "bosun",
+        "deckhand",
+        "cadet",
+        "officer",
+        "master"
+      ],
+      "level": 1,
+      "q": [
+        "Кто должен управлять швартовной лебёдкой согласно руководству MCA?",
+        "Who should operate a mooring winch under MCA guidance?",
+        [
+          "Любой свободный член экипажа",
+          "Компетентный назначенный персонал",
+          "Любой наблюдатель на причале"
+        ],
+        [
+          "Any available crew member",
+          "Competent assigned personnel",
+          "Any observer ashore"
+        ],
+        1
+      ],
+      "why": [
+        "Для управления лебёдкой необходима соответствующая компетентность.",
+        "Winch operation requires appropriate competence."
+      ],
+      "source": {
+        "url": "https://www.gov.uk/government/publications/mgn-592-mf-anchoring-mooring-towing-or-hauling-equipment/mgn-592-mf-amendment-2-anchoring-mooring-towing-or-hauling-equipment-on-all-vessels",
+        "section": "MGN 592, 4.3",
+        "checked": "2026-12-05"
+      },
+      "status": "practice"
+    },
+    {
+      "id": "deck-lead-surface",
+      "topic": "deck",
+      "roles": [
+        "ab",
+        "os",
+        "bosun",
+        "deckhand",
+        "cadet",
+        "officer",
+        "master"
+      ],
+      "level": 2,
+      "q": [
+        "Почему осматривают поверхность клюза, прежде использовавшегося для стального троса, перед проводкой синтетического каната?",
+        "Why inspect a fairlead previously used for wire before leading a synthetic rope through it?",
+        [
+          "Чтобы определить цвет каната",
+          "Чтобы измерить осадку",
+          "Чтобы обнаружить повреждающие канат острые участки"
+        ],
+        [
+          "To determine rope colour",
+          "To measure draught",
+          "To identify sharp areas that could damage the rope"
+        ],
+        2
+      ],
+      "why": [
+        "Острые металлические поверхности могут повредить волокна.",
+        "Sharp metal surfaces may damage rope fibres."
+      ],
+      "source": {
+        "url": "https://www.gov.uk/government/publications/mgn-592-mf-anchoring-mooring-towing-or-hauling-equipment/mgn-592-mf-amendment-2-anchoring-mooring-towing-or-hauling-equipment-on-all-vessels",
+        "section": "MGN 592, 4.1",
+        "checked": "2026-12-05"
+      },
+      "status": "practice"
+    },
+    {
+      "id": "deck-enclosed-gas",
+      "topic": "deck",
+      "roles": [
+        "ab",
+        "os",
+        "bosun",
+        "deckhand",
+        "cadet",
+        "officer",
+        "master"
+      ],
+      "level": 2,
+      "q": [
+        "Какой газ входит в перечень контролируемых атмосферных опасностей при входе в замкнутые помещения согласно MGN 659?",
+        "Which gas is among the atmospheric hazards monitored for enclosed-space entry under MGN 659?",
+        [
+          "Сероводород",
+          "Гелий",
+          "Неон"
+        ],
+        [
+          "Hydrogen sulphide",
+          "Helium",
+          "Neon"
+        ],
+        0
+      ],
+      "why": [
+        "Сероводород токсичен; пригодность атмосферы нельзя оценить на глаз.",
+        "Hydrogen sulphide is toxic; appearance cannot establish atmospheric safety."
+      ],
+      "source": {
+        "url": "https://www.gov.uk/government/publications/mgn-659-mf-amendment-3-entry-into-enclosed-spaces/mgn-659-mf-amendment-3-the-merchant-shipping-and-fishing-vessels-entry-into-enclosed-spaces-regulations-2022",
+        "section": "MGN 659, atmosphere testing",
+        "checked": "2026-12-05"
+      },
+      "status": "practice"
+    },
+    {
+      "id": "deck-enclosed-oxygen",
+      "topic": "deck",
+      "roles": [
+        "ab",
+        "os",
+        "bosun",
+        "deckhand",
+        "cadet",
+        "officer",
+        "master"
+      ],
+      "level": 2,
+      "q": [
+        "Какое утверждение об атмосфере замкнутого помещения верно?",
+        "Which statement about an enclosed-space atmosphere is correct?",
+        [
+          "Опасны только видимые пары",
+          "Недостаток кислорода может не иметь заметных признаков",
+          "Отсутствие запаха подтверждает безопасность"
+        ],
+        [
+          "Only visible vapours are dangerous",
+          "Oxygen deficiency may be imperceptible",
+          "No smell establishes safety"
+        ],
+        1
+      ],
+      "why": [
+        "Безопасность атмосферы требует профессиональной проверки по установленным процедурам.",
+        "Atmospheric safety requires proper testing and approved procedures."
+      ],
+      "source": {
+        "url": "https://www.gov.uk/government/publications/mgn-659-mf-amendment-3-entry-into-enclosed-spaces/mgn-659-mf-amendment-3-the-merchant-shipping-and-fishing-vessels-entry-into-enclosed-spaces-regulations-2022",
+        "section": "MGN 659, enclosed-space hazards",
+        "checked": "2026-12-05"
+      },
+      "status": "practice"
+    },
+    {
+      "id": "deck-pilot-risk",
+      "topic": "deck",
+      "roles": [
+        "ab",
+        "os",
+        "bosun",
+        "deckhand",
+        "cadet",
+        "officer",
+        "master"
+      ],
+      "level": 2,
+      "q": [
+        "Какой документированный подход требуется при подготовке комбинированного лоцманского трапа согласно MGN 610?",
+        "What documented approach does MGN 610 require when preparing a combination pilot-transfer arrangement?",
+        [
+          "Только запись времени",
+          "Только расчёт стоимости",
+          "Оценка рисков для экипажа"
+        ],
+        [
+          "Only a time record",
+          "Only a cost calculation",
+          "Crew safety risk assessment"
+        ],
+        2
+      ],
+      "why": [
+        "Риск работ за бортом должен оцениваться по применимым правилам и процедурам.",
+        "Overside work risks must be assessed under applicable procedures."
+      ],
+      "source": {
+        "url": "https://www.gov.uk/government/publications/mgn-610-mf-amendment-1-solas-chapter-v-guidance-on-the-merchant-shipping-safety-of-navigation-regulations-2020/mgn-610-mf-amendment-1-navigation-solas-chapter-v-guidance-on-the-merchant-shipping-safety-of-navigation-regulations-2020",
+        "section": "MGN 610, 30.6",
+        "checked": "2026-12-05"
+      },
+      "status": "practice"
+    }
+  ]
+}
