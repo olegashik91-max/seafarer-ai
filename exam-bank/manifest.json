@@ -28,6 +28,21 @@
       "file": "officers-colreg-01.json",
       "topic": "officers",
       "count": 12
+    },
+    {
+      "file": "engine-fundamentals-01.json",
+      "topic": "engine",
+      "count": 12
+    },
+    {
+      "file": "motor-fundamentals-01.json",
+      "topic": "motor",
+      "count": 10
+    },
+    {
+      "file": "eto-circuits-01.json",
+      "topic": "eto",
+      "count": 12
     }
   ]
 }
