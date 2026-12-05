@@ -36,3 +36,8 @@ Do not require the user to choose a vessel flag. Filter by rank, fleet, topic an
 ## Vacancy comparison (2026-12-05)
 
 New feature: save vacancies in favorites, then select 2–3 in My workspace to compare rank, company, fleet, vessel, flag if supplied, joining date, pay as advertised, duration and missing details. Uses exact saved job keys and current feed if matched, otherwise a bounded snapshot stored only with the existing workspace persistence settings. Legacy saves without metadata show unknown values. No salary conversion, invented terms, automatic job choice or employment-eligibility assertion. Source links and collection dates remain visible. Selection is session-only. The exam-bank expansion is paused at 227 catalog records (17 AI-source-checked, 210 reserved), pending later audit and expert review. Deferred integrations remain deferred.
+
+
+## Contract preparation checklist
+
+My workspace includes a bilingual, manually confirmed eight-item joining checklist with optional planned joining and contract end dates. Document expiry warnings use existing local document dates; they do not assert document acceptance or completeness. If no end date is entered, the horizon is the later of joining day and today plus 90 days. Dates on the boundary are flagged for verification; undated documents are not assessed. Changing applied dates resets marks with confirmation. Optional local persistence stores only dates and allowlisted item IDs; the checklist is not included in cloud backup. New contract/reset clears marks and dates. Browser UI and deployment verification still required. Exam question expansion and deferred integrations remain paused.
