@@ -53,6 +53,26 @@
       "file": "fleet-passenger-safety-01.json",
       "topic": "fleet",
       "count": 10
+    },
+    {
+      "file": "fleet-offshore-dp-01.json",
+      "topic": "fleet",
+      "count": 6
+    },
+    {
+      "file": "fleet-towage-01.json",
+      "topic": "fleet",
+      "count": 6
+    },
+    {
+      "file": "fleet-fishing-01.json",
+      "topic": "fleet",
+      "count": 6
+    },
+    {
+      "file": "fleet-special-purpose-01.json",
+      "topic": "fleet",
+      "count": 6
     }
   ]
 }
