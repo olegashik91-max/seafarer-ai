@@ -1,0 +1,413 @@
+{
+  "schema": 1,
+  "questions": [
+    {
+      "id": "officers-tow-diamond",
+      "topic": "officers",
+      "roles": [
+        "officer",
+        "master"
+      ],
+      "level": 2,
+      "q": [
+        "При какой длине буксира правило 24(e) предусматривает ромб на обычном буксируемом объекте?",
+        "At what tow length does Rule 24(e) require a diamond on an ordinary towed object?",
+        [
+          "Свыше 200 м",
+          "Свыше 100 м",
+          "Ровно 50 м"
+        ],
+        [
+          "Over 200 m",
+          "Over 100 m",
+          "Exactly 50 m"
+        ],
+        0
+      ],
+      "why": [
+        "Порог по этому пункту — более 200 м.",
+        "The threshold in this paragraph is greater than 200 m."
+      ],
+      "source": {
+        "url": "https://www.navcen.uscg.gov/navigation-rules-amalgamated",
+        "section": "COLREG 24(e)(iii)",
+        "checked": "2026-12-05"
+      },
+      "status": "practice"
+    },
+    {
+      "id": "officers-rigid-unit",
+      "topic": "officers",
+      "roles": [
+        "officer",
+        "master"
+      ],
+      "level": 3,
+      "q": [
+        "Как рассматривается толкач с толкаемым судном, жёстко соединёнными в составное судно по международному правилу 24(b)?",
+        "Under International Rule 24(b), how is a pushing vessel rigidly connected into a composite unit with the pushed vessel treated?",
+        [
+          "Как парусное судно",
+          "Как судно с механическим двигателем",
+          "Как судно на якоре"
+        ],
+        [
+          "As a sailing vessel",
+          "As a power-driven vessel",
+          "As an anchored vessel"
+        ],
+        1
+      ],
+      "why": [
+        "Для составного судна применяются огни по правилу 23.",
+        "The composite unit follows Rule 23 lighting."
+      ],
+      "source": {
+        "url": "https://www.navcen.uscg.gov/navigation-rules-amalgamated",
+        "section": "COLREG 24(b)",
+        "checked": "2026-12-05"
+      },
+      "status": "practice"
+    },
+    {
+      "id": "officers-sail-cone",
+      "topic": "officers",
+      "roles": [
+        "officer",
+        "master"
+      ],
+      "level": 2,
+      "q": [
+        "Как направлена вершина дневного конуса судна, идущего под парусом и одновременно движимого двигателем по международному правилу 25(e)?",
+        "Under International Rule 25(e), which way points the cone apex on a vessel under sail also propelled by machinery?",
+        [
+          "Вверх",
+          "В сторону носа",
+          "Вниз"
+        ],
+        [
+          "Upward",
+          "Toward the bow",
+          "Downward"
+        ],
+        2
+      ],
+      "why": [
+        "Конус направлен вершиной вниз.",
+        "The cone points downward."
+      ],
+      "source": {
+        "url": "https://www.navcen.uscg.gov/navigation-rules-amalgamated",
+        "section": "COLREG 25(e)",
+        "checked": "2026-12-05"
+      },
+      "status": "practice"
+    },
+    {
+      "id": "officers-sail-combined",
+      "topic": "officers",
+      "roles": [
+        "officer",
+        "master"
+      ],
+      "level": 3,
+      "q": [
+        "Для парусного судна какой длины правило 25(b) допускает объединённый фонарь на мачте вместо отдельных бортовых и кормового огней?",
+        "For what length of sailing vessel does Rule 25(b) permit a combined mast lantern instead of separate sidelights and sternlight?",
+        [
+          "Менее 20 м",
+          "Менее 50 м",
+          "Любой длины"
+        ],
+        [
+          "Under 20 m",
+          "Under 50 m",
+          "Any length"
+        ],
+        0
+      ],
+      "why": [
+        "Исключение относится к парусным судам короче 20 м.",
+        "The exception applies to sailing vessels shorter than 20 m."
+      ],
+      "source": {
+        "url": "https://www.navcen.uscg.gov/navigation-rules-amalgamated",
+        "section": "COLREG 25(b)",
+        "checked": "2026-12-05"
+      },
+      "status": "practice"
+    },
+    {
+      "id": "officers-sail-optional",
+      "topic": "officers",
+      "roles": [
+        "officer",
+        "master"
+      ],
+      "level": 3,
+      "q": [
+        "Какие дополнительные круговые огни может показывать парусное судно согласно 25(c), если оно не использует объединённый фонарь по 25(b)?",
+        "Which optional all-round lights may a sailing vessel show under 25(c) when not using the combined lantern under 25(b)?",
+        [
+          "Зелёный над белым",
+          "Красный над зелёным",
+          "Белый над красным"
+        ],
+        [
+          "Green over white",
+          "Red over green",
+          "White over red"
+        ],
+        1
+      ],
+      "why": [
+        "Правило предусматривает красный верхний и зелёный нижний огонь.",
+        "The upper light is red and the lower green."
+      ],
+      "source": {
+        "url": "https://www.navcen.uscg.gov/navigation-rules-amalgamated",
+        "section": "COLREG 25(c)",
+        "checked": "2026-12-05"
+      },
+      "status": "practice"
+    },
+    {
+      "id": "officers-ram-shape",
+      "topic": "officers",
+      "roles": [
+        "officer",
+        "master"
+      ],
+      "level": 2,
+      "q": [
+        "Как выглядит дневная комбинация знаков судна, ограниченного в возможности маневрировать, по 27(b), кроме специальных исключений?",
+        "What day shape combination identifies a vessel restricted in ability to manoeuvre under 27(b), apart from specified exceptions?",
+        [
+          "Три шара",
+          "Два конуса",
+          "Шар — ромб — шар"
+        ],
+        [
+          "Three balls",
+          "Two cones",
+          "Ball — diamond — ball"
+        ],
+        2
+      ],
+      "why": [
+        "Ромб расположен между двумя шарами.",
+        "A diamond is between two balls."
+      ],
+      "source": {
+        "url": "https://www.navcen.uscg.gov/navigation-rules-amalgamated",
+        "section": "COLREG 27(b)(ii)",
+        "checked": "2026-12-05"
+      },
+      "status": "practice"
+    },
+    {
+      "id": "officers-ram-lights",
+      "topic": "officers",
+      "roles": [
+        "officer",
+        "master"
+      ],
+      "level": 2,
+      "q": [
+        "Каков цвет среднего огня в трёхцветной вертикальной группе по правилу 27(b)(i) для RAM?",
+        "What is the middle light colour in the vertical group under Rule 27(b)(i) for RAM?",
+        [
+          "Белый",
+          "Зелёный",
+          "Жёлтый"
+        ],
+        [
+          "White",
+          "Green",
+          "Yellow"
+        ],
+        0
+      ],
+      "why": [
+        "Группа состоит из красного, белого и красного огней.",
+        "The group is red, white and red."
+      ],
+      "source": {
+        "url": "https://www.navcen.uscg.gov/navigation-rules-amalgamated",
+        "section": "COLREG 27(b)(i)",
+        "checked": "2026-12-05"
+      },
+      "status": "practice"
+    },
+    {
+      "id": "officers-nuc-making-way",
+      "topic": "officers",
+      "roles": [
+        "officer",
+        "master"
+      ],
+      "level": 3,
+      "q": [
+        "Какие дополнительные огни предусмотрены 27(a)(iii) при наличии хода относительно воды у судна, лишённого возможности управляться?",
+        "What additional lights does 27(a)(iii) prescribe for a vessel not under command making way through the water?",
+        [
+          "Только топовый",
+          "Бортовые и кормовой",
+          "Только якорный"
+        ],
+        [
+          "Masthead only",
+          "Sidelights and sternlight",
+          "Anchor light only"
+        ],
+        1
+      ],
+      "why": [
+        "При наличии хода добавляются бортовые огни и кормовой огонь.",
+        "Making way adds sidelights and a sternlight."
+      ],
+      "source": {
+        "url": "https://www.navcen.uscg.gov/navigation-rules-amalgamated",
+        "section": "COLREG 27(a)(iii)",
+        "checked": "2026-12-05"
+      },
+      "status": "practice"
+    },
+    {
+      "id": "officers-draft-cylinder",
+      "topic": "officers",
+      "roles": [
+        "officer",
+        "master"
+      ],
+      "level": 2,
+      "q": [
+        "Какой дополнительный дневной знак может выставлять судно, стеснённое своей осадкой, по международному правилу 28?",
+        "Which optional additional day shape may a vessel constrained by draught exhibit under International Rule 28?",
+        [
+          "Ромб",
+          "Два шара",
+          "Цилиндр"
+        ],
+        [
+          "Diamond",
+          "Two balls",
+          "Cylinder"
+        ],
+        2
+      ],
+      "why": [
+        "Цилиндр — предусмотренный правилом 28 знак.",
+        "Rule 28 specifies a cylinder."
+      ],
+      "source": {
+        "url": "https://www.navcen.uscg.gov/navigation-rules-amalgamated",
+        "section": "COLREG 28",
+        "checked": "2026-12-05"
+      },
+      "status": "practice"
+    },
+    {
+      "id": "officers-pilot-light",
+      "topic": "officers",
+      "roles": [
+        "officer",
+        "master"
+      ],
+      "level": 2,
+      "q": [
+        "Какие два круговых огня в вертикальной группе характеризуют судно на лоцманской службе по правилу 29(a)(i)?",
+        "Which two all-round lights in a vertical group identify a vessel on pilotage duty under 29(a)(i)?",
+        [
+          "Белый над красным",
+          "Красный над белым",
+          "Зелёный над белым"
+        ],
+        [
+          "White over red",
+          "Red over white",
+          "Green over white"
+        ],
+        0
+      ],
+      "why": [
+        "Белый огонь находится выше красного.",
+        "The white light is above the red."
+      ],
+      "source": {
+        "url": "https://www.navcen.uscg.gov/navigation-rules-amalgamated",
+        "section": "COLREG 29(a)(i)",
+        "checked": "2026-12-05"
+      },
+      "status": "practice"
+    },
+    {
+      "id": "officers-anchor-single",
+      "topic": "officers",
+      "roles": [
+        "officer",
+        "master"
+      ],
+      "level": 3,
+      "q": [
+        "Какой длины должно быть судно, чтобы правило 30(b) разрешало один круговой белый якорный огонь вместо двух по 30(a)?",
+        "What vessel length permits a single all-round white anchor light instead of the two in 30(a), under Rule 30(b)?",
+        [
+          "Менее 100 м",
+          "Менее 50 м",
+          "Менее 200 м"
+        ],
+        [
+          "Under 100 m",
+          "Under 50 m",
+          "Under 200 m"
+        ],
+        1
+      ],
+      "why": [
+        "Это разрешено при длине менее 50 м.",
+        "The allowance applies below 50 m."
+      ],
+      "source": {
+        "url": "https://www.navcen.uscg.gov/navigation-rules-amalgamated",
+        "section": "COLREG 30(b)",
+        "checked": "2026-12-05"
+      },
+      "status": "practice"
+    },
+    {
+      "id": "officers-aground-shape",
+      "topic": "officers",
+      "roles": [
+        "officer",
+        "master"
+      ],
+      "level": 2,
+      "q": [
+        "Какой дополнительный дневной знак предусмотрен правилом 30(d)(ii) для судна на мели, если его выставление практически возможно и исключение 30(f) не применяется?",
+        "What additional day shape is prescribed by 30(d)(ii) for a vessel aground, if practicable and the 30(f) exemption does not apply?",
+        [
+          "Один шар",
+          "Два ромба",
+          "Три шара по вертикали"
+        ],
+        [
+          "One ball",
+          "Two diamonds",
+          "Three balls vertically"
+        ],
+        2
+      ],
+      "why": [
+        "При указанных условиях применяются три шара в вертикальном ряду.",
+        "Under the stated conditions, three balls form a vertical row."
+      ],
+      "source": {
+        "url": "https://www.navcen.uscg.gov/navigation-rules-amalgamated",
+        "section": "COLREG 30(d)(ii), 30(f)",
+        "checked": "2026-12-05"
+      },
+      "status": "practice"
+    }
+  ]
+}
