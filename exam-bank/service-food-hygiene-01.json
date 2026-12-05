@@ -1,0 +1,413 @@
+{
+  "schema": 1,
+  "questions": [
+    {
+      "id": "service-hand-after-toilet",
+      "topic": "service",
+      "roles": [
+        "cook",
+        "service"
+      ],
+      "level": 1,
+      "q": [
+        "Когда сотруднику камбуза необходимо вымыть руки после посещения туалета?",
+        "When must a galley worker wash their hands after using the toilet?",
+        [
+          "Перед возвращением к работе с пищей",
+          "Только в конце смены",
+          "Только при видимой грязи"
+        ],
+        [
+          "Before returning to food handling",
+          "Only at the end of the shift",
+          "Only if visibly dirty"
+        ],
+        0
+      ],
+      "why": [
+        "Мытьё рук снижает перенос загрязнений на пищу.",
+        "Handwashing reduces transfer of contamination to food."
+      ],
+      "source": {
+        "url": "https://www.who.int/europe/news-room/fact-sheets/item/public-health-advice-on-food-safety-during-summer",
+        "section": "Keep clean",
+        "checked": "2026-12-05"
+      },
+      "status": "practice"
+    },
+    {
+      "id": "service-raw-board",
+      "topic": "service",
+      "roles": [
+        "cook",
+        "service"
+      ],
+      "level": 2,
+      "q": [
+        "Как подготовить доску для нарезки готового салата после разделки сырой птицы?",
+        "How should a board be prepared for ready-to-eat salad after cutting raw poultry?",
+        [
+          "Протереть сухой салфеткой",
+          "Использовать отдельную чистую доску",
+          "Перевернуть доску"
+        ],
+        [
+          "Wipe it with a dry cloth",
+          "Use a separate clean board",
+          "Turn the board over"
+        ],
+        1
+      ],
+      "why": [
+        "Раздельный чистый инвентарь снижает риск перекрёстного загрязнения.",
+        "Separate clean equipment reduces cross-contamination."
+      ],
+      "source": {
+        "url": "https://www.who.int/europe/news-room/fact-sheets/item/public-health-advice-on-food-safety-during-summer",
+        "section": "Separate raw and cooked",
+        "checked": "2026-12-05"
+      },
+      "status": "practice"
+    },
+    {
+      "id": "service-raw-juice",
+      "topic": "service",
+      "roles": [
+        "cook",
+        "service"
+      ],
+      "level": 2,
+      "q": [
+        "Как предотвратить попадание сока сырого мяса на готовые продукты в холодильнике?",
+        "How can raw meat juices be kept away from ready-to-eat food in a refrigerator?",
+        [
+          "Оставить мясо открытым",
+          "Хранить всё в одном контейнере",
+          "Поместить мясо в герметичную тару отдельно"
+        ],
+        [
+          "Leave the meat uncovered",
+          "Store everything in one container",
+          "Store meat separately in a sealed container"
+        ],
+        2
+      ],
+      "why": [
+        "Закрытая отдельная тара препятствует переносу загрязнений.",
+        "Separate sealed containers prevent contamination from juices."
+      ],
+      "source": {
+        "url": "https://www.who.int/europe/news-room/fact-sheets/item/public-health-advice-on-food-safety-during-summer",
+        "section": "Refrigerator storage",
+        "checked": "2026-12-05"
+      },
+      "status": "practice"
+    },
+    {
+      "id": "service-cold-growth",
+      "topic": "service",
+      "roles": [
+        "cook",
+        "service"
+      ],
+      "level": 2,
+      "q": [
+        "Как охлаждение влияет на размножение большинства бактерий в пище?",
+        "How does refrigeration affect the growth of most bacteria in food?",
+        [
+          "Замедляет размножение",
+          "Мгновенно уничтожает все бактерии",
+          "Всегда ускоряет размножение"
+        ],
+        [
+          "Slows growth",
+          "Instantly kills all bacteria",
+          "Always accelerates growth"
+        ],
+        0
+      ],
+      "why": [
+        "Охлаждение не стерилизует продукты.",
+        "Refrigeration does not sterilize food."
+      ],
+      "source": {
+        "url": "https://www.who.int/europe/news-room/fact-sheets/item/public-health-advice-on-food-safety-during-summer",
+        "section": "Keep food at safe temperatures",
+        "checked": "2026-12-05"
+      },
+      "status": "practice"
+    },
+    {
+      "id": "service-thaw",
+      "topic": "service",
+      "roles": [
+        "cook",
+        "service"
+      ],
+      "level": 1,
+      "q": [
+        "Какой способ размораживания предпочтительнее длительного нахождения продукта на столе?",
+        "Which thawing method is preferable to leaving food on a counter for a long time?",
+        [
+          "На солнце",
+          "В холодильнике",
+          "Рядом с горячей плитой"
+        ],
+        [
+          "In sunlight",
+          "In a refrigerator",
+          "Beside a hot stove"
+        ],
+        1
+      ],
+      "why": [
+        "Размораживание в холодильнике помогает контролировать температуру.",
+        "Refrigerator thawing helps control temperature."
+      ],
+      "source": {
+        "url": "https://www.who.int/europe/news-room/fact-sheets/item/public-health-advice-on-food-safety-during-summer",
+        "section": "Keep food at safe temperatures",
+        "checked": "2026-12-05"
+      },
+      "status": "practice"
+    },
+    {
+      "id": "service-safe-ice",
+      "topic": "service",
+      "roles": [
+        "cook",
+        "service"
+      ],
+      "level": 1,
+      "q": [
+        "Какую воду следует использовать для приготовления пищевого льда?",
+        "What water should be used to make ice for consumption?",
+        [
+          "Забортную без обработки",
+          "Любую прозрачную воду",
+          "Безопасную питьевую воду"
+        ],
+        [
+          "Untreated seawater",
+          "Any clear water",
+          "Safe potable water"
+        ],
+        2
+      ],
+      "why": [
+        "Внешний вид воды не гарантирует её безопасность.",
+        "Appearance does not establish water safety."
+      ],
+      "source": {
+        "url": "https://www.who.int/europe/news-room/fact-sheets/item/public-health-advice-on-food-safety-during-summer",
+        "section": "Use safe water and raw materials",
+        "checked": "2026-12-05"
+      },
+      "status": "practice"
+    },
+    {
+      "id": "service-smell",
+      "topic": "service",
+      "roles": [
+        "cook",
+        "service"
+      ],
+      "level": 2,
+      "q": [
+        "Гарантирует ли нормальный запах продукта отсутствие опасного загрязнения?",
+        "Does a normal smell guarantee food is free from dangerous contamination?",
+        [
+          "Нет",
+          "Да, всегда",
+          "Да, если продукт холодный"
+        ],
+        [
+          "No",
+          "Yes, always",
+          "Yes, if the food is cold"
+        ],
+        0
+      ],
+      "why": [
+        "Опасное загрязнение может не менять запах или внешний вид.",
+        "Hazardous contamination may not change smell or appearance."
+      ],
+      "source": {
+        "url": "https://www.who.int/europe/news-room/fact-sheets/item/public-health-advice-on-food-safety-during-summer",
+        "section": "Foodborne illness",
+        "checked": "2026-12-05"
+      },
+      "status": "practice"
+    },
+    {
+      "id": "service-cool-soup",
+      "topic": "service",
+      "roles": [
+        "cook",
+        "service"
+      ],
+      "level": 3,
+      "q": [
+        "Как облегчить быстрое охлаждение большой партии супа в соответствии с судовой процедурой?",
+        "How can a large batch of soup be cooled more efficiently under the ship's procedure?",
+        [
+          "Оставить в большой кастрюле на ночь",
+          "Разделить на небольшие порции в неглубоких ёмкостях",
+          "Поставить рядом с источником тепла"
+        ],
+        [
+          "Leave it in a large pot overnight",
+          "Divide it into small portions in shallow containers",
+          "Place it next to a heat source"
+        ],
+        1
+      ],
+      "why": [
+        "Меньшие порции отдают тепло быстрее; соблюдают установленные пределы охлаждения.",
+        "Smaller portions release heat faster; follow prescribed cooling limits."
+      ],
+      "source": {
+        "url": "https://www.who.int/europe/news-room/fact-sheets/item/public-health-advice-on-food-safety-during-summer",
+        "section": "Refrigerator storage",
+        "checked": "2026-12-05"
+      },
+      "status": "practice"
+    },
+    {
+      "id": "service-fridge-air",
+      "topic": "service",
+      "roles": [
+        "cook",
+        "service"
+      ],
+      "level": 2,
+      "q": [
+        "Почему нельзя чрезмерно заполнять холодильник продуктами?",
+        "Why should a food refrigerator not be overloaded?",
+        [
+          "Чтобы продукты быстрее согревались",
+          "Чтобы исключить необходимость контроля температуры",
+          "Чтобы не препятствовать циркуляции холодного воздуха"
+        ],
+        [
+          "To warm food faster",
+          "To eliminate temperature monitoring",
+          "To avoid obstructing cold-air circulation"
+        ],
+        2
+      ],
+      "why": [
+        "Свободная циркуляция воздуха помогает поддерживать охлаждение.",
+        "Air circulation supports effective cooling."
+      ],
+      "source": {
+        "url": "https://www.who.int/europe/news-room/fact-sheets/item/public-health-advice-on-food-safety-during-summer",
+        "section": "Refrigerator storage",
+        "checked": "2026-12-05"
+      },
+      "status": "practice"
+    },
+    {
+      "id": "service-use-by",
+      "topic": "service",
+      "roles": [
+        "cook",
+        "service"
+      ],
+      "level": 1,
+      "q": [
+        "Что делать с продуктом после истечения указанного срока годности (use-by)?",
+        "What should be done with food past its use-by date?",
+        [
+          "Не использовать для приготовления или подачи",
+          "Подать, если выглядит нормально",
+          "Смешать со свежими продуктами"
+        ],
+        [
+          "Do not use it for preparation or service",
+          "Serve it if it looks normal",
+          "Mix it with fresh food"
+        ],
+        0
+      ],
+      "why": [
+        "Истёкший срок годности нельзя компенсировать внешней оценкой.",
+        "Visual inspection cannot override a use-by date."
+      ],
+      "source": {
+        "url": "https://www.who.int/europe/news-room/fact-sheets/item/public-health-advice-on-food-safety-during-summer",
+        "section": "Use safe water and raw materials",
+        "checked": "2026-12-05"
+      },
+      "status": "practice"
+    },
+    {
+      "id": "service-surface",
+      "topic": "service",
+      "roles": [
+        "cook",
+        "service"
+      ],
+      "level": 1,
+      "q": [
+        "Как следует обрабатывать рабочие поверхности, используемые для приготовления пищи?",
+        "How should food preparation surfaces be treated?",
+        [
+          "Только смахивать крошки",
+          "Очищать и санитарно обрабатывать по процедуре",
+          "Мыть только раз в неделю"
+        ],
+        [
+          "Only brush off crumbs",
+          "Clean and sanitize according to procedure",
+          "Wash only once a week"
+        ],
+        1
+      ],
+      "why": [
+        "Очистка и санитарная обработка уменьшают загрязнение.",
+        "Cleaning and sanitizing reduce contamination."
+      ],
+      "source": {
+        "url": "https://www.who.int/europe/news-room/fact-sheets/item/public-health-advice-on-food-safety-during-summer",
+        "section": "Keep clean",
+        "checked": "2026-12-05"
+      },
+      "status": "practice"
+    },
+    {
+      "id": "service-raw-produce",
+      "topic": "service",
+      "roles": [
+        "cook",
+        "service"
+      ],
+      "level": 1,
+      "q": [
+        "Что следует сделать с овощами, которые будут подаваться сырыми, согласно процедуре?",
+        "What should be done with vegetables served raw, according to procedure?",
+        [
+          "Ополоснуть забортной водой",
+          "Не мыть, если они красивые",
+          "Вымыть безопасной водой"
+        ],
+        [
+          "Rinse in seawater",
+          "Skip washing if they look good",
+          "Wash with safe water"
+        ],
+        2
+      ],
+      "why": [
+        "Мытьё безопасной водой помогает снизить загрязнение.",
+        "Washing with safe water helps reduce contamination."
+      ],
+      "source": {
+        "url": "https://www.who.int/europe/news-room/fact-sheets/item/public-health-advice-on-food-safety-during-summer",
+        "section": "Use safe water and raw materials",
+        "checked": "2026-12-05"
+      },
+      "status": "practice"
+    }
+  ]
+}
