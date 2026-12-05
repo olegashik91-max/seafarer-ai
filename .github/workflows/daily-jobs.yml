@@ -15,6 +15,9 @@ concurrency:
 jobs:
   build:
     runs-on: ubuntu-latest
+    timeout-minutes: 20
+    outputs:
+      feed_sha: ${{ steps.feed.outputs.sha }}
     steps:
       - uses: actions/checkout@v4
       - name: Prepare site
@@ -50,7 +53,11 @@ jobs:
           node -e 'const p=require(process.argv[1]+"/build/pdfmake"); const v=require(process.argv[1]+"/build/vfs_fonts"); p.addVirtualFileSystem(v); p.createPdf({content:["Морская анкета — Seafarer CV"],defaultStyle:{font:"Roboto"}}).getBuffer(b=>{if(b.length<1000||b.toString("ascii",0,5)!=="%PDF-")process.exit(1);require("fs").writeFileSync("/tmp/test-seafarer.pdf",b); console.log("Bilingual PDF generation passed")});' "$D"
           test -s /tmp/test-seafarer.pdf
       - name: Refresh job feed
-        run: python3 scripts/refresh_jobs.py
+        id: feed
+        run: |
+          python3 scripts/refresh_jobs.py
+          test -s _site/jobs.json
+          echo "sha=$(sha256sum _site/jobs.json | cut -d' ' -f1)" >> "$GITHUB_OUTPUT"
       - uses: actions/upload-pages-artifact@v3
         with:
           path: _site
@@ -64,3 +71,29 @@ jobs:
       - name: Publish
         id: deployment
         uses: actions/deploy-pages@v4
+      - name: Verify published vacancy database
+        env:
+          EXPECTED_SHA: ${{ needs.build.outputs.feed_sha }}
+          PAGE_URL: ${{ steps.deployment.outputs.page_url }}
+        run: |
+          python3 - <<'PY'
+          import hashlib, json, os, time, urllib.request
+          url=os.environ["PAGE_URL"].rstrip("/")+"/jobs.json"
+          for attempt in range(10):
+              try:
+                  request=urllib.request.Request(url+"?verify="+str(time.time_ns()),headers={"Cache-Control":"no-cache"})
+                  with urllib.request.urlopen(request,timeout=15) as response:
+                      raw=response.read(10000000)
+                  data=json.loads(raw)
+                  if hashlib.sha256(raw).hexdigest()!=os.environ["EXPECTED_SHA"]:
+                      raise ValueError("Published feed differs from build")
+                  if not data.get("jobs"):
+                      raise ValueError("Empty published feed")
+                  print("Published database verified:",data["checked"],len(data["jobs"]),"jobs")
+                  break
+              except Exception as exc:
+                  print("Publication check attempt",attempt+1,type(exc).__name__)
+                  if attempt==9:
+                      raise
+                  time.sleep(8)
+          PY
