@@ -24,6 +24,8 @@ jobs:
         run: |
           mkdir -p _site
           cp index.html _site/
+          node scripts/validate_exam_bank.mjs
+          cp -r exam-bank _site/exam-bank
           python3 scripts/refresh_jobs.py --test
       - name: Test AI backend with mock inference
         run: node --test ai-backend/test.mjs
